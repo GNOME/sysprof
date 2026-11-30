@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: sysprof sysprof-51\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/sysprof/issues/\n"
 "POT-Creation-Date: 2026-09-13 21:33+0000\n"
-"PO-Revision-Date: 2026-11-30 10:47+0000\n"
+"PO-Revision-Date: 2026-11-30 12:02+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan (Valencian) <Catalan>\n"
 "Language: ca@valencia\n"
@@ -736,7 +736,8 @@ msgstr "Un analitzador de rendiment sistema"
 msgid "translator-credits"
 msgstr ""
 "Jordi Mas i Hernàndez <jmas@softcatala.org>\n"
-"Victor Dargallo <victordargallo@disroot.org>"
+"Victor Dargallo <victordargallo@disroot.org>\n"
+"Xavi Ivars <xavi.ivars@gmail.com>"
 
 #: src/sysprof/sysprof-callgraph-view.ui:22
 msgid "Functions"
@@ -1002,7 +1003,8 @@ msgstr "Exemple de piles (apilament) natives"
 
 #: src/sysprof/sysprof-greeter.ui:93
 msgid "Record native stack traces using a sampling profiler"
-msgstr "Enregistreu traces de pila natives mitjançant un perfilador de mostreig"
+msgstr ""
+"Enregistreu traces de pila natives mitjançant un perfilador de mostreig"
 
 #: src/sysprof/sysprof-greeter.ui:99
 msgid "Unwind Stacks in User Space"

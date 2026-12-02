@@ -315,6 +315,7 @@ main (int   argc,
   gboolean vblank = FALSE;
   gboolean rapl = FALSE;
   gboolean memprof = FALSE;
+  gboolean perf_maps = FALSE;
   gboolean merge = FALSE;
   gboolean speedtrack = FALSE;
   gboolean scheduler_details = FALSE;
@@ -350,6 +351,7 @@ main (int   argc,
     { "gtk", 0, 0, G_OPTION_ARG_NONE, &gtk, N_("Set GTK_TRACE_FD environment to trace a GTK application") },
     { "rapl", 0, 0, G_OPTION_ARG_NONE, &rapl, N_("Include RAPL energy statistics") },
     { "memprof", 0, 0, G_OPTION_ARG_NONE, &memprof, N_("Profile memory allocations and frees") },
+    { "perf-maps", 0, 0, G_OPTION_ARG_NONE, &perf_maps, N_("Collect perf-map symbols for recorded processes") },
     { "gnome-shell", 0, 0, G_OPTION_ARG_NONE, &gnome_shell, N_("Connect to org.gnome.Shell for profiler statistics") },
     { "vblank", 0, 0, G_OPTION_ARG_NONE, &vblank, N_("Record DRM vblank boundaries") },
     { "speedtrack", 0, 0, G_OPTION_ARG_NONE, &speedtrack, N_("Track performance of the applications main loop") },
@@ -571,6 +573,9 @@ Examples:\n\
       else
         sysprof_profiler_add_instrument (profiler, sysprof_user_sampler_new (stack_size));
     }
+
+  if (perf_maps)
+    sysprof_profiler_add_instrument (profiler, sysprof_perf_map_new ());
 
   if (!no_disk)
     sysprof_profiler_add_instrument (profiler, sysprof_disk_usage_new ());

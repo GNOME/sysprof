@@ -293,7 +293,7 @@ sysprof_recording_run (gpointer user_data)
               gint64 pid = g_ascii_strtoll (identifier, &endptr, 10);
 
               if (pid > 0 && pid <= G_MAXINT && endptr != identifier && *endptr == '\0')
-                _sysprof_recording_follow_process (self, pid, argv ? argv[0] : NULL);
+                _sysprof_recording_follow_process (self, pid, argv ? argv[0] : NULL, FALSE);
             }
         }
     }
@@ -1120,10 +1120,25 @@ sysprof_recording_get_subprocess (SysprofRecording *self)
 void
 _sysprof_recording_follow_process (SysprofRecording *self,
                                    int               pid,
-                                   const char       *comm)
+                                   const char       *comm,
+                                   gboolean          is_initial)
 {
   g_return_if_fail (SYSPROF_IS_RECORDING (self));
   g_return_if_fail (pid > 0);
 
-  dex_future_disown (_sysprof_instruments_process_started (self->instruments, self, pid, comm));
+  dex_future_disown (_sysprof_instruments_process_started (self->instruments,
+                                                           self,
+                                                           pid,
+                                                           comm,
+                                                           is_initial));
+}
+
+void
+_sysprof_recording_process_exited (SysprofRecording *self,
+                                   int               pid)
+{
+  g_return_if_fail (SYSPROF_IS_RECORDING (self));
+  g_return_if_fail (pid > 0);
+
+  _sysprof_instruments_process_exited (self->instruments, self, pid);
 }

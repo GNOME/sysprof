@@ -1747,6 +1747,7 @@ main (int   argc,
       multi = sysprof_multi_symbolizer_new ();
       sysprof_multi_symbolizer_take (multi, sysprof_bundled_symbolizer_new ());
       sysprof_multi_symbolizer_take (multi, sysprof_kallsyms_symbolizer_new ());
+      sysprof_multi_symbolizer_take (multi, sysprof_perf_map_symbolizer_new ());
       sysprof_multi_symbolizer_take (multi, sysprof_elf_symbolizer_new ());
       sysprof_multi_symbolizer_take (multi, sysprof_jitmap_symbolizer_new ());
       sysprof_document_loader_set_symbolizer (loader, SYSPROF_SYMBOLIZER (multi));

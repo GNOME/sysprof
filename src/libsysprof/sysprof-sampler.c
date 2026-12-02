@@ -197,7 +197,8 @@ sysprof_sampler_perf_event_stream_cb (const SysprofPerfEvent *event,
 
           _sysprof_recording_follow_process (recording,
                                              event->comm.pid,
-                                             event->comm.comm);
+                                             event->comm.comm,
+                                             FALSE);
         }
 
       break;
@@ -211,6 +212,8 @@ sysprof_sampler_perf_event_stream_cb (const SysprofPerfEvent *event,
                                        event->exit.time,
                                        cpu,
                                        event->exit.pid);
+
+      _sysprof_recording_process_exited (recording, event->exit.pid);
 
       break;
 

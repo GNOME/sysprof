@@ -129,13 +129,18 @@ static DexFuture *
 _sysprof_instrument_process_started (SysprofInstrument *self,
                                      SysprofRecording  *recording,
                                      int                pid,
-                                     const char        *comm)
+                                     const char        *comm,
+                                     gboolean           is_initial)
 {
   g_assert (SYSPROF_IS_INSTRUMENT (self));
   g_assert (SYSPROF_IS_RECORDING (recording));
 
   if (SYSPROF_INSTRUMENT_GET_CLASS (self)->process_started)
-    return SYSPROF_INSTRUMENT_GET_CLASS (self)->process_started (self, recording, pid, comm);
+    return SYSPROF_INSTRUMENT_GET_CLASS (self)->process_started (self,
+                                                                 recording,
+                                                                 pid,
+                                                                 comm,
+                                                                 is_initial);
 
   return dex_future_new_for_boolean (TRUE);
 }
@@ -299,7 +304,8 @@ DexFuture *
 _sysprof_instruments_process_started (GPtrArray        *instruments,
                                       SysprofRecording *recording,
                                       int               pid,
-                                      const char       *comm)
+                                      const char       *comm,
+                                      gboolean          is_initial)
 {
   g_autoptr(GPtrArray) futures = NULL;
 
@@ -315,11 +321,30 @@ _sysprof_instruments_process_started (GPtrArray        *instruments,
       g_ptr_array_add (futures, _sysprof_instrument_process_started (instrument,
                                                                      recording,
                                                                      pid,
-                                                                     comm));
+                                                                     comm,
+                                                                     is_initial));
     }
 
   if (futures->len == 0)
     return dex_future_new_for_boolean (TRUE);
 
   return dex_future_allv ((DexFuture **)futures->pdata, futures->len);
+}
+
+void
+_sysprof_instruments_process_exited (GPtrArray        *instruments,
+                                     SysprofRecording *recording,
+                                     int               pid)
+{
+  g_return_if_fail (instruments != NULL);
+  g_return_if_fail (SYSPROF_IS_RECORDING (recording));
+  g_return_if_fail (pid > 0);
+
+  for (guint i = 0; i < instruments->len; i++)
+    {
+      SysprofInstrument *instrument = g_ptr_array_index (instruments, i);
+
+      if (SYSPROF_INSTRUMENT_GET_CLASS (instrument)->process_exited)
+        SYSPROF_INSTRUMENT_GET_CLASS (instrument)->process_exited (instrument, recording, pid);
+    }
 }

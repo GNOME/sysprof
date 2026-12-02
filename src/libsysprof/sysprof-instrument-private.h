@@ -36,7 +36,7 @@ struct _SysprofInstrument
 
 struct _SysprofInstrumentClass
 {
-  GObjectClass   parent_class;
+  GObjectClass parent_class;
 
   char      **(*list_required_policy) (SysprofInstrument *self);
   DexFuture  *(*prepare)              (SysprofInstrument *self,
@@ -49,7 +49,11 @@ struct _SysprofInstrumentClass
   DexFuture  *(*process_started)      (SysprofInstrument *self,
                                        SysprofRecording  *recording,
                                        int                pid,
-                                       const char        *comm);
+                                       const char        *comm,
+                                       gboolean           is_initial);
+  void        (*process_exited)       (SysprofInstrument *self,
+                                       SysprofRecording  *recording,
+                                       int                pid);
 };
 
 DexFuture *_sysprof_instruments_acquire_policy  (GPtrArray        *instruments,
@@ -61,9 +65,13 @@ DexFuture *_sysprof_instruments_prepare         (GPtrArray        *instruments,
 DexFuture *_sysprof_instruments_process_started (GPtrArray        *instruments,
                                                  SysprofRecording *recording,
                                                  int               pid,
-                                                 const char       *comm);
+                                                 const char       *comm,
+                                                 gboolean          is_initial);
 DexFuture *_sysprof_instruments_record          (GPtrArray        *instruments,
                                                  SysprofRecording *recording,
                                                  GCancellable     *cancellable);
+void       _sysprof_instruments_process_exited  (GPtrArray        *instruments,
+                                                 SysprofRecording *recording,
+                                                 int               pid);
 
 G_END_DECLS

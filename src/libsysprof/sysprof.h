@@ -83,6 +83,8 @@ G_BEGIN_DECLS
 # include "sysprof-no-symbolizer.h"
 # include "sysprof-power-profile.h"
 # include "sysprof-powercap-usage.h"
+# include "sysprof-perf-map.h"
+# include "sysprof-perf-map-symbolizer.h"
 # include "sysprof-profiler.h"
 # include "sysprof-proxied-instrument.h"
 # include "sysprof-recording.h"

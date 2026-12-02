@@ -183,7 +183,7 @@ record_process_event (SysprofRecording       *recording,
     {
       if (event->comm.pid == event->comm.tid)
         {
-          _sysprof_recording_follow_process (recording, event->comm.pid, string);
+          _sysprof_recording_follow_process (recording, event->comm.pid, string, FALSE);
 
           return sysprof_capture_writer_add_process (writer, time, cpu, event->comm.pid, string);
         }

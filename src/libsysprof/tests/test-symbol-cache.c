@@ -78,6 +78,37 @@ test_code_size (void)
   g_assert_cmpuint (sysprof_symbol_get_code_size (symbol), ==, 0);
 }
 
+static void
+test_system_library_classification (void)
+{
+  g_autoptr(SysprofSymbol) jit = NULL;
+  g_autoptr(SysprofSymbol) library = NULL;
+  g_autoptr(SysprofSymbol) user = NULL;
+
+  jit = _sysprof_symbol_new (g_ref_string_new ("py::fibonacci"),
+                             NULL,
+                             g_ref_string_new ("JIT"),
+                             0x1000,
+                             0x1100,
+                             SYSPROF_SYMBOL_KIND_USER);
+  library = _sysprof_symbol_new (g_ref_string_new ("malloc"),
+                                 NULL,
+                                 g_ref_string_new ("libc.so.6"),
+                                 0x2000,
+                                 0x2100,
+                                 SYSPROF_SYMBOL_KIND_USER);
+  user = _sysprof_symbol_new (g_ref_string_new ("main"),
+                              NULL,
+                              NULL,
+                              0x3000,
+                              0x3100,
+                              SYSPROF_SYMBOL_KIND_USER);
+
+  g_assert_false (_sysprof_symbol_is_system_library (jit));
+  g_assert_true (_sysprof_symbol_is_system_library (library));
+  g_assert_false (_sysprof_symbol_is_system_library (user));
+}
+
 static int
 sort_by_key (gconstpointer a,
              gconstpointer b)
@@ -268,6 +299,7 @@ main (int argc,
 {
   g_test_init (&argc, &argv, NULL);
   g_test_add_func ("/libsysprof/SysprofSymbol/code-size", test_code_size);
+  g_test_add_func ("/libsysprof/SysprofSymbol/system-library-classification", test_system_library_classification);
   g_test_add_func ("/libsysprof/SysprofSymbolCache/interval-tree",
                    test_interval_tree);
   g_test_add_func ("/libsysprof/SysprofSymbolCache/jitmap",

@@ -120,6 +120,10 @@ _sysprof_symbol_is_system_library (SysprofSymbol *symbol)
       return TRUE;
 
     case SYSPROF_SYMBOL_KIND_USER:
+      if (symbol->binary_nick != NULL &&
+          g_str_equal (symbol->binary_nick, "JIT"))
+        return FALSE;
+
       if (symbol->binary_nick != NULL)
         return TRUE;
 

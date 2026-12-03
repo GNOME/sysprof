@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sysprof master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/sysprof/issues/\n"
-"POT-Creation-Date: 2026-11-11 17:13+0000\n"
-"PO-Revision-Date: 2026-11-13 16:12+0100\n"
+"POT-Creation-Date: 2026-12-02 11:55+0000\n"
+"PO-Revision-Date: 2026-12-03 23:41+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian GNOME Translation Team <gnome-si@googlegroups.com>\n"
 "Language: sl_SI\n"
@@ -308,51 +308,51 @@ msgstr "Prenašanje simbolov …"
 msgid "Allocation"
 msgstr "Dodelitev"
 
-#: src/libsysprof/sysprof-document.c:693
+#: src/libsysprof/sysprof-document.c:694
 msgid "Unknown Process"
 msgstr "Neznano opravilo"
 
-#: src/libsysprof/sysprof-document.c:2137
-#: src/libsysprof/sysprof-document.c:2145
+#: src/libsysprof/sysprof-document.c:2148
+#: src/libsysprof/sysprof-document.c:2156
 msgid "Indexing capture data frames"
 msgstr "Indeksiranje podatkovnih okvirjev za zajem"
 
-#: src/libsysprof/sysprof-document.c:2351
+#: src/libsysprof/sysprof-document.c:2362
 msgid "Discovering file system mounts"
 msgstr "Odkrivanje priklopov datotečnega sistema"
 
-#: src/libsysprof/sysprof-document.c:2354
+#: src/libsysprof/sysprof-document.c:2365
 msgid "Discovering process mount namespaces"
 msgstr "Proces odkrivanja imenskih prostorov priklopov"
 
-#: src/libsysprof/sysprof-document.c:2359
+#: src/libsysprof/sysprof-document.c:2370
 msgid "Analyzing process address layouts"
 msgstr "Analiziranje postavitev naslovov procesa"
 
-#: src/libsysprof/sysprof-document.c:2362
+#: src/libsysprof/sysprof-document.c:2373
 msgid "Analyzing process command line"
 msgstr "Analiza ukazne vrstice procesa"
 
-#: src/libsysprof/sysprof-document.c:2365
+#: src/libsysprof/sysprof-document.c:2376
 msgid "Analyzing file system overlays"
 msgstr "Analiziranje prekrivnih elementov datotečnega sistema"
 
-#: src/libsysprof/sysprof-document.c:2368
+#: src/libsysprof/sysprof-document.c:2379
 msgid "Processing counters"
 msgstr "Obdelovanje števcev"
 
-#: src/libsysprof/sysprof-document.c:2389
+#: src/libsysprof/sysprof-document.c:2400
 msgid "Analyzing diagnostics"
 msgstr "Analiziranje diagnostike"
 
-#: src/libsysprof/sysprof-document.c:3648
-#: src/libsysprof/sysprof-document.c:3668
+#: src/libsysprof/sysprof-document.c:3659
+#: src/libsysprof/sysprof-document.c:3679
 #, c-format
 msgid "Recording at %X %x"
 msgstr "Beleženje na %X %x"
 
-#: src/libsysprof/sysprof-document.c:3651
-#: src/libsysprof/sysprof-document.c:3671
+#: src/libsysprof/sysprof-document.c:3662
+#: src/libsysprof/sysprof-document.c:3682
 #, c-format
 msgid "Recording at %s"
 msgstr "Beleženje na %s"
@@ -370,20 +370,20 @@ msgstr "Sporočilo vodila D-Bus"
 msgid "Frame"
 msgstr "Okvir"
 
-#: src/libsysprof/sysprof-document-loader.c:499
+#: src/libsysprof/sysprof-document-loader.c:501
 msgid "Document loaded"
 msgstr "Dokument je naložen"
 
-#: src/libsysprof/sysprof-document-loader.c:530
+#: src/libsysprof/sysprof-document-loader.c:532
 msgid "Loading failed"
 msgstr "Nalaganje je spodletelo"
 
-#: src/libsysprof/sysprof-document-loader.c:542
+#: src/libsysprof/sysprof-document-loader.c:544
 #: src/libsysprof/sysprof-document-symbols.c:291
 msgid "Symbolizing stack traces"
 msgstr "Simbolne sledi sklada"
 
-#: src/libsysprof/sysprof-document-loader.c:611
+#: src/libsysprof/sysprof-document-loader.c:613
 msgid "Loading document"
 msgstr "Poteka nalaganje dokumenta"
 
@@ -438,159 +438,164 @@ msgstr ""
 msgid "--merge requires at least 2 filename arguments"
 msgstr "--merge zahteva vsaj dve imeni datotek kot argumenta"
 
-#: src/sysprof-cli/sysprof-cli.c:331
+#: src/sysprof-cli/sysprof-cli.c:332
 msgid "Disable CPU throttling while profiling [Deprecated for --power-profile]"
 msgstr ""
 "Onemogoči omejevanja CPE-ja med profiliranjem [opuščeno za --power-profile]"
 
-#: src/sysprof-cli/sysprof-cli.c:332
+#: src/sysprof-cli/sysprof-cli.c:333
 msgid "Make sysprof specific to a task [Deprecated]"
 msgstr "Naj bo sysprof specifičen za opravilo [opuščeno]"
 
-#: src/sysprof-cli/sysprof-cli.c:332 src/sysprof/sysprof-frame-utility.ui:109
+#: src/sysprof-cli/sysprof-cli.c:333 src/sysprof/sysprof-frame-utility.ui:109
 #: src/sysprof/sysprof-logs-section.ui:181
 #: src/sysprof/sysprof-processes-section.ui:289
 #: src/sysprof/sysprof-traceables-utility.ui:52
 msgid "PID"
 msgstr "PID"
 
-#: src/sysprof-cli/sysprof-cli.c:333
+#: src/sysprof-cli/sysprof-cli.c:334
 msgid "Run a command and profile the process"
 msgstr "Zaženite ukaz in profilirajte postopek"
 
-#: src/sysprof-cli/sysprof-cli.c:333
+#: src/sysprof-cli/sysprof-cli.c:334
 msgid "COMMAND"
 msgstr "UKAZ"
 
-#: src/sysprof-cli/sysprof-cli.c:334
+#: src/sysprof-cli/sysprof-cli.c:335
 msgid ""
 "Set environment variable for spawned process. Can be used multiple times."
 msgstr ""
 "Nastavite spremenljivko okolja za drstitveni proces. Lahko se uporablja "
 "večkrat."
 
-#: src/sysprof-cli/sysprof-cli.c:334
+#: src/sysprof-cli/sysprof-cli.c:335
 msgid "VAR=VALUE"
 msgstr "SPREMENLJIVKA=VREDNOST"
 
-#: src/sysprof-cli/sysprof-cli.c:335
+#: src/sysprof-cli/sysprof-cli.c:336
 msgid "Force overwrite the capture file"
 msgstr "Vsili prepis datoteke za zajem"
 
-#: src/sysprof-cli/sysprof-cli.c:336
+#: src/sysprof-cli/sysprof-cli.c:337
 msgid "Disable recording of battery statistics"
 msgstr "Onemogoči beleženje statistike baterije"
 
-#: src/sysprof-cli/sysprof-cli.c:337
+#: src/sysprof-cli/sysprof-cli.c:338
 msgid "Disable recording of CPU statistics"
 msgstr "Onemogoči beleženje statistike CPE"
 
-#: src/sysprof-cli/sysprof-cli.c:338
+#: src/sysprof-cli/sysprof-cli.c:339
 msgid "Disable recording of Disk statistics"
 msgstr "Onemogoči beleženje statistike diska"
 
-#: src/sysprof-cli/sysprof-cli.c:339
+#: src/sysprof-cli/sysprof-cli.c:340
 msgid "Do not record stacktraces using Linux perf"
 msgstr "Ne beleži sledi skladov z Linux perf"
 
-#: src/sysprof-cli/sysprof-cli.c:340
+#: src/sysprof-cli/sysprof-cli.c:341
 msgid "Do not append symbol name information from local machine"
 msgstr "Ne dodajaj podatkov o imenu simbola iz krajevne naprave"
 
-#: src/sysprof-cli/sysprof-cli.c:341
+#: src/sysprof-cli/sysprof-cli.c:342
 msgid "Record precise CPU memory loads (supported Intel PMUs)"
 msgstr ""
 "Beleži natančne obremenitve pomnilnike CPE (podprti so Intelovi PMU-ji)"
 
-#: src/sysprof-cli/sysprof-cli.c:342
+#: src/sysprof-cli/sysprof-cli.c:343
 msgid "Disable recording of memory statistics"
 msgstr "Onemogoči beleženje statistike pomnilnika"
 
-#: src/sysprof-cli/sysprof-cli.c:343
+#: src/sysprof-cli/sysprof-cli.c:344
 msgid "Disable recording of network statistics"
 msgstr "Onemogoči beleženje statistike omrežja"
 
-#: src/sysprof-cli/sysprof-cli.c:344
+#: src/sysprof-cli/sysprof-cli.c:345
 msgid "Set SYSPROF_TRACE_FD environment for subprocess"
 msgstr "Nastavi okolje SYSPROF_TRACE_FD za podproces"
 
-#: src/sysprof-cli/sysprof-cli.c:345
+#: src/sysprof-cli/sysprof-cli.c:346
 msgid "Track DRM scheduler jobs"
 msgstr "Spremljaj posle razporejevalnika DRM"
 
-#: src/sysprof-cli/sysprof-cli.c:346
+#: src/sysprof-cli/sysprof-cli.c:347
 msgid "Track when processes are scheduled"
 msgstr "Spremljaj, kdaj so procesi načrtovani"
 
-#: src/sysprof-cli/sysprof-cli.c:347
+#: src/sysprof-cli/sysprof-cli.c:348
 msgid "Profile the D-Bus session bus"
 msgstr "Profiliraj vodilo seje D-Bus"
 
-#: src/sysprof-cli/sysprof-cli.c:348
+#: src/sysprof-cli/sysprof-cli.c:349
 msgid "Profile the D-Bus system bus"
 msgstr "Profiliraj sistemsko vodilo D-Bus"
 
-#: src/sysprof-cli/sysprof-cli.c:349
+#: src/sysprof-cli/sysprof-cli.c:350
 msgid "Set GJS_TRACE_FD environment to trace GJS processes"
 msgstr "Nastavi okoljsko spremenljivko GJS_TRACE_FD za sledenje procesom GJS"
 
-#: src/sysprof-cli/sysprof-cli.c:350
+#: src/sysprof-cli/sysprof-cli.c:351
 msgid "Set GTK_TRACE_FD environment to trace a GTK application"
 msgstr "Nastavi okoljsko spremenljivko GTK_TRACE_FD za sledenje programu GTK"
 
-#: src/sysprof-cli/sysprof-cli.c:351
+#: src/sysprof-cli/sysprof-cli.c:352
 msgid "Include RAPL energy statistics"
 msgstr "Vključi statistiko energije RAPL"
 
-#: src/sysprof-cli/sysprof-cli.c:352
+#: src/sysprof-cli/sysprof-cli.c:353
 msgid "Profile memory allocations and frees"
 msgstr "Dodeljevanje in sproščanje pomnilnika profila"
 
-#: src/sysprof-cli/sysprof-cli.c:353
+#: src/sysprof-cli/sysprof-cli.c:354
+#, fuzzy
+msgid "Collect perf-map symbols for recorded processes"
+msgstr "Zberi simbole perf-map za posnete procese"
+
+#: src/sysprof-cli/sysprof-cli.c:355
 msgid "Connect to org.gnome.Shell for profiler statistics"
 msgstr "Poveži se z org.gnome.Shell za statistiko profilnikov"
 
-#: src/sysprof-cli/sysprof-cli.c:354
+#: src/sysprof-cli/sysprof-cli.c:356
 msgid "Record DRM vblank boundaries"
 msgstr "Beleži meje vblank DRM"
 
-#: src/sysprof-cli/sysprof-cli.c:355
+#: src/sysprof-cli/sysprof-cli.c:357
 msgid "Track performance of the applications main loop"
 msgstr "Spremljaj hitrost delovanja glavne zanke programov"
 
-#: src/sysprof-cli/sysprof-cli.c:357
+#: src/sysprof-cli/sysprof-cli.c:359
 msgid "Merge all provided *.syscap files and write to stdout"
 msgstr "Združi vse ponujene datoteke *.syscap in piši v stdout"
 
-#: src/sysprof-cli/sysprof-cli.c:358
+#: src/sysprof-cli/sysprof-cli.c:360
 msgid "Print the sysprof-cli version and exit"
 msgstr "Izpiši podatke o različici sysprof-cli in končaj"
 
-#: src/sysprof-cli/sysprof-cli.c:359
+#: src/sysprof-cli/sysprof-cli.c:361
 msgid "The size of the buffer in pages (1 = 1 page)"
 msgstr "Velikost medpomnilnika v straneh (1 = 1 stran)"
 
-#: src/sysprof-cli/sysprof-cli.c:360
+#: src/sysprof-cli/sysprof-cli.c:362
 msgid "Additional D-Bus address to monitor"
 msgstr "Dodatni naslov D-Bus za nadzor"
 
-#: src/sysprof-cli/sysprof-cli.c:361
+#: src/sysprof-cli/sysprof-cli.c:363
 msgid "Stack size to copy for unwinding in user-space"
 msgstr "Velikost sklada za kopiranje za sprostitev uporabniškega prostora"
 
-#: src/sysprof-cli/sysprof-cli.c:362
+#: src/sysprof-cli/sysprof-cli.c:364
 msgid "Do not use debuginfod to resolve symbols"
 msgstr "Ne uporabljaj debuginfod za razreševanje simbolov"
 
-#: src/sysprof-cli/sysprof-cli.c:363
+#: src/sysprof-cli/sysprof-cli.c:365
 msgid "Do not use Sysprofd to acquire privileges"
 msgstr "Ne uporabljajte Sysprofd za pridobivanje pravic"
 
-#: src/sysprof-cli/sysprof-cli.c:394
+#: src/sysprof-cli/sysprof-cli.c:396
 msgid "[CAPTURE_FILE] [-- COMMAND ARGS] — Sysprof"
 msgstr "[DATOTEKA_ZAJEMA] [-- UKAZ ARGUMENTI] — Sysprof"
 
-#: src/sysprof-cli/sysprof-cli.c:397
+#: src/sysprof-cli/sysprof-cli.c:399
 msgid ""
 "\n"
 "Examples:\n"
@@ -620,13 +625,13 @@ msgstr ""
 "  # kjer je stack-size večkratnik page-size\n"
 "  sysprof-cli —stack-size=8192\n"
 
-#: src/sysprof-cli/sysprof-cli.c:437
+#: src/sysprof-cli/sysprof-cli.c:439
 #, c-format
 msgid "Too many arguments were passed to sysprof-cli:"
 msgstr "Preveč argumentov je bilo posredovanih sysprof-cli:"
 
 #. Translators: %s is a file name.
-#: src/sysprof-cli/sysprof-cli.c:495
+#: src/sysprof-cli/sysprof-cli.c:497
 #, c-format
 msgid "%s exists. Use --force to overwrite\n"
 msgstr "%s obstaja. Uporabite --force za prepisovanje\n"

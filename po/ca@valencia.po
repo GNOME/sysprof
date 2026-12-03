@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: sysprof sysprof-51\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/sysprof/issues/\n"
 "POT-Creation-Date: 2026-09-13 21:33+0000\n"
-"PO-Revision-Date: 2026-11-30 12:02+0000\n"
+"PO-Revision-Date: 2026-12-03 13:56+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan (Valencian) <Catalan>\n"
 "Language: ca@valencia\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Minairó 1.16.0\n"
+"X-Generator: Minairó 1.17.0\n"
 
 #: data/org.gnome.Sysprof.desktop.in.in:3
 #: data/org.gnome.Sysprof.metainfo.xml.in.in:6
@@ -476,7 +476,7 @@ msgstr "Inhabilita l'enregistrament de les estadístiques del disc"
 
 #: src/sysprof-cli/sysprof-cli.c:334
 msgid "Do not record stacktraces using Linux perf"
-msgstr "No registris les traces de pila utilitzant Linux perf"
+msgstr "No registres les traces de pila utilitzant Linux perf"
 
 #: src/sysprof-cli/sysprof-cli.c:335
 msgid "Do not append symbol name information from local machine"
@@ -557,11 +557,11 @@ msgstr "Mida de la pila a copiar per a desconnectar a l'espai d'usuari"
 
 #: src/sysprof-cli/sysprof-cli.c:354
 msgid "Do not use debuginfod to resolve symbols"
-msgstr "No usis el «debuginfod» per resoldre els símbols"
+msgstr "No uses el «debuginfod» per resoldre els símbols"
 
 #: src/sysprof-cli/sysprof-cli.c:355
 msgid "Do not use Sysprofd to acquire privileges"
-msgstr "No usis el Sysprofd per obtindre privilegis"
+msgstr "No uses el Sysprofd per obtindre privilegis"
 
 #: src/sysprof-cli/sysprof-cli.c:386
 msgid "[CAPTURE_FILE] [-- COMMAND ARGS] — Sysprof"
@@ -1566,7 +1566,7 @@ msgstr ""
 
 #: src/sysprof/sysprof-recording-pad.ui:71
 msgid "Stop Recording"
-msgstr "Atura l'enregistrament"
+msgstr "Para l'enregistrament"
 
 #: src/sysprof/sysprof-samples-section.ui:4
 msgid "Time Profiler"

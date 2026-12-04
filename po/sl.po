@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: sysprof master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/sysprof/issues/\n"
 "POT-Creation-Date: 2026-12-02 11:55+0000\n"
-"PO-Revision-Date: 2026-12-03 23:41+0100\n"
+"PO-Revision-Date: 2026-12-04 09:29+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian GNOME Translation Team <gnome-si@googlegroups.com>\n"
 "Language: sl_SI\n"
@@ -547,7 +547,6 @@ msgid "Profile memory allocations and frees"
 msgstr "Dodeljevanje in sproščanje pomnilnika profila"
 
 #: src/sysprof-cli/sysprof-cli.c:354
-#, fuzzy
 msgid "Collect perf-map symbols for recorded processes"
 msgstr "Zberi simbole perf-map za posnete procese"
 

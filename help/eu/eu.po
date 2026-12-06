@@ -1,18 +1,18 @@
 # Basque translation for sysprof.
 # Copyright (C) 2023 sysprof's COPYRIGHT HOLDER
 # This file is distributed under the same license as the sysprof package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Asier Saratsua Garmendia <asiersarasua@ni.eus>, 2023, 2026.
 #
 msgid ""
 msgstr "Project-Id-Version: sysprof sysprof-45\n"
-"POT-Creation-Date: 2023-10-30 11:02+0000\n"
-"PO-Revision-Date: 2023-101-3002 11:02+0000\n"
-"Last-Translator: Asier Sarasua Garmendia <asiersarasua@ni.eus>\n"
+"POT-Creation-Date: 2026-12-03 17:43+0000\n"
+"PO-Revision-Date: 2026-12-06 11:02+0000\n"
+"Last-Translator: Asier Saratsua Garmendia <asiersarasua@ni.eus>\n"
 "Language-Team: Basque <librezale@librezale.eus>\n"
+"Language: eu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: eu\n"
 
 #. Put one translator per line, in the form NAME <EMAIL>, YEAR1, YEAR2
 msgctxt "_"
@@ -137,7 +137,7 @@ msgid ""
 "application does not interact much with the host system, you may have more "
 "success by using <app>Sysprof</app> to <link href=\"profiling#new-process-"
 "profiling\">spawn a new process</link>."
-msgstr ""
+msgstr "<app>Sysprof</app> aplikazioak zure sistema profilatzen duenean, exekutatzen ari diren aplikazio guztien pila-informazioa erregistratzen du, baita Linux kernelarena ere. Kasu batzuetan hori nahasgarria suertatu daiteke, batez ere prozesu bakar baten informazioa ikusi nahi baduzu. Zure aplikazioak ez badu lan askorik egiten sistema ostalariarekin, agian hobe duzu <app>Sysprof</app> erabiltzen baduzu <link href=\"profiling#new-process-profiling\">prozesu berri bat abiarazteko</link>."
 
 #. (itstool) path: section/p
 #: C/profiling.page:18
@@ -267,12 +267,12 @@ msgid ""
 "If you see <em>- - Context Switch - -</em> in your results, that means that "
 "the application transitioned into or from the Linux kernel. There can be "
 "many reasons for this such as a <em>syscall</em> or <em>signal</em>."
-msgstr ""
+msgstr "Zure emaitzetan <em>- - Context Switch - -</em> ikusten baduzu, horrek esan nahi du aplikazioak Linux kernelera edo kerneletik trantsizionatu duela. Hainbat arrazoi egon daitezke horretarako, adibidez <em>syscall</em> edo <em>signal</em> bat."
 
 #. (itstool) path: page/title
 #: C/faq.page:9
 msgid "What does heap mean?"
-msgstr "Zer esan nahi \"pila\" hitzak?"
+msgstr "Zer esan nahi \"pila\" (heap) hitzak?"
 
 #. (itstool) path: section/title
 #: C/faq.page:12
@@ -286,7 +286,7 @@ msgid ""
 "program's heap (where <code>malloc</code> allocates memory) rather than the "
 "code section (where executable code normally lives.) There are several "
 "possible explanations."
-msgstr ""
+msgstr "Horrek esan nahi du sysprof aplikazioak uste duela funtzio bat programaren pilaren tokiren batetik deitu dela (non <code>malloc</code> kodeak memoria esleitzen duen) eta ez kode-sekziotik (non kode exekutagarria normalean egoten den). Azalpen bat baino gehiago egon daiteke horretarako."
 
 #. (itstool) path: section/title
 #: C/faq.page:22

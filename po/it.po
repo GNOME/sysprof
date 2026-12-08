@@ -2,38 +2,52 @@
 # Copyright (C) 2018-2019 sysprof's COPYRIGHT HOLDER
 # This file is distributed under the same license as the sysprof package.
 # Gianvito Cavasoli <gianvito@gmx.it>, 2018-2019.
+# Salvatore Cocuzza <info@salvatorecocuzza.it>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: sysprof\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/sysprof/issues\n"
-"POT-Creation-Date: 2019-01-30 22:27+0000\n"
-"PO-Revision-Date: 2019-02-27 14:38+0100\n"
-"Last-Translator: Gianvito Cavasoli <gianvito@gmx.it>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/sysprof/issues/\n"
+"POT-Creation-Date: 2026-03-18 15:56+0000\n"
+"PO-Revision-Date: 2026-04-06 12:00+0200\n"
+"Last-Translator: Salvatore Cocuzza <info@salvatorecocuzza.it>\n"
 "Language-Team: Italiano <gnome-it-list@gnome.org>\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Gtranslator 3.30.1\n"
+"X-Generator: Manual\n"
 
-#: data/org.gnome.Sysprof2.appdata.xml.in:5
-#: data/org.gnome.Sysprof2.desktop.in:4 src/resources/ui/sp-window.ui:12
-#: src/resources/ui/sp-window.ui:20 src/sp-application.c:192
-#: src/sp-application.c:339
+#: data/org.gnome.Sysprof.desktop.in.in:3
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:6
+#: src/sysprof/sysprof-application.c:268 src/sysprof/sysprof-application.c:316
+#: src/sysprof/sysprof-recording-pad.ui:20 src/sysprof/sysprof-window.c:253
 msgid "Sysprof"
 msgstr "Sysprof"
 
-#: data/org.gnome.Sysprof2.appdata.xml.in:6
-msgid "Profiler for an application or entire system"
-msgstr "Profilatore per un'applicazione o per l'intero sistema"
+#: data/org.gnome.Sysprof.desktop.in.in:4 src/sysprof/sysprof-greeter.ui:83
+msgid "Profiler"
+msgstr "Profilatore"
 
-#: data/org.gnome.Sysprof2.appdata.xml.in:9
-msgid "The GNOME Foundation"
-msgstr "La fondazione GNOME"
+#: data/org.gnome.Sysprof.desktop.in.in:5
+msgid "Profile an application or entire system."
+msgstr "Profila un'applicazione o l'intero sistema."
 
-#: data/org.gnome.Sysprof2.appdata.xml.in:12
+#: data/org.gnome.Sysprof.desktop.in.in:20
+msgid "Start New Recording"
+msgstr "Inizia nuova registrazione"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:7
+msgid "Profile an application or entire system"
+msgstr "Profila un'applicazione o l'intero sistema"
+
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:11
+msgid "Christian Hergert"
+msgstr "Christian Hergert"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:17
 msgid ""
 "Sysprof allows you to profile applications to aid in debugging and "
 "optimization."
@@ -41,556 +55,1689 @@ msgstr ""
 "Sysprof consente di profilare le applicazioni per facilitare il debug e "
 "l'ottimizzazione."
 
-#: data/org.gnome.Sysprof2.desktop.in:5
-msgid "Profiler"
-msgstr "Profilatore"
+#: src/libsysprof/sysprof-category-summary.c:136
+msgid "Uncategorized"
+msgstr "Non categorizzato"
 
-#: data/org.gnome.Sysprof2.desktop.in:6
-msgid "Profile an application or entire system."
-msgstr "Profila un'applicazione o l'intero sistema."
+#: src/libsysprof/sysprof-category-summary.c:139
+msgid "Accessibility"
+msgstr "Accessibilità"
 
-#. Translators: Do NOT translate or transliterate this text (this is an icon file name)!
-#: data/org.gnome.Sysprof2.desktop.in:10
-msgid "org.gnome.Sysprof"
-msgstr "org.gnome.Sysprof"
+#: src/libsysprof/sysprof-category-summary.c:142
+msgid "Actions"
+msgstr "Azioni"
 
-#: data/org.gnome.sysprof2.gschema.xml:5
-msgid "Window size"
-msgstr "Dimensione finestra"
+#: src/libsysprof/sysprof-category-summary.c:145
+msgid "Crash Handler"
+msgstr "Gestore crash"
 
-#: data/org.gnome.sysprof2.gschema.xml:6
-msgid "Window size (width and height)."
-msgstr "Dimensione finestra (larghezza e altezza)."
+#: src/libsysprof/sysprof-category-summary.c:148
+msgid "Context Switches"
+msgstr "Cambi di contesto"
 
-#: data/org.gnome.sysprof2.gschema.xml:10
-msgid "Window position"
-msgstr "Posizione finestra"
+#: src/libsysprof/sysprof-category-summary.c:151
+msgid "CSS"
+msgstr "CSS"
 
-#: data/org.gnome.sysprof2.gschema.xml:11
-msgid "Window position (x and y)."
-msgstr "Posizione finestra (x e y)."
+#: src/libsysprof/sysprof-category-summary.c:154
+#: src/sysprof/sysprof-greeter.ui:396 src/sysprof/sysprof-window.ui:387
+msgid "Graphics"
+msgstr "Grafica"
 
-#: data/org.gnome.sysprof2.gschema.xml:15
-msgid "Window maximized"
-msgstr "Finestra massimizzata"
+#: src/libsysprof/sysprof-category-summary.c:157
+msgid "Icons"
+msgstr "Icone"
 
-#: data/org.gnome.sysprof2.gschema.xml:16
-msgid "Window maximized state"
-msgstr "Stato finestra massimizzata"
+#: src/libsysprof/sysprof-category-summary.c:160
+msgid "Input"
+msgstr "Input"
 
-#: data/org.gnome.sysprof2.gschema.xml:20
-msgid "Last Spawn Program"
-msgstr "Ultimo programma generato"
+#: src/libsysprof/sysprof-category-summary.c:163
+msgid "IO"
+msgstr "I/O"
 
-#: data/org.gnome.sysprof2.gschema.xml:21
-msgid ""
-"The last spawned program, which will be set in the UI upon restart of the "
-"application."
-msgstr ""
-"L'ultimo programma generato, che sarà impostato nell'interfaccia utente al "
-"riavvio dell'applicazione."
+#: src/libsysprof/sysprof-category-summary.c:166
+msgid "IPC"
+msgstr "IPC"
 
-#: data/org.gnome.sysprof2.gschema.xml:25
-msgid "Last Spawn Inherit Environment"
-msgstr "Eredita ultimo ambiente generato"
+#: src/libsysprof/sysprof-category-summary.c:169
+msgid "JavaScript"
+msgstr "JavaScript"
 
-#: data/org.gnome.sysprof2.gschema.xml:26
-msgid "If the last spawned environment inherits the parent environment."
-msgstr "Indica se l'ultimo ambiente generato eredita l'ambiente genitore."
+#: src/libsysprof/sysprof-category-summary.c:172
+msgid "Kernel"
+msgstr "Kernel"
 
-#: data/org.gnome.sysprof2.gschema.xml:30
-msgid "Last Spawn Environment"
-msgstr "Ultimo ambiente generato"
+#: src/libsysprof/sysprof-category-summary.c:175
+msgid "Layout"
+msgstr "Layout"
 
-#: data/org.gnome.sysprof2.gschema.xml:31
-msgid ""
-"The last spawned environment, which will be set in the UI upon restart of "
-"the application."
-msgstr ""
-"L'ultimo ambiente generato, che sarà impostato nell'interfaccia utente al "
-"riavvio dell'applicazione."
+#: src/libsysprof/sysprof-category-summary.c:178
+msgid "Locking"
+msgstr "Blocchi"
 
-#: data/org.gnome.sysprof2.policy.in:13
-msgid "Open a perf event stream"
-msgstr "Apri un flusso di eventi perf"
+#: src/libsysprof/sysprof-category-summary.c:181
+msgid "Main Loop"
+msgstr "Ciclo principale"
 
-#: data/org.gnome.sysprof2.policy.in:14
-msgid "Authentication is required to access system performance counters."
-msgstr ""
-"È richiesta l'autenticazione per accedere ai contatori delle prestazioni del "
-"sistema."
+#: src/libsysprof/sysprof-category-summary.c:184
+msgid "Memory"
+msgstr "Memoria"
 
-#: data/org.gnome.sysprof2.policy.in:24
-msgid "Get a list of kernel symbols and their address"
-msgstr "Ottieni un elenco di simboli del kernel e i loro indirizzi"
+#: src/libsysprof/sysprof-category-summary.c:187
+msgid "Paint"
+msgstr "Disegno"
 
-#: data/org.gnome.sysprof2.policy.in:25
-msgid "Authentication is required to access Linux kernel information."
-msgstr ""
-"È richiesta l'autenticazione per accedere alle informazioni del kernel di "
-"Linux."
+#: src/libsysprof/sysprof-category-summary.c:190
+msgid "Type System"
+msgstr "Sistema dei tipi"
 
-#: lib/callgraph/sp-callgraph-profile.c:426
-msgid "Sysprof was unable to generate a callgraph from the system capture."
-msgstr ""
-"L'applicazione non è stata in grado di generare un grafico di chiamata "
-"dall'acquisizione di sistema."
+#: src/libsysprof/sysprof-category-summary.c:193
+msgid "Unwindable"
+msgstr "Svolgibile"
 
-#: lib/resources/ui/sp-callgraph-view.ui:24
-msgid "Functions"
-msgstr "Funzioni"
+#: src/libsysprof/sysprof-category-summary.c:196
+msgid "Windowing"
+msgstr "Finestre"
 
-#: lib/resources/ui/sp-callgraph-view.ui:40
-#: lib/resources/ui/sp-callgraph-view.ui:101
-#: lib/resources/ui/sp-callgraph-view.ui:156
-msgid "Self"
-msgstr "Propria"
+#: src/libsysprof/sysprof-debuginfod-task.c:97
+msgid "Downloading Symbols…"
+msgstr "Scaricamento simboli…"
 
-#: lib/resources/ui/sp-callgraph-view.ui:56
-#: lib/resources/ui/sp-callgraph-view.ui:117
-msgid "Total"
-msgstr "Totale"
+#: src/libsysprof/sysprof-document-allocation.c:151
+msgid "Allocation"
+msgstr "Allocazione"
 
-#: lib/resources/ui/sp-callgraph-view.ui:85
-msgid "Callers"
-msgstr "Chiamanti"
+#: src/libsysprof/sysprof-document.c:570
+msgid "Unknown Process"
+msgstr "Processo sconosciuto"
 
-#: lib/resources/ui/sp-callgraph-view.ui:148
-msgid "Descendants"
-msgstr "Derivanti"
+#: src/libsysprof/sysprof-document.c:1251
+#: src/libsysprof/sysprof-document.c:1287
+msgid "Indexing capture data frames"
+msgstr "Indicizzazione dei fotogrammi dei dati di acquisizione"
 
-#: lib/resources/ui/sp-callgraph-view.ui:172
-msgid "Cumulative"
-msgstr "Cumulativo"
+#: src/libsysprof/sysprof-document.c:1473
+msgid "Discovering file system mounts"
+msgstr "Rilevamento mount del file system"
 
-#: lib/resources/ui/sp-empty-state-view.ui:22
-msgid "Welcome to Sysprof"
-msgstr "Benvenuti su Sysprof"
+#: src/libsysprof/sysprof-document.c:1476
+msgid "Discovering process mount namespaces"
+msgstr "Rilevamento dei namespace di mount del processo"
 
-#: lib/resources/ui/sp-empty-state-view.ui:39
-msgid "Start profiling your system with the <b>Record</b> button above"
-msgstr ""
-"Inizia a profilare il sistema con il pulsante <b>Registra</b> qui sopra"
+#: src/libsysprof/sysprof-document.c:1479
+msgid "Analyzing process address layouts"
+msgstr "Analisi dei layout degli indirizzi del processo"
 
-#: lib/resources/ui/sp-failed-state-view.ui:22
-msgid "Ouch, that hurt!"
-msgstr "Attenzione!"
+#: src/libsysprof/sysprof-document.c:1482
+msgid "Analyzing process command line"
+msgstr "Analisi della riga di comando del processo"
 
-#: lib/resources/ui/sp-failed-state-view.ui:39
-msgid "Something unexpectedly went wrong while trying to profile your system."
-msgstr ""
-"Qualcosa di imprevisto è accaduto durante il tentativo di profilazione del "
-"sistema."
+#: src/libsysprof/sysprof-document.c:1485
+msgid "Analyzing file system overlays"
+msgstr "Analisi degli overlay del file system"
 
-#. Translators: This is the description for a switch.
-#: lib/resources/ui/sp-profiler-menu-button.ui:58
-msgid "Profile my _entire system"
-msgstr "Profila l'_intero sistema"
+#: src/libsysprof/sysprof-document.c:1488
+msgid "Processing counters"
+msgstr "Elaborazione dei contatori"
 
-#. Translators: This is the placeholder in a search entry.
-#: lib/resources/ui/sp-profiler-menu-button.ui:95
-msgid "Search"
-msgstr "Cerca"
-
-#: lib/resources/ui/sp-profiler-menu-button.ui:121
-msgid "Existing Process"
-msgstr "Processo esistente"
-
-#: lib/resources/ui/sp-profiler-menu-button.ui:131
-msgid "Command Line"
-msgstr "Riga di comando"
-
-#: lib/resources/ui/sp-profiler-menu-button.ui:150
-msgid "Environment"
-msgstr "Ambiente"
-
-#. Translators: This is a check button.
-#: lib/resources/ui/sp-profiler-menu-button.ui:164
-msgid "Inherit current environment"
-msgstr "Eredita ambiente attuale"
-
-#: lib/resources/ui/sp-profiler-menu-button.ui:182
-msgid "Key"
-msgstr "Tasto"
-
-#: lib/resources/ui/sp-profiler-menu-button.ui:197
-msgid "Value"
-msgstr "Valore"
-
-#: lib/resources/ui/sp-profiler-menu-button.ui:215
-#: lib/widgets/sp-profiler-menu-button.c:118
-msgid "New Process"
-msgstr "Nuovo processo"
-
-#: lib/resources/ui/sp-recording-state-view.ui:22
-msgid "00:00"
-msgstr "00:00"
-
-#: lib/resources/ui/sp-recording-state-view.ui:39
-msgid ""
-"Did you know you can use <a href=\"help:sysprof\">sysprof-cli</a> to record?"
-msgstr ""
-"Sapete che si può usare <a href=\"help:sysprof\">sysprof-cli</a> per "
-"registrare?"
-
-#: lib/sources/sp-perf-source.c:478
+#: src/libsysprof/sysprof-document.c:2480
+#: src/libsysprof/sysprof-document.c:2499
 #, c-format
-msgid "Sysprof failed to find field “%s”."
-msgstr "Ricerca del campo «%s» non riuscita."
+msgid "Recording at %X %x"
+msgstr "Registrazione alle %X %x"
 
-#: lib/sources/sp-perf-source.c:491
+#: src/libsysprof/sysprof-document.c:2483
+#: src/libsysprof/sysprof-document.c:2502
 #, c-format
-msgid "Sysprof failed to parse offset for “%s”."
-msgstr "Analisi dell'offset di «%s» non riuscita."
+msgid "Recording at %s"
+msgstr "Registrazione alle %s"
 
-#: lib/sources/sp-perf-source.c:555
+#: src/libsysprof/sysprof-document-dbus-message.c:152
+msgid "D-Bus Message"
+msgstr "Messaggio D-Bus"
+
+#: src/libsysprof/sysprof-document-frame.c:139
+msgid "Frame"
+msgstr "Fotogramma"
+
+#: src/libsysprof/sysprof-document-loader.c:499
+msgid "Document loaded"
+msgstr "Documento caricato"
+
+#: src/libsysprof/sysprof-document-loader.c:530
+msgid "Loading failed"
+msgstr "Caricamento non riuscito"
+
+#: src/libsysprof/sysprof-document-loader.c:542
+#: src/libsysprof/sysprof-document-symbols.c:276
+msgid "Symbolizing stack traces"
+msgstr "Simbolizzazione delle tracce dello stack"
+
+#: src/libsysprof/sysprof-document-loader.c:611
+msgid "Loading document"
+msgstr "Caricamento documento"
+
+#: src/libsysprof/sysprof-document-log.c:85
+msgid "Log"
+msgstr "Registro"
+
+#: src/libsysprof/sysprof-document-mark.c:134
+msgid "Mark"
+msgstr "Contrassegno"
+
+#: src/libsysprof/sysprof-document-process.c:293
 #, c-format
-msgid "Sysprof failed to get perf_event ID."
-msgstr "Recupero dell'identificativo di perf_event non riuscito."
+msgid "%s [Process %d]"
+msgstr "%s [Processo %d]"
 
-#: lib/sources/sp-perf-source.c:664
-#, c-format
-msgid ""
-"Sysprof requires authorization to access your computers performance counters."
-msgstr ""
-"L'applicazione richide l'autorizzazione per accedere ai contatori delle "
-"prestazioni del computer."
-
-#: lib/sources/sp-perf-source.c:669
-#, c-format
-msgid "An error occurred while attempting to access performance counters: %s"
-msgstr ""
-"Si è verificato un errore durante il tentativo di accedere ai contatori "
-"delle prestazioni: %s"
-
-#. Translators: CPU is the processor.
-#: lib/visualizers/sp-visualizer-list.c:294
-msgid "CPU"
-msgstr "CPU"
-
-#: lib/visualizers/sp-visualizer-list.c:309
-msgid "Memory Used"
-msgstr "Memoria usata"
-
-#. Translators: FPS is frames per second.
-#: lib/visualizers/sp-visualizer-list.c:327
-msgid "FPS"
-msgstr "FPS"
-
-#: lib/widgets/sp-profiler-menu-button.c:116
-#: lib/widgets/sp-profiler-menu-button.c:131
-msgid "All Processes"
-msgstr "Tutti i processi"
-
-#. Translators: %d is the PID of the process.
-#: lib/widgets/sp-profiler-menu-button.c:138
+#: src/libsysprof/sysprof-document-process.c:295
 #, c-format
 msgid "Process %d"
 msgstr "Processo %d"
 
-#. Translators: %u is the number (amount) of processes.
-#: lib/widgets/sp-profiler-menu-button.c:144
+#: src/libsysprof/sysprof-document-sample.c:136
+msgid "Sample"
+msgstr "Campione"
+
+#: src/libsysprof/sysprof-system-logs.c:171
+msgid "System Logs"
+msgstr "Registri di sistema"
+
+#: src/libsysprof/sysprof-system-logs.c:172
+msgid "Recording system logs is not supported on your platform."
+msgstr "La registrazione dei registri di sistema non è supportata su questa piattaforma."
+
+#: src/libsysprof/sysprof-tracer.c:65
+msgid "Tracer"
+msgstr "Tracciatore"
+
+#: src/libsysprof/sysprof-tracer.c:66
+msgid ""
+"Tracing requires spawning a program compiled with ‘-finstrument-functions’. "
+"Tracing will not be available."
+msgstr "Il tracciamento richiede l'avvio di un programma compilato con «-finstrument-functions». Il tracciamento non sarà disponibile."
+
+#: src/sysprof-cli/sysprof-cli.c:120
 #, c-format
-msgid "%u Process"
-msgid_plural "%u Processes"
-msgstr[0] "%u processo"
-msgstr[1] "%u processi"
+msgid "--merge requires at least 2 filename arguments"
+msgstr "--merge richiede almeno 2 nomi di file come argomenti"
 
-#: lib/widgets/sp-profiler-menu-button.c:815
-msgid "The command line arguments provided are invalid"
-msgstr "Gli argomenti della riga di comando forniti non sono validi"
+#: src/sysprof-cli/sysprof-cli.c:319
+msgid "Disable CPU throttling while profiling [Deprecated for --power-profile]"
+msgstr "Disabilita il throttling della CPU durante la profilazione [Deprecato per --power-profile]"
 
-#: src/resources/gtk/help-overlay.ui:8
-msgctxt "shortcut window"
-msgid "Sysprof Shortcuts"
-msgstr "Scorciatoie applicazione"
+#: src/sysprof-cli/sysprof-cli.c:320
+msgid "Make sysprof specific to a task [Deprecated]"
+msgstr "Rende sysprof specifico per un'attività [Deprecato]"
 
-#: src/resources/gtk/help-overlay.ui:12
-msgctxt "shortcut window"
-msgid "Recording"
-msgstr "Registrazione"
-
-#: src/resources/gtk/help-overlay.ui:16
-msgctxt "shortcut window"
-msgid "Stop recording"
-msgstr "Interrompe la registrazione"
-
-#: src/resources/gtk/help-overlay.ui:25
-msgctxt "shortcut window"
-msgid "Callgraph"
-msgstr "Grafico di chiamata"
-
-#: src/resources/gtk/help-overlay.ui:29
-msgctxt "shortcut window"
-msgid "Expand function"
-msgstr "Espande la funzione"
-
-#: src/resources/gtk/help-overlay.ui:30
-msgctxt "shortcut window"
-msgid "Shows the direct descendants of the callgraph function"
-msgstr "Mostra i derivanti diretti della funzione di grafico di chiamata"
-
-#: src/resources/gtk/help-overlay.ui:37
-msgctxt "shortcut window"
-msgid "Collapse function"
-msgstr "Ripiega la funzione"
-
-#: src/resources/gtk/help-overlay.ui:38
-msgctxt "shortcut window"
-msgid "Hides all callgraph descendants below the selected function"
-msgstr ""
-"Nasconde tutti i derivanti del grafico di chiamata sotto la funzione "
-"selezionata"
-
-#: src/resources/gtk/help-overlay.ui:45
-msgctxt "shortcut window"
-msgid "Jump into function"
-msgstr "Va nella funzione"
-
-#: src/resources/gtk/help-overlay.ui:46
-msgctxt "shortcut window"
-msgid "Selects the function or file as the top of the callgraph"
-msgstr ""
-"Seleziona la funzione o il file come parte superiore del grafico di chiamata"
-
-#: src/resources/gtk/help-overlay.ui:55
-msgctxt "shortcut window"
-msgid "Visualizers"
-msgstr "Visualizzatori"
-
-#: src/resources/gtk/help-overlay.ui:59
-msgctxt "shortcut window"
-msgid "Zoom in"
-msgstr "Aumenta ingrandimento"
-
-#: src/resources/gtk/help-overlay.ui:66
-msgctxt "shortcut window"
-msgid "Zoom out"
-msgstr "Diminuisce ingrandimento"
-
-#: src/resources/gtk/help-overlay.ui:73
-msgctxt "shortcut window"
-msgid "Reset zoom"
-msgstr "Azzera ingrandimento"
-
-#: src/resources/ui/sp-window.ui:30 src/sp-window.c:321
-msgid "Not running"
-msgstr "Non in esecuzione"
-
-#. Translators: This is a button.
-#: src/resources/ui/sp-window.ui:44
-msgid "_Record"
-msgstr "_Registra"
-
-#. Translators: This is a button.
-#: src/resources/ui/sp-window.ui:118
-msgid "_Close"
-msgstr "_Chiudi"
-
-#. Translators: This is a tooltip.
-#: src/resources/ui/sp-window.ui:212
-msgid "Zoom out (Ctrl+-)"
-msgstr "Diminuisce l'ingrandimento (Ctrl+-)"
-
-#. Translators: This is a tooltip.
-#: src/resources/ui/sp-window.ui:228
-msgid "Reset zoom level (Ctrl+0)"
-msgstr "Azzera il livello d'ingrandimento (Ctrl+0)"
-
-#. Translators: This is a tooltip.
-#: src/resources/ui/sp-window.ui:242
-msgid "Zoom in (Ctrl++)"
-msgstr "Aumenta l'ingrandimento (Ctrl++)"
-
-#. Translators: This is a menu label.
-#: src/resources/ui/sp-window.ui:267
-#| msgid "_New Window"
-msgid "New Window"
-msgstr "Nuova finestra"
-
-#. Translators: This is a menu label.
-#: src/resources/ui/sp-window.ui:280
-#| msgid "Open Capture"
-msgctxt "menu label"
-msgid "Open Capture…"
-msgstr "Apri cattura…"
-
-#. Translators: This is a menu label.
-#: src/resources/ui/sp-window.ui:287
-#| msgid "Save As"
-msgid "Save As…"
-msgstr "Salva come…"
-
-#. Translators: This is a menu label.
-#: src/resources/ui/sp-window.ui:300
-msgid "Screenshot"
-msgstr "Schermata"
-
-#. Translators: This is a menu label.
-#: src/resources/ui/sp-window.ui:313
-msgid "Close"
-msgstr "Chiudi"
-
-#: src/resources/ui/sp-window.ui:326
-msgid "Keyboard Shortcuts"
-msgstr "Scorciatoie da tastiera"
-
-#: src/resources/ui/sp-window.ui:333
-msgid "Help"
-msgstr "Aiuto"
-
-#: src/resources/ui/sp-window.ui:340
-#| msgid "Sysprof"
-msgid "About Sysprof"
-msgstr "Informazioni su Sysprof"
-
-#: src/sp-application.c:184
-msgid "A system profiler"
-msgstr "Un profilatore di sistema"
-
-#: src/sp-application.c:189
-msgid "translator-credits"
-msgstr "Gianvito Cavasoli <gianvito@gmx.it>"
-
-#: src/sp-application.c:195
-msgid "Learn more about Sysprof"
-msgstr "Maggiori informazioni su Sysprof"
-
-#. Translators: %u is the number (amount) of samples.
-#: src/sp-window.c:154
-#, c-format
-msgid "Samples: %u"
-msgstr "Campioni: %u"
-
-#: src/sp-window.c:187
-msgid "[Memory Capture]"
-msgstr "[Cattura memoria]"
-
-#. Translators: The first %s is a file name, the second is the date and time.
-#: src/sp-window.c:201
-#, c-format
-msgid "%s — %s"
-msgstr "%s — %s"
-
-#: src/sp-window.c:239
-msgid "Not enough samples were collected to generate a callgraph"
-msgstr ""
-"Non sono stati raccolti abbastanza campioni per generare un grafico di "
-"chiamata"
-
-#. Translators: This is a button.
-#: src/sp-window.c:313 src/sp-window.c:359
-msgid "Record"
-msgstr "Registra"
-
-#. Translators: This is a button.
-#: src/sp-window.c:334
-msgid "Stop"
-msgstr "Interrompi"
-
-#: src/sp-window.c:339
-msgid "Recording…"
-msgstr "Registrazione…"
-
-#: src/sp-window.c:350
-msgid "Building profile…"
-msgstr "Profilo in costruzione…"
-
-#. SpProfiler::stopped will move us to generating
-#: src/sp-window.c:456
-msgid "Stopping…"
-msgstr "Interruzione…"
-
-#. Translators: This is a window title.
-#: src/sp-window.c:609
-#| msgid "Save Capture As"
-msgid "Save Capture As…"
-msgstr "Salva cattura come…"
-
-#. Translators: This is a button.
-#: src/sp-window.c:613
-msgid "Save"
-msgstr "Salva"
-
-#. Translators: This is a button.
-#: src/sp-window.c:615 src/sp-window.c:1036
-msgid "Cancel"
-msgstr "Annulla"
-
-#. Translators: %s is the error message.
-#: src/sp-window.c:646
-#, c-format
-msgid "An error occurred while attempting to save your capture: %s"
-msgstr ""
-"Si è verificato un errore durante il tentativo di salvare la cattura: %s"
-
-#: src/sp-window.c:1002
-#, c-format
-msgid "The file “%s” could not be opened. Only local files are supported."
-msgstr ""
-"Il file «%s» non può essere aperto. Sono supportati solo i file locali."
-
-#. Translators: This is a window title.
-#: src/sp-window.c:1030
-#| msgid "Open Capture"
-msgid "Open Capture…"
-msgstr "Apri cattura…"
-
-#. Translators: This is a button.
-#: src/sp-window.c:1034
-msgid "Open"
-msgstr "Apri"
-
-#: src/sp-window.c:1039
-msgid "Sysprof Captures"
-msgstr "Catture applicazione"
-
-#: src/sp-window.c:1044
-msgid "All Files"
-msgstr "Tutti i file"
-
-#: tools/sysprof-cli.c:99
-msgid "Make sysprof specific to a task"
-msgstr "Rende sysprof specifico per un'attività"
-
-#: tools/sysprof-cli.c:99
+#: src/sysprof-cli/sysprof-cli.c:320 src/sysprof/sysprof-frame-utility.ui:109
+#: src/sysprof/sysprof-logs-section.ui:181
+#: src/sysprof/sysprof-processes-section.ui:283
+#: src/sysprof/sysprof-traceables-utility.ui:52
 msgid "PID"
 msgstr "PID"
 
-#: tools/sysprof-cli.c:100
+#: src/sysprof-cli/sysprof-cli.c:321
 msgid "Run a command and profile the process"
 msgstr "Esegue un comando e profila il processo"
 
-#: tools/sysprof-cli.c:100
+#: src/sysprof-cli/sysprof-cli.c:321
 msgid "COMMAND"
 msgstr "COMANDO"
 
-#: tools/sysprof-cli.c:101
+#: src/sysprof-cli/sysprof-cli.c:322
+msgid ""
+"Set environment variable for spawned process. Can be used multiple times."
+msgstr "Imposta una variabile d'ambiente per il processo avviato. Può essere usato più volte."
+
+#: src/sysprof-cli/sysprof-cli.c:322
+msgid "VAR=VALUE"
+msgstr "VAR=VALORE"
+
+#: src/sysprof-cli/sysprof-cli.c:323
 msgid "Force overwrite the capture file"
 msgstr "Forza sovrascrittura del file acquisito"
 
-#: tools/sysprof-cli.c:102
+#: src/sysprof-cli/sysprof-cli.c:324
+msgid "Disable recording of battery statistics"
+msgstr "Disabilita la registrazione delle statistiche della batteria"
+
+#: src/sysprof-cli/sysprof-cli.c:325
 msgid "Disable recording of CPU statistics"
 msgstr "Disabilita la registrazione delle statistiche della CPU"
 
-#: tools/sysprof-cli.c:103
+#: src/sysprof-cli/sysprof-cli.c:326
+msgid "Disable recording of Disk statistics"
+msgstr "Disabilita la registrazione delle statistiche del disco"
+
+#: src/sysprof-cli/sysprof-cli.c:327
+msgid "Do not record stacktraces using Linux perf"
+msgstr "Non registrare le tracce dello stack usando Linux perf"
+
+#: src/sysprof-cli/sysprof-cli.c:328
+msgid "Do not append symbol name information from local machine"
+msgstr "Non aggiungere le informazioni sul nome del simbolo dalla macchina locale"
+
+#: src/sysprof-cli/sysprof-cli.c:329
 msgid "Disable recording of memory statistics"
 msgstr "Disabilita la registrazione delle statistiche della memoria"
 
-#: tools/sysprof-cli.c:104
+#: src/sysprof-cli/sysprof-cli.c:330
+msgid "Disable recording of network statistics"
+msgstr "Disabilita la registrazione delle statistiche di rete"
+
+#: src/sysprof-cli/sysprof-cli.c:331
+msgid "Set SYSPROF_TRACE_FD environment for subprocess"
+msgstr "Imposta l'ambiente SYSPROF_TRACE_FD per il sottoprocesso"
+
+#: src/sysprof-cli/sysprof-cli.c:332
+msgid "Track when processes are scheduled"
+msgstr "Traccia quando i processi vengono pianificati"
+
+#: src/sysprof-cli/sysprof-cli.c:333
+msgid "Profile the D-Bus session bus"
+msgstr "Profila il bus di sessione D-Bus"
+
+#: src/sysprof-cli/sysprof-cli.c:334
+msgid "Profile the D-Bus system bus"
+msgstr "Profila il bus di sistema D-Bus"
+
+#: src/sysprof-cli/sysprof-cli.c:335
+msgid "Set GJS_TRACE_FD environment to trace GJS processes"
+msgstr "Imposta l'ambiente GJS_TRACE_FD per tracciare i processi GJS"
+
+#: src/sysprof-cli/sysprof-cli.c:336
+msgid "Set GTK_TRACE_FD environment to trace a GTK application"
+msgstr "Imposta l'ambiente GTK_TRACE_FD per tracciare un'applicazione GTK"
+
+#: src/sysprof-cli/sysprof-cli.c:337
+msgid "Include RAPL energy statistics"
+msgstr "Include le statistiche energetiche RAPL"
+
+#: src/sysprof-cli/sysprof-cli.c:338
+msgid "Profile memory allocations and frees"
+msgstr "Profila le allocazioni e le deallocazioni di memoria"
+
+#: src/sysprof-cli/sysprof-cli.c:339
+msgid "Connect to org.gnome.Shell for profiler statistics"
+msgstr "Si connette a org.gnome.Shell per le statistiche del profilatore"
+
+#: src/sysprof-cli/sysprof-cli.c:340
+msgid "Track performance of the applications main loop"
+msgstr "Traccia le prestazioni del ciclo principale delle applicazioni"
+
+#: src/sysprof-cli/sysprof-cli.c:342
+msgid "Merge all provided *.syscap files and write to stdout"
+msgstr "Unisce tutti i file *.syscap forniti e scrive sullo stdout"
+
+#: src/sysprof-cli/sysprof-cli.c:343
 msgid "Print the sysprof-cli version and exit"
 msgstr "Stampa la versione di sysprof-cli ed esce"
 
-#: tools/sysprof-cli.c:110
-msgid "[CAPTURE_FILE] — Sysprof"
-msgstr "[FILE_CATTURA] — Sysprof"
+#: src/sysprof-cli/sysprof-cli.c:344
+msgid "The size of the buffer in pages (1 = 1 page)"
+msgstr "La dimensione del buffer in pagine (1 = 1 pagina)"
 
-#: tools/sysprof-cli.c:129
+#: src/sysprof-cli/sysprof-cli.c:345
+msgid "Additional D-Bus address to monitor"
+msgstr "Indirizzo D-Bus addizionale da monitorare"
+
+#: src/sysprof-cli/sysprof-cli.c:346
+msgid "Stack size to copy for unwinding in user-space"
+msgstr "Dimensione dello stack da copiare per lo svolgimento nello spazio utente"
+
+#: src/sysprof-cli/sysprof-cli.c:347
+msgid "Do not use debuginfod to resolve symbols"
+msgstr "Non usare debuginfod per risolvere i simboli"
+
+#: src/sysprof-cli/sysprof-cli.c:348
+msgid "Do not use Sysprofd to acquire privileges"
+msgstr "Non usare Sysprofd per acquisire i privilegi"
+
+#: src/sysprof-cli/sysprof-cli.c:382
+msgid "[CAPTURE_FILE] [-- COMMAND ARGS] — Sysprof"
+msgstr "[FILE_ACQUISIZIONE] [-- COMANDO ARGOMENTI] — Sysprof"
+
+#: src/sysprof-cli/sysprof-cli.c:385
+msgid ""
+"\n"
+"Examples:\n"
+"\n"
+"  # Record gtk4-widget-factory using trace-fd to get application provided\n"
+"  # data as well as GTK and GNOME Shell data providers\n"
+"  sysprof-cli --gtk --gnome-shell --use-trace-fd -- gtk4-widget-factory\n"
+"\n"
+"  # Merge multiple syscap files into one\n"
+"  sysprof-cli --merge a.syscap b.syscap > c.syscap\n"
+"\n"
+"  # Unwind by capturing stack/register contents instead of frame-pointers\n"
+"  # where the stack-size is a multiple of page-size\n"
+"  sysprof-cli --stack-size=8192\n"
+msgstr ""
+"\n"
+"Esempi:\n"
+"\n"
+"  # Registra gtk4-widget-factory usando trace-fd per ottenere i dati forniti\n"
+"  # dall'applicazione nonché i dati di GTK e GNOME Shell\n"
+"  sysprof-cli --gtk --gnome-shell --use-trace-fd -- gtk4-widget-factory\n"
+"\n"
+"  # Unisce più file syscap in uno solo\n"
+"  sysprof-cli --merge a.syscap b.syscap > c.syscap\n"
+"\n"
+"  # Svolge lo stack acquisendo i contenuti di stack/registri invece dei\n"
+"  # frame-pointer dove la dimensione dello stack è un multiplo della dimensione di pagina\n"
+"  sysprof-cli --stack-size=8192\n"
+
+#: src/sysprof-cli/sysprof-cli.c:425
+#, c-format
 msgid "Too many arguments were passed to sysprof-cli:"
 msgstr "Sono stati passati troppi argomenti a sysprof-cli:"
 
 #. Translators: %s is a file name.
-#: tools/sysprof-cli.c:170
+#: src/sysprof-cli/sysprof-cli.c:482
 #, c-format
 msgid "%s exists. Use --force to overwrite\n"
 msgstr "%s esiste. Usare --force per sovrascrivere\n"
+
+#: src/sysprofd/org.gnome.sysprof3.policy.in:13
+msgid "Profile the system"
+msgstr "Profila il sistema"
+
+#: src/sysprofd/org.gnome.sysprof3.policy.in:14
+msgid "Authentication is required to profile the system."
+msgstr "È richiesta l'autenticazione per profilare il sistema."
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:6
+msgctxt "shortcut window"
+msgid "Recording View"
+msgstr "Vista registrazione"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:9
+msgctxt "shortcut window"
+msgid "Start New Recording"
+msgstr "Inizia nuova registrazione"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:15
+msgctxt "shortcut window"
+msgid "Save As"
+msgstr "Salva come"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:25
+msgctxt "shortcut window"
+msgid "Toggle Visibility of Main Sidebar"
+msgstr "Commuta la visibilità della barra laterale principale"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:31
+msgctxt "shortcut window"
+msgid "Toggle Visibility of Stack Trace Sidebar"
+msgstr "Commuta la visibilità della barra laterale della traccia dello stack"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:39
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Generale"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:42
+msgctxt "shortcut window"
+msgid "Open Recording"
+msgstr "Apri registrazione"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:52
+msgctxt "shortcut window"
+msgid "Close Window"
+msgstr "Chiudi finestra"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:59
+msgctxt "shortcut window"
+msgid "Show Help"
+msgstr "Mostra aiuto"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:65
+msgctxt "shortcut window"
+msgid "Show keyboard shortcuts"
+msgstr "Mostra scorciatoie da tastiera"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:71
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Esci"
+
+#: src/sysprof/gtk/menus.ui:6
+msgid "Make Function Root"
+msgstr "Rendi la funzione radice"
+
+#: src/sysprof/gtk/menus.ui:11 src/sysprof/sysprof-process-dialog.ui:520
+msgid "Options"
+msgstr "Opzioni"
+
+#: src/sysprof/gtk/menus.ui:13 src/sysprof/sysprof-window.ui:491
+msgid "Categorize Frames"
+msgstr "Categorizza fotogrammi"
+
+#: src/sysprof/gtk/menus.ui:17 src/sysprof/sysprof-window.ui:495
+msgid "Hide System Libraries"
+msgstr "Nascondi librerie di sistema"
+
+#: src/sysprof/gtk/menus.ui:21 src/sysprof/sysprof-window.ui:499
+msgid "Include Threads"
+msgstr "Includi thread"
+
+#: src/sysprof/gtk/menus.ui:25 src/sysprof/sysprof-window.ui:503
+msgid "Bottom Up"
+msgstr "Dal basso verso l'alto"
+
+#: src/sysprof/gtk/menus.ui:29 src/sysprof/sysprof-window.ui:507
+msgid "Ignore Kernel Processes"
+msgstr "Ignora processi del kernel"
+
+#: src/sysprof/gtk/menus.ui:33 src/sysprof/sysprof-window.ui:511
+msgid "Ignore Process 0"
+msgstr "Ignora processo 0"
+
+#: src/sysprof/gtk/menus.ui:37 src/sysprof/sysprof-window.ui:515
+msgid "Merge Similar Processes"
+msgstr "Unisci processi simili"
+
+#: src/sysprof/sysprof-animation.c:1038
+#, c-format
+msgid "Failed to find property %s in %s"
+msgstr "Ricerca della proprietà %s in %s non riuscita"
+
+#: src/sysprof/sysprof-animation.c:1047
+#, c-format
+msgid "Failed to retrieve va_list value: %s"
+msgstr "Recupero del valore va_list non riuscito: %s"
+
+#: src/sysprof/sysprof-application.c:38
+msgid "Start a new recording"
+msgstr "Inizia una nuova registrazione"
+
+#: src/sysprof/sysprof-application.c:39
+msgid "Show Sysprof version and exit"
+msgstr "Mostra la versione di Sysprof ed esce"
+
+#: src/sysprof/sysprof-application.c:277
+msgid "A system profiler"
+msgstr "Un profilatore di sistema"
+
+#: src/sysprof/sysprof-application.c:278
+msgid "translator-credits"
+msgstr "Salvatore Cocuzza <info@salvatorecocuzza.it>"
+
+#: src/sysprof/sysprof-callgraph-view.ui:22
+msgid "Functions"
+msgstr "Funzioni"
+
+#: src/sysprof/sysprof-callgraph-view.ui:71
+msgid "Filter Functions"
+msgstr "Filtra funzioni"
+
+#: src/sysprof/sysprof-callgraph-view.ui:94
+msgid "Callers"
+msgstr "Chiamanti"
+
+#: src/sysprof/sysprof-callgraph-view.ui:146
+msgid "Descendants"
+msgstr "Derivanti"
+
+#: src/sysprof/sysprof-counters-section.ui:26
+#: src/sysprof/sysprof-cpu-section.ui:169
+#: src/sysprof/sysprof-energy-section.ui:177
+#: src/sysprof/sysprof-graphics-section.ui:88
+#: src/sysprof/sysprof-network-section.ui:86
+#: src/sysprof/sysprof-storage-section.ui:86
+msgid "Counters Chart"
+msgstr "Grafico contatori"
+
+#: src/sysprof/sysprof-counters-section.ui:40
+#: src/sysprof/sysprof-cpu-section.ui:323
+#: src/sysprof/sysprof-energy-section.ui:312
+#: src/sysprof/sysprof-graphics-section.ui:223
+#: src/sysprof/sysprof-network-section.ui:291
+#: src/sysprof/sysprof-storage-section.ui:291
+msgid "Counters Table"
+msgstr "Tabella contatori"
+
+#: src/sysprof/sysprof-cpu-section.ui:378
+#: src/sysprof/sysprof-dbus-section.ui:171
+#: src/sysprof/sysprof-energy-section.ui:348
+#: src/sysprof/sysprof-frame-utility.ui:49
+#: src/sysprof/sysprof-graphics-section.ui:259
+#: src/sysprof/sysprof-logs-section.ui:110
+#: src/sysprof/sysprof-metadata-section.ui:38
+#: src/sysprof/sysprof-network-section.ui:346
+#: src/sysprof/sysprof-process-dialog.ui:64
+#: src/sysprof/sysprof-processes-section.ui:215
+#: src/sysprof/sysprof-storage-section.ui:346
+#: src/sysprof/sysprof-traceables-utility.ui:23
+msgid "Time"
+msgstr "Tempo"
+
+#: src/sysprof/sysprof-cpu-section.ui:412
+#: src/sysprof/sysprof-energy-section.ui:382
+#: src/sysprof/sysprof-flame-graph.c:458
+#: src/sysprof/sysprof-graphics-section.ui:293
+#: src/sysprof/sysprof-marks-section.ui:234
+#: src/sysprof/sysprof-network-section.ui:380
+#: src/sysprof/sysprof-storage-section.ui:380
+msgid "Category"
+msgstr "Categoria"
+
+#: src/sysprof/sysprof-cpu-section.ui:450
+#: src/sysprof/sysprof-energy-section.ui:420
+#: src/sysprof/sysprof-graphics-section.ui:331
+#: src/sysprof/sysprof-marks-section.ui:268
+#: src/sysprof/sysprof-network-section.ui:418
+#: src/sysprof/sysprof-storage-section.ui:418
+msgid "Name"
+msgstr "Nome"
+
+#: src/sysprof/sysprof-cpu-section.ui:488
+#: src/sysprof/sysprof-energy-section.ui:458
+#: src/sysprof/sysprof-graphics-section.ui:369
+#: src/sysprof/sysprof-metadata-section.ui:105
+#: src/sysprof/sysprof-network-section.ui:456
+#: src/sysprof/sysprof-storage-section.ui:456
+msgid "Value"
+msgstr "Valore"
+
+#: src/sysprof/sysprof-cpu-section.ui:529
+msgid "CPU Info"
+msgstr "Informazioni CPU"
+
+#: src/sysprof/sysprof-cpu-section.ui:560
+#: src/sysprof/sysprof-process-dialog.ui:248
+msgid "ID"
+msgstr "ID"
+
+#: src/sysprof/sysprof-cpu-section.ui:595
+msgid "Core"
+msgstr "Core"
+
+#: src/sysprof/sysprof-cpu-section.ui:630
+msgid "Model Name"
+msgstr "Nome modello"
+
+#: src/sysprof/sysprof-dbus-section.ui:205
+msgid "Bus"
+msgstr "Bus"
+
+#: src/sysprof/sysprof-dbus-section.ui:244
+msgid "Serial"
+msgstr "Seriale"
+
+#: src/sysprof/sysprof-dbus-section.ui:281
+msgid "Reply"
+msgstr "Risposta"
+
+#: src/sysprof/sysprof-dbus-section.ui:318
+msgid "Flags"
+msgstr "Flag"
+
+#: src/sysprof/sysprof-dbus-section.ui:347
+#: src/sysprof/sysprof-files-section.ui:122
+#: src/sysprof/sysprof-memory-callgraph-view.ui:68
+msgid "Size"
+msgstr "Dimensione"
+
+#: src/sysprof/sysprof-dbus-section.ui:383
+#: src/sysprof/sysprof-frame-utility.ui:20
+#: src/sysprof/sysprof-mark-table.ui:221
+msgid "Type"
+msgstr "Tipo"
+
+#: src/sysprof/sysprof-dbus-section.ui:412
+msgid "Sender"
+msgstr "Mittente"
+
+#: src/sysprof/sysprof-dbus-section.ui:446
+msgid "Destination"
+msgstr "Destinazione"
+
+#: src/sysprof/sysprof-dbus-section.ui:480
+#: src/sysprof/sysprof-files-section.ui:53
+msgid "Path"
+msgstr "Percorso"
+
+#: src/sysprof/sysprof-dbus-section.ui:514
+msgid "Interface"
+msgstr "Interfaccia"
+
+#: src/sysprof/sysprof-dbus-section.ui:548
+msgid "Member"
+msgstr "Membro"
+
+#: src/sysprof/sysprof-dbus-section.ui:582
+msgid "Signature"
+msgstr "Firma"
+
+#: src/sysprof/sysprof-dbus-section.ui:626
+msgid "Filter Messages"
+msgstr "Filtra messaggi"
+
+#: src/sysprof/sysprof-dbus-utility.ui:13
+#: src/sysprof/sysprof-logs-section.c:114
+#: src/sysprof/sysprof-logs-section.ui:290
+msgid "Message"
+msgstr "Messaggio"
+
+#: src/sysprof/sysprof-files-section.ui:4
+msgid "Files"
+msgstr "File"
+
+#: src/sysprof/sysprof-files-section.ui:88
+msgid "Compressed"
+msgstr "Compresso"
+
+#: src/sysprof/sysprof-files-section.ui:165
+msgid "Filter Files"
+msgstr "Filtra file"
+
+#: src/sysprof/sysprof-flame-graph.c:462
+#: src/sysprof/sysprof-process-dialog.ui:177
+msgid "File"
+msgstr "File"
+
+#: src/sysprof/sysprof-frame-utility.ui:80
+#: src/sysprof/sysprof-logs-section.ui:143
+#: src/sysprof/sysprof-mark-table.ui:116
+#: src/sysprof/sysprof-traceables-utility.ui:81
+#: src/sysprof/sysprof-window.ui:367
+msgid "CPU"
+msgstr "CPU"
+
+#: src/sysprof/sysprof-greeter.c:144
+msgid "Use KEY=VALUE to set an environment variable"
+msgstr "Usare CHIAVE=VALORE per impostare una variabile d'ambiente"
+
+#: src/sysprof/sysprof-greeter.c:150
+msgid "Keys may not start with a number"
+msgstr "Le chiavi non possono iniziare con un numero"
+
+#: src/sysprof/sysprof-greeter.c:160
+msgid "Keys may only contain alpha-numerics or underline."
+msgstr "Le chiavi possono contenere solo caratteri alfanumerici o il carattere di sottolineatura."
+
+#: src/sysprof/sysprof-greeter.c:357 src/sysprof/sysprof-window.c:172
+msgid "Must Capture to Local File"
+msgstr "Deve acquisire in un file locale"
+
+#: src/sysprof/sysprof-greeter.c:359 src/sysprof/sysprof-window.c:173
+msgid "You must choose a local file to capture using Sysprof"
+msgstr "È necessario scegliere un file locale per l'acquisizione usando Sysprof"
+
+#: src/sysprof/sysprof-greeter.c:361 src/sysprof/sysprof-greeter.c:401
+#: src/sysprof/sysprof-recording-pad.c:119 src/sysprof/sysprof-window.c:174
+#: src/sysprof/sysprof-window.c:751
+msgid "Close"
+msgstr "Chiudi"
+
+#: src/sysprof/sysprof-greeter.c:399
+msgid "Must Select Local Folder"
+msgstr "Deve selezionare una cartella locale"
+
+#: src/sysprof/sysprof-greeter.c:400
+msgid "You must choose a local folder to add as a debug directory"
+msgstr "È necessario scegliere una cartella locale da aggiungere come directory di debug"
+
+#: src/sysprof/sysprof-greeter.c:420
+msgid "Add debug directory"
+msgstr "Aggiungi directory di debug"
+
+#: src/sysprof/sysprof-greeter.c:421 src/sysprof/sysprof-greeter.ui:589
+msgid "Add _Directory"
+msgstr "Aggiungi _directory"
+
+#: src/sysprof/sysprof-greeter.c:445
+#, c-format
+msgid "System Capture from %s.syscap"
+msgstr "Acquisizione di sistema da %s.syscap"
+
+#: src/sysprof/sysprof-greeter.c:449
+msgid "Record to File"
+msgstr "Registra su file"
+
+#: src/sysprof/sysprof-greeter.c:450
+msgid "Record"
+msgstr "Registra"
+
+#: src/sysprof/sysprof-greeter.c:664
+msgid "No Change"
+msgstr "Nessuna modifica"
+
+#: src/sysprof/sysprof-greeter.c:667
+msgid "Balanced"
+msgstr "Bilanciato"
+
+#: src/sysprof/sysprof-greeter.c:670
+msgid "Power Saver"
+msgstr "Risparmio energia"
+
+#: src/sysprof/sysprof-greeter.c:673
+msgid "Performance"
+msgstr "Prestazioni"
+
+#: src/sysprof/sysprof-greeter.ui:89
+msgid "Sampling"
+msgstr "Campionamento"
+
+#: src/sysprof/sysprof-greeter.ui:92
+msgid "Sample Native Stacks"
+msgstr "Campiona stack nativi"
+
+#: src/sysprof/sysprof-greeter.ui:93
+msgid "Record native stack traces using a sampling profiler"
+msgstr "Registra le tracce dello stack native usando un profilatore a campionamento"
+
+#: src/sysprof/sysprof-greeter.ui:99
+msgid "Unwind Stacks in User Space"
+msgstr "Svolgi gli stack nello spazio utente"
+
+#: src/sysprof/sysprof-greeter.ui:100
+msgid "Copy stack contents and registers for unwinding in user-space"
+msgstr "Copia i contenuti dello stack e i registri per lo svolgimento nello spazio utente"
+
+#: src/sysprof/sysprof-greeter.ui:111
+msgid "Stack Size"
+msgstr "Dimensione stack"
+
+#: src/sysprof/sysprof-greeter.ui:112
+msgid "The number of bytes to copy from the stack"
+msgstr "Il numero di byte da copiare dallo stack"
+
+#: src/sysprof/sysprof-greeter.ui:123
+msgid ""
+"Unwinding in user-space has considerable overhead but may help in situations "
+"where frame-pointers are unavailable."
+msgstr "Lo svolgimento nello spazio utente ha un sovraccarico considerevole ma può aiutare in situazioni in cui i puntatori ai fotogrammi non sono disponibili."
+
+#: src/sysprof/sysprof-greeter.ui:138
+msgid "Sample JavaScript Stacks"
+msgstr "Campiona stack JavaScript"
+
+#: src/sysprof/sysprof-greeter.ui:139
+msgid "Record JavaScript stack traces using a sampling profiler"
+msgstr "Registra le tracce dello stack JavaScript usando un profilatore a campionamento"
+
+#: src/sysprof/sysprof-greeter.ui:145
+msgid ""
+"Sysprof must launch your application to record JavaScript stacks using GJS."
+msgstr "Sysprof deve avviare l'applicazione per registrare gli stack JavaScript usando GJS."
+
+#: src/sysprof/sysprof-greeter.ui:160
+msgid "Record Scheduler Details"
+msgstr "Registra dettagli pianificatore"
+
+#: src/sysprof/sysprof-greeter.ui:161
+msgid "Track when processes are scheduled per CPU"
+msgstr "Traccia quando i processi vengono pianificati per CPU"
+
+#: src/sysprof/sysprof-greeter.ui:169
+msgid "Tracing"
+msgstr "Tracciamento"
+
+#: src/sysprof/sysprof-greeter.ui:172
+msgid "Trace Memory Allocations"
+msgstr "Traccia allocazioni di memoria"
+
+#: src/sysprof/sysprof-greeter.ui:173
+msgid "Record a stack trace when malloc or similar functions are used"
+msgstr "Registra una traccia dello stack quando vengono usate malloc o funzioni simili"
+
+#: src/sysprof/sysprof-greeter.ui:179
+msgid "Sysprof must launch your application to record memory allocations."
+msgstr "Sysprof deve avviare l'applicazione per registrare le allocazioni di memoria."
+
+#: src/sysprof/sysprof-greeter.ui:197 src/sysprof/sysprof-greeter.ui:202
+msgid "Application"
+msgstr "Applicazione"
+
+#: src/sysprof/sysprof-greeter.ui:205
+#: src/sysprof/sysprof-processes-section.ui:317
+msgid "Command Line"
+msgstr "Riga di comando"
+
+#: src/sysprof/sysprof-greeter.ui:211
+msgid "Working directory"
+msgstr "Directory di lavoro"
+
+#: src/sysprof/sysprof-greeter.ui:217
+msgid "The application will be run as a subprocess of Sysprof."
+msgstr "L'applicazione verrà eseguita come un sottoprocesso di Sysprof."
+
+#: src/sysprof/sysprof-greeter.ui:230
+msgid "Environment"
+msgstr "Ambiente"
+
+#: src/sysprof/sysprof-greeter.ui:233
+msgid "Clear Environment"
+msgstr "Pulisci ambiente"
+
+#: src/sysprof/sysprof-greeter.ui:234
+msgid "Clear the environment before launching application"
+msgstr "Pulisce l'ambiente prima di avviare l'applicazione"
+
+#: src/sysprof/sysprof-greeter.ui:255
+msgid "Add _Variable"
+msgstr "Aggiungi _variabile"
+
+#: src/sysprof/sysprof-greeter.ui:261
+msgid "Add Variable"
+msgstr "Aggiungi variabile"
+
+#: src/sysprof/sysprof-greeter.ui:262
+msgid "_Add"
+msgstr "_Aggiungi"
+
+#: src/sysprof/sysprof-greeter.ui:279 src/sysprof/sysprof-greeter.ui:284
+msgid "Counters"
+msgstr "Contatori"
+
+#: src/sysprof/sysprof-greeter.ui:287
+msgid "CPU Usage"
+msgstr "Utilizzo CPU"
+
+#: src/sysprof/sysprof-greeter.ui:288
+msgid "Record coarse-grained counters about CPU usage and frequency"
+msgstr "Registra contatori a grana grossa sull'utilizzo e sulla frequenza della CPU"
+
+#: src/sysprof/sysprof-greeter.ui:294
+msgid "Memory Usage"
+msgstr "Utilizzo memoria"
+
+#: src/sysprof/sysprof-greeter.ui:295
+msgid "Record coarse-grained counters about system memory usage"
+msgstr "Registra contatori a grana grossa sull'utilizzo della memoria di sistema"
+
+#: src/sysprof/sysprof-greeter.ui:301
+msgid "Disk Usage"
+msgstr "Utilizzo disco"
+
+#: src/sysprof/sysprof-greeter.ui:302
+msgid "Record coarse-grained counters about storage throughput"
+msgstr "Registra contatori a grana grossa sul throughput di archiviazione"
+
+#: src/sysprof/sysprof-greeter.ui:308
+msgid "Network Usage"
+msgstr "Utilizzo rete"
+
+#: src/sysprof/sysprof-greeter.ui:309
+msgid "Record coarse-grained counters about network traffic"
+msgstr "Registra contatori a grana grossa sul traffico di rete"
+
+#: src/sysprof/sysprof-greeter.ui:319
+msgid "Energy Usage"
+msgstr "Utilizzo energia"
+
+#: src/sysprof/sysprof-greeter.ui:320
+msgid "Record coarse-grained counters about energy usage in Watts"
+msgstr "Registra contatori a grana grossa sull'utilizzo di energia in Watt"
+
+#: src/sysprof/sysprof-greeter.ui:326
+msgid "Battery Charge"
+msgstr "Carica batteria"
+
+#: src/sysprof/sysprof-greeter.ui:327
+msgid "Record coarse-grained counters about battery charge or discharge rates"
+msgstr "Registra contatori a grana grossa sui tassi di carica o scarica della batteria"
+
+#: src/sysprof/sysprof-greeter.ui:340 src/sysprof/sysprof-greeter.ui:345
+#: src/sysprof/sysprof-window.ui:357
+msgid "D-Bus"
+msgstr "D-Bus"
+
+#: src/sysprof/sysprof-greeter.ui:349
+msgid "Record System Bus"
+msgstr "Registra bus di sistema"
+
+#: src/sysprof/sysprof-greeter.ui:350
+msgid "Record messages on the D-Bus system bus"
+msgstr "Registra i messaggi sul bus di sistema D-Bus"
+
+#: src/sysprof/sysprof-greeter.ui:366
+msgid "Record Session Bus"
+msgstr "Registra bus di sessione"
+
+#: src/sysprof/sysprof-greeter.ui:367
+msgid "Record messages on the D-Bus user session bus"
+msgstr "Registra i messaggi sul bus di sessione utente D-Bus"
+
+#: src/sysprof/sysprof-greeter.ui:378
+msgid ""
+"The session bus may contain sensitive information such as keyboard usage and "
+"passwords."
+msgstr "Il bus di sessione può contenere informazioni sensibili come l'utilizzo della tastiera e le password."
+
+#: src/sysprof/sysprof-greeter.ui:401
+msgid "Timings"
+msgstr "Tempi"
+
+#: src/sysprof/sysprof-greeter.ui:405
+msgid "Compositor Frame Timings"
+msgstr "Tempi dei fotogrammi del compositore"
+
+#: src/sysprof/sysprof-greeter.ui:406
+msgid "Record frame-timing information from the GNOME Shell compositor"
+msgstr "Registra le informazioni sui tempi dei fotogrammi dal compositore di GNOME Shell"
+
+#: src/sysprof/sysprof-greeter.ui:417
+msgid ""
+"Applications launched by Sysprof will automatically collect GTK frame timing "
+"information."
+msgstr "Le applicazioni avviate da Sysprof raccoglieranno automaticamente le informazioni sui tempi dei fotogrammi GTK."
+
+#: src/sysprof/sysprof-greeter.ui:457
+msgid "Devices"
+msgstr "Dispositivi"
+
+#: src/sysprof/sysprof-greeter.ui:461
+msgid "Include GPU Information"
+msgstr "Includi informazioni GPU"
+
+#: src/sysprof/sysprof-greeter.ui:462
+msgid "Records information about graphics hardware and drivers"
+msgstr "Registra informazioni sull'hardware grafico e sui driver"
+
+#: src/sysprof/sysprof-greeter.ui:480
+msgid "System"
+msgstr "Sistema"
+
+#: src/sysprof/sysprof-greeter.ui:485
+msgid "Power Profile"
+msgstr "Profilo energetico"
+
+#: src/sysprof/sysprof-greeter.ui:488
+msgid "Record with Power Profile"
+msgstr "Registra con profilo energetico"
+
+#: src/sysprof/sysprof-greeter.ui:489
+msgid "Switch to power profile while recording"
+msgstr "Passa al profilo energetico durante la registrazione"
+
+#: src/sysprof/sysprof-greeter.ui:499
+msgid "Details"
+msgstr "Dettagli"
+
+#: src/sysprof/sysprof-greeter.ui:503
+msgid "Record System Log"
+msgstr "Registra registro di sistema"
+
+#: src/sysprof/sysprof-greeter.ui:504
+msgid "Watch the system log for new messages and record them"
+msgstr "Monitora il registro di sistema per nuovi messaggi e li registra"
+
+#: src/sysprof/sysprof-greeter.ui:520
+msgid "Include Hardware Information"
+msgstr "Includi informazioni hardware"
+
+#: src/sysprof/sysprof-greeter.ui:521
+msgid "Records information about PCI and USB devices"
+msgstr "Registra informazioni sui dispositivi PCI e USB"
+
+#: src/sysprof/sysprof-greeter.ui:534
+msgid "Symbols"
+msgstr "Simboli"
+
+#: src/sysprof/sysprof-greeter.ui:538
+msgid "Bundle Symbols"
+msgstr "Includi simboli"
+
+#: src/sysprof/sysprof-greeter.ui:539
+msgid "Make recording shareable by symbolizing stack traces after recording"
+msgstr "Rende la registrazione condivisibile simbolizzando le tracce dello stack dopo la registrazione"
+
+#: src/sysprof/sysprof-greeter.ui:555
+msgid "Debuginfod"
+msgstr "Debuginfod"
+
+#: src/sysprof/sysprof-greeter.ui:556
+msgid "Enable Debuginfod to automatically fetch debug symbols"
+msgstr "Abilita Debuginfod per recuperare automaticamente i simboli di debug"
+
+#: src/sysprof/sysprof-greeter.ui:569
+msgid "Debug File Directories"
+msgstr "Directory dei file di debug"
+
+#: src/sysprof/sysprof-greeter.ui:570
+msgid "Directories to search for debug files"
+msgstr "Directory in cui cercare i file di debug"
+
+#: src/sysprof/sysprof-greeter.ui:618
+msgid "_Open File…"
+msgstr "_Apri file…"
+
+#: src/sysprof/sysprof-greeter.ui:625
+msgid "Record to _File…"
+msgstr "Registra su _file…"
+
+#: src/sysprof/sysprof-greeter.ui:632
+msgid "Record to _Memory"
+msgstr "Registra in _memoria"
+
+#: src/sysprof/sysprof-greeter.ui:651 src/sysprof/sysprof-window.ui:468
+msgid "_Keyboard Shortcuts"
+msgstr "Scorciatoie da _tastiera"
+
+#: src/sysprof/sysprof-greeter.ui:655 src/sysprof/sysprof-window.ui:472
+msgid "Help"
+msgstr "Aiuto"
+
+#: src/sysprof/sysprof-greeter.ui:659 src/sysprof/sysprof-window.ui:476
+msgid "About Sysprof"
+msgstr "Informazioni su Sysprof"
+
+#: src/sysprof/sysprof-logs-section.c:105
+msgid "Critical"
+msgstr "Critico"
+
+#: src/sysprof/sysprof-logs-section.c:108
+msgid "Warning"
+msgstr "Avvertimento"
+
+#: src/sysprof/sysprof-logs-section.c:111
+msgid "Debug"
+msgstr "Debug"
+
+#: src/sysprof/sysprof-logs-section.c:117
+msgid "Info"
+msgstr "Info"
+
+#: src/sysprof/sysprof-logs-section.c:120
+msgid "Error"
+msgstr "Errore"
+
+#: src/sysprof/sysprof-logs-section.ui:4 src/sysprof/sysprof-logs-section.ui:30
+msgid "Logs"
+msgstr "Registri"
+
+#: src/sysprof/sysprof-logs-section.ui:219
+msgid "Severity"
+msgstr "Gravità"
+
+#: src/sysprof/sysprof-logs-section.ui:255
+msgid "Domain"
+msgstr "Dominio"
+
+#: src/sysprof/sysprof-marks-section.ui:4
+msgid "Marks"
+msgstr "Contrassegni"
+
+#: src/sysprof/sysprof-marks-section.ui:72
+msgid "Mark Chart"
+msgstr "Grafico contrassegni"
+
+#: src/sysprof/sysprof-marks-section.ui:84
+msgid "Mark Table"
+msgstr "Tabella contrassegni"
+
+#: src/sysprof/sysprof-marks-section.ui:97
+msgid "Mark Waterfall"
+msgstr "Cascata contrassegni"
+
+#: src/sysprof/sysprof-marks-section.ui:198
+msgid "Summary"
+msgstr "Riepilogo"
+
+#: src/sysprof/sysprof-marks-section.ui:303
+msgid "Minimum"
+msgstr "Minimo"
+
+#: src/sysprof/sysprof-marks-section.ui:337
+msgid "Maximum"
+msgstr "Massimo"
+
+#: src/sysprof/sysprof-marks-section.ui:371
+msgid "Average"
+msgstr "Media"
+
+#: src/sysprof/sysprof-marks-section.ui:405
+msgid "Median"
+msgstr "Mediana"
+
+#: src/sysprof/sysprof-mark-chart-row.ui:8
+msgid "Toggle marks"
+msgstr "Commuta contrassegni"
+
+#: src/sysprof/sysprof-mark-chart-row.ui:12
+msgid "Set as Filter"
+msgstr "Imposta come filtro"
+
+#: src/sysprof/sysprof-mark-table.ui:47
+msgid "Start"
+msgstr "Inizio"
+
+#: src/sysprof/sysprof-mark-table.ui:81
+#: src/sysprof/sysprof-processes-section.ui:249
+msgid "Duration"
+msgstr "Durata"
+
+#: src/sysprof/sysprof-mark-table.ui:151
+msgid "Process"
+msgstr "Processo"
+
+#: src/sysprof/sysprof-mark-table.ui:186
+msgid "Group"
+msgstr "Gruppo"
+
+#: src/sysprof/sysprof-mark-table.ui:256
+msgid "Description"
+msgstr "Descrizione"
+
+#: src/sysprof/sysprof-memory-callgraph-view.ui:8
+#: src/sysprof/sysprof-memory-callgraph-view.ui:105
+#: src/sysprof/sysprof-memory-callgraph-view.ui:172
+#: src/sysprof/sysprof-weighted-callgraph-view.ui:8
+#: src/sysprof/sysprof-weighted-callgraph-view.ui:105
+#: src/sysprof/sysprof-weighted-callgraph-view.ui:172
+msgid "Self"
+msgstr "Propria"
+
+#: src/sysprof/sysprof-memory-callgraph-view.ui:38
+#: src/sysprof/sysprof-memory-callgraph-view.ui:135
+#: src/sysprof/sysprof-memory-callgraph-view.ui:202
+#: src/sysprof/sysprof-weighted-callgraph-view.ui:38
+#: src/sysprof/sysprof-weighted-callgraph-view.ui:135
+#: src/sysprof/sysprof-weighted-callgraph-view.ui:202
+msgid "Total"
+msgstr "Totale"
+
+#: src/sysprof/sysprof-memory-section.ui:4
+msgid "Memory Allocations"
+msgstr "Allocazioni di memoria"
+
+#: src/sysprof/sysprof-memory-section.ui:29
+#: src/sysprof/sysprof-samples-section.ui:29
+msgid "Stack Traces"
+msgstr "Tracce dello stack"
+
+#: src/sysprof/sysprof-memory-section.ui:88
+msgid "Allocations"
+msgstr "Allocazioni"
+
+#: src/sysprof/sysprof-memory-section.ui:144
+msgid "Leaks"
+msgstr "Leak"
+
+#: src/sysprof/sysprof-memory-section.ui:212
+#: src/sysprof/sysprof-samples-section.ui:216
+#: src/sysprof/sysprof-traceables-utility.ui:162
+msgid "Stack Trace"
+msgstr "Traccia dello stack"
+
+#: src/sysprof/sysprof-metadata-section.ui:4
+msgid "Metadata"
+msgstr "Metadati"
+
+#: src/sysprof/sysprof-metadata-section.ui:71
+msgid "Key"
+msgstr "Chiave"
+
+#: src/sysprof/sysprof-process-dialog.ui:35
+msgid "Address Layout"
+msgstr "Layout degli indirizzi"
+
+#: src/sysprof/sysprof-process-dialog.ui:97
+msgid "Start Address"
+msgstr "Indirizzo d'inizio"
+
+#: src/sysprof/sysprof-process-dialog.ui:137
+msgid "End Address"
+msgstr "Indirizzo di fine"
+
+#: src/sysprof/sysprof-process-dialog.ui:219
+msgid "Mounts"
+msgstr "Mount"
+
+#: src/sysprof/sysprof-process-dialog.ui:282
+msgid "Parent"
+msgstr "Genitore"
+
+#: src/sysprof/sysprof-process-dialog.ui:316
+msgid "Major"
+msgstr "Major"
+
+#: src/sysprof/sysprof-process-dialog.ui:350
+msgid "Minor"
+msgstr "Minor"
+
+#: src/sysprof/sysprof-process-dialog.ui:384
+msgid "Mount Point"
+msgstr "Punto di mount"
+
+#: src/sysprof/sysprof-process-dialog.ui:418
+msgid "Mount Source"
+msgstr "Sorgente di mount"
+
+#: src/sysprof/sysprof-process-dialog.ui:452
+msgid "Root"
+msgstr "Radice"
+
+#: src/sysprof/sysprof-process-dialog.ui:486
+msgid "Filesystem"
+msgstr "File system"
+
+#: src/sysprof/sysprof-process-dialog.ui:562
+msgid "Threads"
+msgstr "Thread"
+
+#: src/sysprof/sysprof-process-dialog.ui:591
+msgid "Thread ID"
+msgstr "ID thread"
+
+#: src/sysprof/sysprof-process-dialog.ui:625
+msgid "Main Thread"
+msgstr "Thread principale"
+
+#: src/sysprof/sysprof-processes-section.ui:4
+msgid "Processes"
+msgstr "Processi"
+
+#: src/sysprof/sysprof-processes-section.ui:73
+msgid "Process Chart"
+msgstr "Grafico processi"
+
+#: src/sysprof/sysprof-processes-section.ui:174
+msgid "Process Table"
+msgstr "Tabella processi"
+
+#. translators: this expands to the number of events recorded by the profiler as an indicator of progress
+#: src/sysprof/sysprof-recording-pad.c:58
+#, c-format
+msgid "%<PRIi64> events"
+msgstr "%<PRIi64> eventi"
+
+#: src/sysprof/sysprof-recording-pad.c:115
+msgid "Recording Failed"
+msgstr "Registrazione non riuscita"
+
+#: src/sysprof/sysprof-recording-pad.c:117
+#, c-format
+msgid ""
+"Sysprof failed to record.\n"
+"\n"
+"%s"
+msgstr ""
+"Registrazione con Sysprof non riuscita.\n"
+"\n"
+"%s"
+
+#: src/sysprof/sysprof-recording-pad.ui:71
+msgid "Stop Recording"
+msgstr "Interrompi registrazione"
+
+#: src/sysprof/sysprof-samples-section.ui:4
+msgid "Time Profiler"
+msgstr "Profilatore di tempo"
+
+#: src/sysprof/sysprof-samples-section.ui:98 src/sysprof/sysprof-window.ui:489
+msgid "Callgraph"
+msgstr "Grafico delle chiamate"
+
+#: src/sysprof/sysprof-samples-section.ui:181 src/sysprof/sysprof-window.ui:520
+msgid "Flamegraph"
+msgstr "Grafico a fiamme"
+
+#: src/sysprof/sysprof-session-filters-widget.ui:103
+msgid "Clear All Filters"
+msgstr "Pulisci tutti i filtri"
+
+#: src/sysprof/sysprof-sidebar.ui:30 src/sysprof/sysprof-window.ui:160
+msgid "Seek Backward"
+msgstr "Cerca all'indietro"
+
+#: src/sysprof/sysprof-sidebar.ui:40 src/sysprof/sysprof-window.ui:170
+msgid "Zoom Out"
+msgstr "Diminuisci ingrandimento"
+
+#: src/sysprof/sysprof-sidebar.ui:50 src/sysprof/sysprof-window.ui:180
+msgid "Reset Zoom"
+msgstr "Azzera ingrandimento"
+
+#: src/sysprof/sysprof-sidebar.ui:61 src/sysprof/sysprof-window.ui:190
+msgid "Zoom In"
+msgstr "Aumenta ingrandimento"
+
+#: src/sysprof/sysprof-sidebar.ui:71 src/sysprof/sysprof-window.ui:200
+msgid "Seek Forward"
+msgstr "Cerca in avanti"
+
+#: src/sysprof/sysprof-traceables-utility.ui:109
+msgid "Depth"
+msgstr "Profondità"
+
+#: src/sysprof/sysprof-weighted-callgraph-view.ui:68
+msgid "Hits"
+msgstr "Colpi"
+
+#: src/sysprof/sysprof-window.c:191
+msgid "Open Recording"
+msgstr "Apri registrazione"
+
+#: src/sysprof/sysprof-window.c:192
+msgid "Open"
+msgstr "Apri"
+
+#: src/sysprof/sysprof-window.c:196
+msgid "Sysprof Capture (*.syscap)"
+msgstr "Acquisizione Sysprof (*.syscap)"
+
+#: src/sysprof/sysprof-window.c:485
+msgid "Save to File"
+msgstr "Salva su file"
+
+#: src/sysprof/sysprof-window.c:486
+msgid "Save"
+msgstr "Salva"
+
+#: src/sysprof/sysprof-window.c:666
+msgid "Loading…"
+msgstr "Caricamento…"
+
+#: src/sysprof/sysprof-window.c:747
+msgid "Invalid Document"
+msgstr "Documento non valido"
+
+#: src/sysprof/sysprof-window.c:749
+#, c-format
+msgid ""
+"The document could not be loaded. Please check that you have the correct "
+"capture file.\n"
+"\n"
+"%s"
+msgstr ""
+"Il documento non può essere caricato. Controllare che il file di acquisizione sia corretto.\n"
+"\n"
+"%s"
+
+#: src/sysprof/sysprof-window.ui:120
+msgid "Toggle Left Panel"
+msgstr "Commuta pannello sinistro"
+
+#: src/sysprof/sysprof-window.ui:127
+msgid "View Filters"
+msgstr "Visualizza filtri"
+
+#: src/sysprof/sysprof-window.ui:215
+msgid "Main Menu"
+msgstr "Menu principale"
+
+#: src/sysprof/sysprof-window.ui:222
+msgid "View Options"
+msgstr "Opzioni di visualizzazione"
+
+#: src/sysprof/sysprof-window.ui:228
+msgid "Toggle Right Panel"
+msgstr "Commuta pannello destro"
+
+#: src/sysprof/sysprof-window.ui:377
+msgid "Energy"
+msgstr "Energia"
+
+#: src/sysprof/sysprof-window.ui:397
+msgid "Network"
+msgstr "Rete"
+
+#: src/sysprof/sysprof-window.ui:407
+msgid "Storage"
+msgstr "Archiviazione"
+
+#: src/sysprof/sysprof-window.ui:454
+msgid "_Record Again…"
+msgstr "_Registra ancora…"
+
+#: src/sysprof/sysprof-window.ui:458
+msgid "Open Recording…"
+msgstr "Apri registrazione…"
+
+#: src/sysprof/sysprof-window.ui:462
+msgid "Save As…"
+msgstr "Salva come…"
+
+#: src/sysprof/sysprof-window.ui:482
+msgid "_Quit"
+msgstr "_Esci"
+
+#. translators: Left Heavy means to sort larger (heavier) stack frames before others, starting from the left
+#: src/sysprof/sysprof-window.ui:523
+msgid "Left Heavy"
+msgstr "Pesante a sinistra"
+
+#~ msgid "The GNOME Foundation"
+#~ msgstr "La fondazione GNOME"
+
+#~ msgid "org.gnome.Sysprof"
+#~ msgstr "org.gnome.Sysprof"
+
+#~ msgid "Window size (width and height)."
+#~ msgstr "Dimensione finestra (larghezza e altezza)."
+
+#~ msgid "Window position"
+#~ msgstr "Posizione finestra"
+
+#~ msgid "Window position (x and y)."
+#~ msgstr "Posizione finestra (x e y)."
+
+#~ msgid "Window maximized"
+#~ msgstr "Finestra massimizzata"
+
+#~ msgid "Window maximized state"
+#~ msgstr "Stato finestra massimizzata"
+
+#~ msgid "Last Spawn Program"
+#~ msgstr "Ultimo programma generato"
+
+#~ msgid ""
+#~ "The last spawned program, which will be set in the UI upon restart of the "
+#~ "application."
+#~ msgstr ""
+#~ "L'ultimo programma generato, che sarà impostato nell'interfaccia utente "
+#~ "al riavvio dell'applicazione."
+
+#~ msgid "Last Spawn Inherit Environment"
+#~ msgstr "Eredita ultimo ambiente generato"
+
+#~ msgid "If the last spawned environment inherits the parent environment."
+#~ msgstr "Indica se l'ultimo ambiente generato eredita l'ambiente genitore."
+
+#~ msgid "Last Spawn Environment"
+#~ msgstr "Ultimo ambiente generato"
+
+#~ msgid ""
+#~ "The last spawned environment, which will be set in the UI upon restart of "
+#~ "the application."
+#~ msgstr ""
+#~ "L'ultimo ambiente generato, che sarà impostato nell'interfaccia utente al "
+#~ "riavvio dell'applicazione."
+
+#~ msgid "Open a perf event stream"
+#~ msgstr "Apri un flusso di eventi perf"
+
+#~ msgid "Get a list of kernel symbols and their address"
+#~ msgstr "Ottieni un elenco di simboli del kernel e i loro indirizzi"
+
+#~ msgid "Authentication is required to access Linux kernel information."
+#~ msgstr ""
+#~ "È richiesta l'autenticazione per accedere alle informazioni del kernel di "
+#~ "Linux."
+
+#~ msgid "Sysprof was unable to generate a callgraph from the system capture."
+#~ msgstr ""
+#~ "L'applicazione non è stata in grado di generare un grafico di chiamata "
+#~ "dall'acquisizione di sistema."
+
+#~ msgid "Cumulative"
+#~ msgstr "Cumulativo"
+
+#~ msgid "Welcome to Sysprof"
+#~ msgstr "Benvenuti su Sysprof"
+
+#~ msgid "Start profiling your system with the <b>Record</b> button above"
+#~ msgstr ""
+#~ "Inizia a profilare il sistema con il pulsante <b>Registra</b> qui sopra"
+
+#~ msgid "Ouch, that hurt!"
+#~ msgstr "Attenzione!"
+
+#~ msgid ""
+#~ "Something unexpectedly went wrong while trying to profile your system."
+#~ msgstr ""
+#~ "Qualcosa di imprevisto è accaduto durante il tentativo di profilazione "
+#~ "del sistema."
+
+#~ msgid "Search"
+#~ msgstr "Cerca"
+
+#~ msgid "Existing Process"
+#~ msgstr "Processo esistente"
+
+#~ msgid "Inherit current environment"
+#~ msgstr "Eredita ambiente attuale"
+
+#~ msgid "00:00"
+#~ msgstr "00:00"
+
+#~ msgid ""
+#~ "Did you know you can use <a href=\"help:sysprof\">sysprof-cli</a> to "
+#~ "record?"
+#~ msgstr ""
+#~ "Sapete che si può usare <a href=\"help:sysprof\">sysprof-cli</a> per "
+#~ "registrare?"
+
+#, c-format
+#~ msgid "Sysprof failed to find field “%s”."
+#~ msgstr "Ricerca del campo «%s» non riuscita."
+
+#, c-format
+#~ msgid "Sysprof failed to get perf_event ID."
+#~ msgstr "Recupero dell'identificativo di perf_event non riuscito."
+
+#, c-format
+#~ msgid ""
+#~ "Sysprof requires authorization to access your computers performance "
+#~ "counters."
+#~ msgstr ""
+#~ "L'applicazione richide l'autorizzazione per accedere ai contatori delle "
+#~ "prestazioni del computer."
+
+#, c-format
+#~ msgid ""
+#~ "An error occurred while attempting to access performance counters: %s"
+#~ msgstr ""
+#~ "Si è verificato un errore durante il tentativo di accedere ai contatori "
+#~ "delle prestazioni: %s"
+
+#~ msgid "FPS"
+#~ msgstr "FPS"
+
+#, c-format
+#~ msgid "%u Process"
+#~ msgid_plural "%u Processes"
+#~ msgstr[0] "%u processo"
+#~ msgstr[1] "%u processi"
+
+#~ msgid "The command line arguments provided are invalid"
+#~ msgstr "Gli argomenti della riga di comando forniti non sono validi"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Sysprof Shortcuts"
+#~ msgstr "Scorciatoie applicazione"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Expand function"
+#~ msgstr "Espande la funzione"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Shows the direct descendants of the callgraph function"
+#~ msgstr "Mostra i derivanti diretti della funzione di grafico di chiamata"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Collapse function"
+#~ msgstr "Ripiega la funzione"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Hides all callgraph descendants below the selected function"
+#~ msgstr ""
+#~ "Nasconde tutti i derivanti del grafico di chiamata sotto la funzione "
+#~ "selezionata"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Jump into function"
+#~ msgstr "Va nella funzione"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Selects the function or file as the top of the callgraph"
+#~ msgstr ""
+#~ "Seleziona la funzione o il file come parte superiore del grafico di "
+#~ "chiamata"
+
+#~ msgctxt "shortcut window"
+#~ msgid "Visualizers"
+#~ msgstr "Visualizzatori"
+
+#~ msgid "Not running"
+#~ msgstr "Non in esecuzione"
+
+#~ msgid "_Record"
+#~ msgstr "_Registra"
+
+#~ msgid "_Close"
+#~ msgstr "_Chiudi"
+
+#~ msgid "Zoom out (Ctrl+-)"
+#~ msgstr "Diminuisce l'ingrandimento (Ctrl+-)"
+
+#~ msgid "Reset zoom level (Ctrl+0)"
+#~ msgstr "Azzera il livello d'ingrandimento (Ctrl+0)"
+
+#~ msgid "Zoom in (Ctrl++)"
+#~ msgstr "Aumenta l'ingrandimento (Ctrl++)"
+
+#~| msgid "Open Capture"
+#~ msgctxt "menu label"
+#~ msgid "Open Capture…"
+#~ msgstr "Apri cattura…"
+
+#~ msgid "Screenshot"
+#~ msgstr "Schermata"
+
+#~ msgid "Learn more about Sysprof"
+#~ msgstr "Maggiori informazioni su Sysprof"
+
+#~ msgid "[Memory Capture]"
+#~ msgstr "[Cattura memoria]"
+
+#, c-format
+#~ msgid "%s — %s"
+#~ msgstr "%s — %s"
+
+#~ msgid "Not enough samples were collected to generate a callgraph"
+#~ msgstr ""
+#~ "Non sono stati raccolti abbastanza campioni per generare un grafico di "
+#~ "chiamata"
+
+#~ msgid "Stop"
+#~ msgstr "Interrompi"
+
+#~ msgid "Building profile…"
+#~ msgstr "Profilo in costruzione…"
+
+#~ msgid "Stopping…"
+#~ msgstr "Interruzione…"
+
+#~| msgid "Save Capture As"
+#~ msgid "Save Capture As…"
+#~ msgstr "Salva cattura come…"
+
+#~ msgid "Cancel"
+#~ msgstr "Annulla"
+
+#, c-format
+#~ msgid "An error occurred while attempting to save your capture: %s"
+#~ msgstr ""
+#~ "Si è verificato un errore durante il tentativo di salvare la cattura: %s"
+
+#, c-format
+#~ msgid "The file “%s” could not be opened. Only local files are supported."
+#~ msgstr ""
+#~ "Il file «%s» non può essere aperto. Sono supportati solo i file locali."

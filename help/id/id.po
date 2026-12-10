@@ -1,25 +1,59 @@
 # Indonesian translation for sysprof.
 # Copyright (C) 2022 sysprof's COPYRIGHT HOLDER
 # This file is distributed under the same license as the sysprof package.
-# Andika Triwidada <andika@gmail.com>, 2022.
+# Andika Triwidada <andika@gmail.com>, 2022, 2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: sysprof sysprof-3-44\n"
-"POT-Creation-Date: 2022-05-09 02:14+0000\n"
-"PO-Revision-Date: 2022-07-03 15:36+0700\n"
+"Project-Id-Version: sysprof sysprof-51\n"
+"POT-Creation-Date: 2026-12-06 09:04+0000\n"
+"PO-Revision-Date: 2026-12-10 08:00+0700\n"
+"Last-Translator: Andika Triwidada <andika@gmail.com>\n"
 "Language-Team: Indonesian <gnome-l10n-id@googlegroups.com>\n"
+"Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: id\n"
-"Last-Translator: Andika Triwidada <andika@gmail.com>\n"
-"X-Generator: Poedit 3.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #. Put one translator per line, in the form NAME <EMAIL>, YEAR1, YEAR2
 msgctxt "_"
 msgid "translator-credits"
-msgstr "Andika Triwidada <andika@gmail.com>, 2022"
+msgstr "Andika Triwidada <andika@gmail.com>, 2022, 2026."
+
+#. (itstool) path: info/title
+#: C/index.page:7
+msgctxt "link:trail"
+msgid "Sysprof"
+msgstr "Sysprof"
+
+#. (itstool) path: info/title
+#: C/index.page:8
+msgctxt "link"
+msgid "Sysprof"
+msgstr "Sysprof"
+
+#. (itstool) path: info/title
+#: C/index.page:9
+msgctxt "text"
+msgid "Sysprof"
+msgstr "Sysprof"
+
+#. (itstool) path: page/title
+#: C/index.page:15
+msgid "<_:media-1/> Sysprof"
+msgstr "<_:media-1/> Sysprof"
+
+#. (itstool) path: section/title
+#. (itstool) path: page/title
+#: C/index.page:21 C/profiling.page:8
+msgid "Profiling"
+msgstr "Memprofil"
+
+#. (itstool) path: section/title
+#: C/index.page:25
+msgid "Frequently Asked Questions"
+msgstr "Pertanyaan Yang Sering Muncul"
 
 #. (itstool) path: credit/name
 #: C/introduction.page:15
@@ -106,19 +140,13 @@ msgstr ""
 msgid "<app>Sysprof</app> is a sampling profiler."
 msgstr "<app>Sysprof</app> adalah profiler sampling."
 
-#. (itstool) path: page/title
 #. (itstool) path: section/title
-#: C/profiling.page:6 C/index.page:15
-msgid "Profiling"
-msgstr "Memprofil"
-
-#. (itstool) path: section/title
-#: C/profiling.page:12
+#: C/profiling.page:10
 msgid "How to profile your system"
 msgstr "Cara membuat profil sistem Anda"
 
 #. (itstool) path: section/p
-#: C/profiling.page:13
+#: C/profiling.page:11
 msgid ""
 "When <app>Sysprof</app> profiles your system, it records stack information "
 "for all applications executing, including the Linux kernel. This can "
@@ -131,11 +159,11 @@ msgstr ""
 "stack untuk semua aplikasi yang dijalankan, termasuk kernel Linux. Ini "
 "terkadang bisa membingungkan jika Anda hanya ingin melihat satu proses. Jika "
 "aplikasi Anda tidak banyak berinteraksi dengan sistem host, Anda mungkin "
-"lebih sukses dengan menggunakan <app>Sysprof</app> untuk <link href="
-"\"profiling#new-process-profiling\">men-spawn proses baru</link>."
+"lebih sukses dengan menggunakan <app>Sysprof</app> untuk <link "
+"href=\"profiling#new-process-profiling\">men-spawn proses baru</link>."
 
 #. (itstool) path: section/p
-#: C/profiling.page:20
+#: C/profiling.page:18
 msgid ""
 "To profile your entire system, ensure the target button is set to <em>All "
 "Processes</em> and click <em>Record</em>."
@@ -144,7 +172,7 @@ msgstr ""
 "<em>Semua Proses</em> dan klik <em>Rekam</em>."
 
 #. (itstool) path: section/p
-#: C/profiling.page:23
+#: C/profiling.page:21
 msgid ""
 "At this point, you may be asked to <em>authorize</em> access to profile the "
 "system. This is required as the Linux kernel's perf implementation requires "
@@ -155,7 +183,7 @@ msgstr ""
 "memerlukan root untuk melakukan pembuatan profil seluruh sistem."
 
 #. (itstool) path: section/p
-#: C/profiling.page:27
+#: C/profiling.page:25
 msgid ""
 "During the profiling session, you will see the number of seconds the profile "
 "has been active. Clicking the <em>Record</em> button again will stop the "
@@ -166,7 +194,7 @@ msgstr ""
 "profil. Setelah itu, grafik pemanggilan akan ditampilkan."
 
 #. (itstool) path: note/p
-#: C/profiling.page:33
+#: C/profiling.page:31
 msgid ""
 "If you find that the <app>sysprof</app> application is showing up in your "
 "profiling callgraph, you might consider recording the profiling session with "
@@ -180,7 +208,7 @@ msgstr ""
 "dilihat di lain waktu."
 
 #. (itstool) path: section/p
-#: C/profiling.page:39 C/profiling.page:62
+#: C/profiling.page:37
 msgid ""
 "See <link href=\"profiling#interpreting-results\">interpreting results</"
 "link> for more guidance."
@@ -189,64 +217,27 @@ msgstr ""
 "untuk panduan selengkapnya."
 
 #. (itstool) path: section/title
-#: C/profiling.page:48
-msgid "Profile an existing process"
-msgstr "Membuat profil proses yang sudah ada"
-
-#. (itstool) path: section/p
-#: C/profiling.page:49
-msgid ""
-"With <app>Sysprof</app>, you can profile one or more existing processes on "
-"your system. First, select the <em>profiling target</em> button next to the "
-"<em>Record</em> button. Select <em>Existing Process</em> in the popover that "
-"is displayed. Next, select as many processes as you'd like to profile. "
-"Processes selected for profiling will have a checkmark next to their name."
-msgstr ""
-"Dengan <app>Sysprof</app>, Anda dapat membuat profil satu atau beberapa "
-"proses yang ada di sistem Anda. Pertama, pilih tombol <em>target pembuatan "
-"profil</em> di sebelah tombol <em>Rekam</em>. Pilih <em>Proses yang Ada</em> "
-"di popover yang ditampilkan. Selanjutnya, pilih proses sebanyak yang ingin "
-"Anda buat profilnya. Proses yang dipilih untuk pembuatan profil akan "
-"memiliki tanda centang di samping namanya."
-
-#. (itstool) path: section/p
-#: C/profiling.page:56
-msgid ""
-"After selecting your target processes, click the <em>Record</em> button to "
-"start profiling."
-msgstr ""
-"Setelah memilih proses target Anda, klik tombol <em>Rekam</em> untuk memulai "
-"pembuatan profil."
-
-#. (itstool) path: section/p
-#: C/profiling.page:59
-msgid ""
-"When you have completed, click the <em>Record</em> button again to stop "
-"profiling."
-msgstr ""
-"Setelah selesai, klik tombol <em>Rekam</em> lagi untuk menghentikan "
-"pembuatan profil."
-
-#. (itstool) path: section/title
-#: C/profiling.page:71
+#: C/profiling.page:46
 msgid "Profile a new process"
 msgstr "Membuat profil proses baru"
 
 #. (itstool) path: section/p
-#: C/profiling.page:73
+#: C/profiling.page:48
 msgid ""
 "Often times, you may need to spawn a new process to profile. First, select "
-"the <em>profiling target</em> button next to the <em>Record</em> button. "
-"Next, select <em>New Process</em> and fill out the necessary information to "
-"spawn the process."
+"the <em>Application</em> button next at the top of the recording window. "
+"Fill in your command and working directory, and optionally specify any "
+"environment variables you need. Your process will be started when recording "
+"begins."
 msgstr ""
-"Sering kali, Anda mungkin perlu men-spawn proses baru untukk dibuat "
-"profilnya. Pertama, pilih tombol <em>target pembuatan profil</em> di sebelah "
-"tombol <em>Rekam</em>. Selanjutnya, pilih <em>Proses Baru</em> dan isi "
-"informasi yang diperlukan untuk men-spawn proses."
+"Seringkali, Anda mungkin perlu men-spawn proses baru untuk melakukan "
+"profiling. Pertama, pilih tombol <em>Aplikasi</em> di bagian atas jendela "
+"perekaman. Isikan perintah dan direktori kerja Anda, dan secara opsional "
+"tentukan variabel lingkungan apa pun yang Anda perlukan. Proses Anda akan "
+"dimulai saat perekaman dimulai."
 
 #. (itstool) path: note/p
-#: C/profiling.page:79
+#: C/profiling.page:55
 msgid ""
 "If you are spawning a process that requires access to your current display, "
 "such as a GTK+ application, you will want to make sure <em>Inherit current "
@@ -257,12 +248,12 @@ msgstr ""
 "saat ini</em> diatur."
 
 #. (itstool) path: section/title
-#: C/profiling.page:90
+#: C/profiling.page:66
 msgid "Profiling with the sysprof-cli command line tool"
 msgstr "Pembuatan profil dengan alat baris perintah sysprof-cli"
 
 #. (itstool) path: section/p
-#: C/profiling.page:92
+#: C/profiling.page:68
 msgid ""
 "For minimal overhead, you might consider using the <cmd>sysprof-cli</cmd> "
 "command line tool. When run without any arguments, it will record your "
@@ -276,32 +267,23 @@ msgstr ""
 "<app>Sysprof</app> untuk melihat grafik pemanggilan."
 
 #. (itstool) path: section/p
-#: C/profiling.page:97
+#: C/profiling.page:73
 msgid ""
-"You can also attach to an existing process using <cmd>sysprof-cli -p pid</"
-"cmd>."
-msgstr ""
-"Anda juga dapat mencantol ke proses yang ada menggunakan <cmd>sysprof-cli -p "
-"pid</cmd>."
-
-#. (itstool) path: section/p
-#: C/profiling.page:100
-msgid ""
-"If you would like to spawn a new process, use <cmd>sysprof-cli -c 'command'</"
+"If you would like to spawn a new process, use <cmd>sysprof-cli -- 'command'</"
 "cmd> to specify a command to be launched. The command will inherit the "
 "current environment."
 msgstr ""
-"Jika Anda ingin men-spawn proses baru, gunakan <cmd>sysprof-cli -c "
+"Jika Anda ingin men-spawn proses baru, gunakan <cmd>sysprof-cli -- "
 "'perintah'</cmd> untuk menentukan perintah yang akan diluncurkan. Perintah "
 "akan mewarisi lingkungan saat ini."
 
 #. (itstool) path: section/title
-#: C/profiling.page:110
+#: C/profiling.page:83
 msgid "Interpreting results"
 msgstr "Menafsirkan hasil"
 
 #. (itstool) path: section/p
-#: C/profiling.page:112
+#: C/profiling.page:85
 msgid ""
 "The profiling results in <app>Sysprof</app> are split into three sections. "
 "On the top left is a list of all the functions profiled. They are sorted by "
@@ -312,7 +294,7 @@ msgstr ""
 "berdasarkan seberapa sering mereka dipanggil selama rekaman."
 
 #. (itstool) path: note/p
-#: C/profiling.page:117
+#: C/profiling.page:90
 msgid ""
 "It is important to note that the amount of time spent in each function is "
 "not captured. That would require a tracing profiler to accurately record. "
@@ -325,7 +307,7 @@ msgstr ""
 "tersebut muncul dalam stacktrace saat ini ketika sampel direkam."
 
 #. (itstool) path: section/p
-#: C/profiling.page:123
+#: C/profiling.page:96
 msgid ""
 "After selecting a function from the functions list, all of the recorded "
 "callers of that function will be displayed on the bottom left. They are also "
@@ -337,7 +319,7 @@ msgstr ""
 "persentase sampel yang menyertakan fungsi itu dalam stacktrace."
 
 #. (itstool) path: section/p
-#: C/profiling.page:128
+#: C/profiling.page:101
 msgid ""
 "On the right, are all of the decendants of a selected function. You can "
 "select a function either from the functions list, or the callers list."
@@ -345,25 +327,16 @@ msgstr ""
 "Di sebelah kanan, adalah semua turunan dari fungsi yang dipilih. Anda dapat "
 "memilih fungsi baik dari daftar fungsi, atau daftar pemanggil."
 
-#. (itstool) path: section/p
-#: C/profiling.page:131
-msgid ""
-"You can jump into a function by activating a row in the tree of descendants "
-"with a double-click or by pressing <key>Enter</key> or <key>Spacebar</key>."
-msgstr ""
-"Anda dapat melompat ke fungsi dengan mengaktifkan baris di pohon keturunan "
-"dengan klik ganda atau dengan menekan <key>Enter</key> atau <key>Spasi</key>."
-
 #. (itstool) path: note/p
-#: C/profiling.page:135
+#: C/profiling.page:105
 msgid ""
-"If you see <em>- - kernel - -</em> in your results, that means that the "
-"application transitioned into or from the Linux kernel. There can be many "
-"reasons for this such as a <em>syscall</em> or <em>signal</em>."
+"If you see <em>- - Context Switch - -</em> in your results, that means that "
+"the application transitioned into or from the Linux kernel. There can be "
+"many reasons for this such as a <em>syscall</em> or <em>signal</em>."
 msgstr ""
-"Jika Anda melihat <em>- - kernel - -</em> dalam hasil Anda, itu berarti "
-"bahwa aplikasi beralih ke atau dari kernel Linux. Mungkin ada banyak alasan "
-"untuk ini seperti <em>syscall</em> atau <em>signal</em>."
+"Jika Anda melihat <em>- - Context Switch - -</em> dalam hasil Anda, itu "
+"berarti bahwa aplikasi beralih ke atau dari kernel Linux. Mungkin ada banyak "
+"alasan untuk ini seperti <em>syscall</em> atau <em>signal</em>."
 
 #. (itstool) path: page/title
 #: C/faq.page:9
@@ -442,12 +415,23 @@ msgstr ""
 "yang tidak dioptimalkan, gunakan flag ini: <code>-ggdb -fno-omit-frame-"
 "pointer -O0</code>"
 
-#. (itstool) path: page/title
-#: C/index.page:12
-msgid "Sysprof"
-msgstr "Sysprof"
+#. (itstool) path: p/link
+#: C/legal.xml:5
+msgid "Creative Commons Attribution-ShareAlike 4.0 International"
+msgstr "Creative Commons Attribution-ShareAlike 4.0 International"
 
-#. (itstool) path: section/title
-#: C/index.page:19
-msgid "Frequently Asked Questions"
-msgstr "Pertanyaan Yang Sering Muncul"
+#. (itstool) path: license/p
+#: C/legal.xml:4
+msgid "This work is licensed under a <_:link-1/> license."
+msgstr "Karya ini dilisensikan di bawah lisensi <_:link-1/>."
+
+#. (itstool) path: license/p
+#: C/legal.xml:8
+msgid ""
+"As a special exception, the copyright holders give you permission to copy, "
+"modify, and distribute the example code contained in this documentation "
+"under the terms of your choosing, without restriction."
+msgstr ""
+"Sebagai pengecualian khusus, pemegang hak cipta memberi Anda izin untuk "
+"menyalin, memodifikasi, dan mendistribusikan kode contoh yang terdapat dalam "
+"dokumentasi ini sesuai dengan ketentuan yang Anda pilih, tanpa batasan."

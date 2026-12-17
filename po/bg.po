@@ -601,7 +601,7 @@ msgstr ""
 "предоставените\n"
 "  # данни от програмата, както и доставчиците на данни за GTK и обвивката на "
 "GNOME\n"
-"  sysprof-cli --gtk -- GNOME-shell --use-trace-fd -- gtk4-widget-factory\n"
+"  sysprof-cli --gtk --GNOME-shell --use-trace-fd -- gtk4-widget-factory\n"
 "\n"
 "  # Сливане на няколко syscap файла в един\n"
 "  sysprof-cli --merge a.syscap b.syscap > c.syscap\n"
@@ -670,7 +670,7 @@ msgstr "Отваряне на запис"
 #: src/sysprof/gtk/shortcuts-dialog.ui:52
 msgctxt "shortcut window"
 msgid "Close Window"
-msgstr "Затваряне на прозорецa"
+msgstr "Затваряне на прозореца"
 
 #: src/sysprof/gtk/shortcuts-dialog.ui:59
 msgctxt "shortcut window"

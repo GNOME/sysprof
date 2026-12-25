@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: sysprof master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/sysprof/issues/\n"
-"POT-Creation-Date: 2026-03-18 15:56+0000\n"
-"PO-Revision-Date: 2026-04-27 00:43+0200\n"
+"POT-Creation-Date: 2026-12-02 11:55+0000\n"
+"PO-Revision-Date: 2026-08-26 22:11+0200\n"
 "Last-Translator: Jose Riha <jose1711@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 1 : (n>=2 && n<=4) ? 2 : 0;\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.9\n"
 
 #: data/org.gnome.Sysprof.desktop.in.in:3
 #: data/org.gnome.Sysprof.metainfo.xml.in.in:6
@@ -35,7 +35,7 @@ msgstr "Meria výkon aplikácie alebo celého systému."
 
 #: data/org.gnome.Sysprof.desktop.in.in:20
 msgid "Start New Recording"
-msgstr "Spustí nový záznam"
+msgstr "Spustiť nový záznam\"\"Spustí nový záznam"
 
 #: data/org.gnome.Sysprof.metainfo.xml.in.in:7
 msgid "Profile an application or entire system"
@@ -43,6 +43,7 @@ msgstr "Meria výkon aplikácie alebo celého systému"
 
 #. developer_name tag deprecated with Appstream 1.0
 #: data/org.gnome.Sysprof.metainfo.xml.in.in:11
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:13
 msgid "Christian Hergert"
 msgstr "Christian Hergert"
 
@@ -50,8 +51,163 @@ msgstr "Christian Hergert"
 msgid ""
 "Sysprof allows you to profile applications to aid in debugging and "
 "optimization."
-msgstr ""
-"Merač výkonu umožňuje sledovať aplikácie za účelom ladenia a optimalizácie."
+msgstr "Merač systému umožňuje profilovať aplikácie a pomáha pri ich ladení a optimalizácii.\"\"Merač výkonu umožňuje sledovať aplikácie za účelom ladenia a optimalizácie."
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:22
+msgid "profiler"
+msgstr "profilovací nástroj\"\"Merač výkonu"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:23
+msgid "profiling"
+msgstr "profilovanie\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:24
+msgid "performance"
+msgstr "výkon\"\"Výkonný režim"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:25
+msgid "latency"
+msgstr "latencia\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:26
+msgid "speed"
+msgstr "rýchlosť\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:27
+msgid "slowness"
+msgstr "pomalosť\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:28
+msgid "power consumption"
+msgstr "spotreba energie\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:29
+msgid "energy efficiency"
+msgstr "energetická účinnosť\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:30
+msgid "battery life"
+msgstr "výdrž batérie\"\"Batéria"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:31
+msgid "optimization"
+msgstr "optimalizácia\"\"Prijímateľ"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:32
+msgid "optimizing"
+msgstr "optimalizovanie\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:33
+msgid "auditing"
+msgstr "auditovanie\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:34
+msgid "sampling"
+msgstr "vzorkovanie\"\"Vzorkovanie"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:35
+msgid "sampler"
+msgstr "vzorkovací nástroj\"\"Vzorka"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:36
+msgid "benchmarking"
+msgstr "porovnávacie merania výkonu\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:37
+msgid "measurements"
+msgstr "merania\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:38
+msgid "counters"
+msgstr "počítadlá\"\"Počítadlá"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:39
+msgid "CPU usage"
+msgstr "využitie procesora\"\"Využitie procesora"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:40
+msgid "stack traces"
+msgstr "zásobníky volaní\"\"Zásobníky volaní"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:42
+msgid "call graphs"
+msgstr "grafy volaní\"\"Graf volaní"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:43
+msgid "flame graphs"
+msgstr "plameňové grafy\"\"Plameňový graf"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:45
+msgid "flame charts"
+msgstr "plameňové diagramy\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:47
+msgid "programming"
+msgstr "programovanie\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:48
+msgid "software developers"
+msgstr "vývojári softvéru\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:49
+msgid "software development"
+msgstr "vývoj softvéru\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:50
+msgid "testing"
+msgstr "testovanie\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:51
+msgid "QA"
+msgstr "QA\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:52
+msgid "quality assurance"
+msgstr "zabezpečovanie kvality\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:53
+msgid "troubleshooting"
+msgstr "riešenie problémov\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:54
+msgid "inefficiencies"
+msgstr "neefektívnosť\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:55
+msgid "debugging"
+msgstr "ladenie\"\"Debuginfod"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:56
+msgid "memory allocations tracer"
+msgstr "trasovanie prideľovania pamäte\"\"Pridelenia pamäte"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:57
+msgid "memory leaks detector"
+msgstr "detektor únikov pamäte\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:58
+msgid "compositor"
+msgstr "kompozítor\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:59
+msgid "graphics"
+msgstr "grafika\"\"Grafika"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:60
+msgid "frames timing"
+msgstr "časovanie snímok\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:61
+msgid "system logs"
+msgstr "systémové záznamy\"\"Systémové ladiace záznamy"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:62
+msgid "logging"
+msgstr "zaznamenávanie\"\""
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:63
+msgid "Linux kernel"
+msgstr "jadro Linuxu\"\""
 
 #: src/libsysprof/sysprof-category-summary.c:136
 msgid "Uncategorized"
@@ -71,7 +227,7 @@ msgstr "Správca zlyhaní"
 
 #: src/libsysprof/sysprof-category-summary.c:148
 msgid "Context Switches"
-msgstr "Prepínače kontextu"
+msgstr "Prepnutia kontextu\"\"Prepínače kontextu"
 
 #: src/libsysprof/sysprof-category-summary.c:151
 msgid "CSS"
@@ -146,74 +302,83 @@ msgstr "Sťahovanie symbolov…"
 msgid "Allocation"
 msgstr "Pridelenie"
 
-#: src/libsysprof/sysprof-document.c:570
+#: src/libsysprof/sysprof-document.c:694
 msgid "Unknown Process"
 msgstr "Neznámy proces"
 
-#: src/libsysprof/sysprof-document.c:1251
-#: src/libsysprof/sysprof-document.c:1287
+#: src/libsysprof/sysprof-document.c:2148
+#: src/libsysprof/sysprof-document.c:2156
 msgid "Indexing capture data frames"
 msgstr "Indexujú sa zachytené dátové snímky"
 
-#: src/libsysprof/sysprof-document.c:1473
+#: src/libsysprof/sysprof-document.c:2362
 msgid "Discovering file system mounts"
 msgstr "Zisťujú sa pripojené súborové systémy"
 
-#: src/libsysprof/sysprof-document.c:1476
+#: src/libsysprof/sysprof-document.c:2365
 msgid "Discovering process mount namespaces"
 msgstr "Zisťujú sa menné priestory pripojení procesov"
 
-#: src/libsysprof/sysprof-document.c:1479
+#: src/libsysprof/sysprof-document.c:2370
 msgid "Analyzing process address layouts"
 msgstr "Analyzujú sa pamäťové rozloženia procesov"
 
-#: src/libsysprof/sysprof-document.c:1482
+#: src/libsysprof/sysprof-document.c:2373
 msgid "Analyzing process command line"
 msgstr "Analyzuje sa príkazový riadok procesov"
 
-#: src/libsysprof/sysprof-document.c:1485
+#: src/libsysprof/sysprof-document.c:2376
 msgid "Analyzing file system overlays"
 msgstr "Analyzujú sa prekrytia súborového systému"
 
-#: src/libsysprof/sysprof-document.c:1488
+#: src/libsysprof/sysprof-document.c:2379
 msgid "Processing counters"
 msgstr "Spracovávajú sa štatistiky"
 
-#: src/libsysprof/sysprof-document.c:2480
-#: src/libsysprof/sysprof-document.c:2499
+#: src/libsysprof/sysprof-document.c:2400
+msgid "Analyzing diagnostics"
+msgstr "Analyzujú sa diagnostické údaje"
+
+#: src/libsysprof/sysprof-document.c:3659
+#: src/libsysprof/sysprof-document.c:3679
 #, c-format
 msgid "Recording at %X %x"
 msgstr "Záznam o %X %x"
 
-#: src/libsysprof/sysprof-document.c:2483
-#: src/libsysprof/sysprof-document.c:2502
+#: src/libsysprof/sysprof-document.c:3662
+#: src/libsysprof/sysprof-document.c:3682
 #, c-format
 msgid "Recording at %s"
 msgstr "Záznam o %s"
+
+#: src/libsysprof/sysprof-frame-diagnostics.c:68
+#, c-format
+msgid "Frame on %s presented %.3f ms after its target"
+msgstr "Snímka na %s bola zobrazená %.3f ms po plánovanom čase"
 
 #: src/libsysprof/sysprof-document-dbus-message.c:152
 msgid "D-Bus Message"
 msgstr "Správa z D-Bus"
 
 # netuším kde to je ani čo to predstavuje, či je to snímka alebo Rámec alebo niečo celkom iné
-#: src/libsysprof/sysprof-document-frame.c:139
+#: src/libsysprof/sysprof-document-frame.c:141
 msgid "Frame"
 msgstr "Snímka"
 
-#: src/libsysprof/sysprof-document-loader.c:499
+#: src/libsysprof/sysprof-document-loader.c:501
 msgid "Document loaded"
 msgstr "Dokument bol načítaný"
 
-#: src/libsysprof/sysprof-document-loader.c:530
+#: src/libsysprof/sysprof-document-loader.c:532
 msgid "Loading failed"
 msgstr "Načítanie zlyhalo"
 
-#: src/libsysprof/sysprof-document-loader.c:542
-#: src/libsysprof/sysprof-document-symbols.c:276
+#: src/libsysprof/sysprof-document-loader.c:544
+#: src/libsysprof/sysprof-document-symbols.c:291
 msgid "Symbolizing stack traces"
 msgstr "Priraďujú sa symboly k zásobníkom volaní"
 
-#: src/libsysprof/sysprof-document-loader.c:611
+#: src/libsysprof/sysprof-document-loader.c:613
 msgid "Loading document"
 msgstr "Načítavanie dokumentu"
 
@@ -239,15 +404,17 @@ msgstr "Proces %d"
 msgid "Sample"
 msgstr "Vzorka"
 
+#: src/libsysprof/sysprof-document-memory-sample.c:137
+msgid "Memory Sample"
+msgstr "Vzorka pamäte"
+
 #: src/libsysprof/sysprof-system-logs.c:171
 msgid "System Logs"
-msgstr "Systémové ladiace záznamy"
+msgstr "Systémové záznamy\"\"Systémové ladiace záznamy"
 
 #: src/libsysprof/sysprof-system-logs.c:172
 msgid "Recording system logs is not supported on your platform."
-msgstr ""
-"Zaznamenávanie systémových ladiacich záznamov nie je na vašej platforme "
-"podporované."
+msgstr "Zaznamenávanie systémových záznamov nie je na vašej platforme podporované.\"\"Zaznamenávanie systémových ladiacich záznamov nie je na vašej platforme podporované."
 
 #: src/libsysprof/sysprof-tracer.c:65
 msgid "Tracer"
@@ -261,152 +428,168 @@ msgstr ""
 "Trasovanie vyžaduje spustenie programu preloženého s voľbou ‘-finstrument-"
 "functions’. Trasovanie nebude dostupné."
 
-#: src/sysprof-cli/sysprof-cli.c:120
+#: src/sysprof-cli/sysprof-cli.c:122
 #, c-format
 msgid "--merge requires at least 2 filename arguments"
 msgstr "--merge vyžaduje ako argumenty najmenej dva názvy súborov"
 
-#: src/sysprof-cli/sysprof-cli.c:319
+#: src/sysprof-cli/sysprof-cli.c:332
 msgid "Disable CPU throttling while profiling [Deprecated for --power-profile]"
 msgstr ""
 "Zakáže obmedzovanie výkonu procesora počas merania záťaže [Zastarané kvôli --"
 "power-profile]"
 
-#: src/sysprof-cli/sysprof-cli.c:320
+#: src/sysprof-cli/sysprof-cli.c:333
 msgid "Make sysprof specific to a task [Deprecated]"
 msgstr "Urobí Merač systému špecifickým pre úlohu [Zastarané]"
 
-#: src/sysprof-cli/sysprof-cli.c:320 src/sysprof/sysprof-frame-utility.ui:109
+#: src/sysprof-cli/sysprof-cli.c:333 src/sysprof/sysprof-frame-utility.ui:109
 #: src/sysprof/sysprof-logs-section.ui:181
-#: src/sysprof/sysprof-processes-section.ui:283
+#: src/sysprof/sysprof-processes-section.ui:289
 #: src/sysprof/sysprof-traceables-utility.ui:52
 msgid "PID"
 msgstr "PID"
 
-#: src/sysprof-cli/sysprof-cli.c:321
+#: src/sysprof-cli/sysprof-cli.c:334
 msgid "Run a command and profile the process"
-msgstr "Spustí príkaz a zaznamená výkon a zaťaž procesu"
+msgstr "Spustí príkaz a profiluje proces\"\"Spustí príkaz a zaznamená výkon a zaťaž procesu"
 
-#: src/sysprof-cli/sysprof-cli.c:321
+#: src/sysprof-cli/sysprof-cli.c:334
 msgid "COMMAND"
 msgstr "PRÍKAZ"
 
-#: src/sysprof-cli/sysprof-cli.c:322
+#: src/sysprof-cli/sysprof-cli.c:335
 msgid ""
 "Set environment variable for spawned process. Can be used multiple times."
 msgstr ""
 "Nastaví premennú prostredia pre spúšťaný proces. Môže byť použité viackrát."
 
-#: src/sysprof-cli/sysprof-cli.c:322
+#: src/sysprof-cli/sysprof-cli.c:335
 msgid "VAR=VALUE"
 msgstr "PREMENNÁ=HODNOTA"
 
-#: src/sysprof-cli/sysprof-cli.c:323
+#: src/sysprof-cli/sysprof-cli.c:336
 msgid "Force overwrite the capture file"
 msgstr "Vynúti prepísanie súboru so záznamom"
 
-#: src/sysprof-cli/sysprof-cli.c:324
+#: src/sysprof-cli/sysprof-cli.c:337
 msgid "Disable recording of battery statistics"
 msgstr "Zakáže zaznamenávanie štatistík batérie"
 
-#: src/sysprof-cli/sysprof-cli.c:325
+#: src/sysprof-cli/sysprof-cli.c:338
 msgid "Disable recording of CPU statistics"
 msgstr "Zakáže zaznamenávanie štatistík procesora"
 
-#: src/sysprof-cli/sysprof-cli.c:326
+#: src/sysprof-cli/sysprof-cli.c:339
 msgid "Disable recording of Disk statistics"
 msgstr "Zakáže zaznamenávanie štatistík disku"
 
-#: src/sysprof-cli/sysprof-cli.c:327
+#: src/sysprof-cli/sysprof-cli.c:340
 msgid "Do not record stacktraces using Linux perf"
 msgstr "Nezaznamená zásobníky volaní pomocou Linux perf"
 
-#: src/sysprof-cli/sysprof-cli.c:328
+#: src/sysprof-cli/sysprof-cli.c:341
 msgid "Do not append symbol name information from local machine"
 msgstr "Nepridá informácie o názvoch symbolov z lokálneho stroja"
 
-#: src/sysprof-cli/sysprof-cli.c:329
+#: src/sysprof-cli/sysprof-cli.c:342
+msgid "Record precise CPU memory loads (supported Intel PMUs)"
+msgstr "Zaznamenávať presné čítania pamäte procesorom (podporované jednotky PMU Intel)"
+
+#: src/sysprof-cli/sysprof-cli.c:343
 msgid "Disable recording of memory statistics"
 msgstr "Zakáže zaznamenávanie štatistík pamäte"
 
-#: src/sysprof-cli/sysprof-cli.c:330
+#: src/sysprof-cli/sysprof-cli.c:344
 msgid "Disable recording of network statistics"
 msgstr "Zakáže zaznamenávanie štatistík siete"
 
-#: src/sysprof-cli/sysprof-cli.c:331
+#: src/sysprof-cli/sysprof-cli.c:345
 msgid "Set SYSPROF_TRACE_FD environment for subprocess"
 msgstr "Nastaví premennú SYSPROF_TRACE_FD pre podproces"
 
-#: src/sysprof-cli/sysprof-cli.c:332
+#: src/sysprof-cli/sysprof-cli.c:346
+msgid "Track DRM scheduler jobs"
+msgstr "Sledovať úlohy plánovača DRM"
+
+#: src/sysprof-cli/sysprof-cli.c:347
 msgid "Track when processes are scheduled"
 msgstr "Sleduje, kedy sú procesy naplánované"
 
-#: src/sysprof-cli/sysprof-cli.c:333
+#: src/sysprof-cli/sysprof-cli.c:348
 msgid "Profile the D-Bus session bus"
 msgstr "Sleduje zbernicu relácie D-Bus"
 
-#: src/sysprof-cli/sysprof-cli.c:334
+#: src/sysprof-cli/sysprof-cli.c:349
 msgid "Profile the D-Bus system bus"
 msgstr "Sleduje zbernicu systému D-Bus"
 
-#: src/sysprof-cli/sysprof-cli.c:335
+#: src/sysprof-cli/sysprof-cli.c:350
 msgid "Set GJS_TRACE_FD environment to trace GJS processes"
 msgstr "Nastaví GJS_TRACE_FD pre trasovanie GJS procesov"
 
-#: src/sysprof-cli/sysprof-cli.c:336
+#: src/sysprof-cli/sysprof-cli.c:351
 msgid "Set GTK_TRACE_FD environment to trace a GTK application"
 msgstr "Nastaví GTK_TRACE_FD pre trasovanie aplikácie GTK"
 
-#: src/sysprof-cli/sysprof-cli.c:337
+#: src/sysprof-cli/sysprof-cli.c:352
 msgid "Include RAPL energy statistics"
 msgstr "Zahrnie energetické štatistiky RAPL"
 
-#: src/sysprof-cli/sysprof-cli.c:338
+#: src/sysprof-cli/sysprof-cli.c:353
 msgid "Profile memory allocations and frees"
 msgstr "Sleduje pridelenia a uvoľnenia pamäte"
 
-#: src/sysprof-cli/sysprof-cli.c:339
+#: src/sysprof-cli/sysprof-cli.c:354
+msgid "Collect perf-map symbols for recorded processes"
+msgstr "Zhromažďovať symboly perf-map zaznamenávaných procesov"
+
+#: src/sysprof-cli/sysprof-cli.c:355
 msgid "Connect to org.gnome.Shell for profiler statistics"
 msgstr "Pripojiť sa k org.gnome.Shell kvôli štatistikám výkonu"
 
-#: src/sysprof-cli/sysprof-cli.c:340
+#: src/sysprof-cli/sysprof-cli.c:356
+msgid "Record DRM vblank boundaries"
+msgstr "Zaznamenávať hranice intervalov vertikálneho zatemnenia DRM (vblank)"
+
+#: src/sysprof-cli/sysprof-cli.c:357
 msgid "Track performance of the applications main loop"
 msgstr "Sleduje výkon hlavného cyklu aplikácie"
 
-#: src/sysprof-cli/sysprof-cli.c:342
+#: src/sysprof-cli/sysprof-cli.c:359
 msgid "Merge all provided *.syscap files and write to stdout"
 msgstr "Spojí všetky poskytnuté .syscap súbory a zapíše ich na stdout"
 
-#: src/sysprof-cli/sysprof-cli.c:343
+#: src/sysprof-cli/sysprof-cli.c:360
 msgid "Print the sysprof-cli version and exit"
 msgstr "Vypíše verziu programu sysprof-cli a skončí"
 
-#: src/sysprof-cli/sysprof-cli.c:344
+#: src/sysprof-cli/sysprof-cli.c:361
 msgid "The size of the buffer in pages (1 = 1 page)"
 msgstr "Veľkosť vyrovnávacej pamäte v stránkach (1 = 1 stránka)"
 
-#: src/sysprof-cli/sysprof-cli.c:345
+#: src/sysprof-cli/sysprof-cli.c:362
 msgid "Additional D-Bus address to monitor"
 msgstr "Ďalšia adresa D-Bus na monitorovanie"
 
-#: src/sysprof-cli/sysprof-cli.c:346
+#: src/sysprof-cli/sysprof-cli.c:363
 msgid "Stack size to copy for unwinding in user-space"
 msgstr ""
 "Veľkosť zásobníka na skopírovanie pre rozmotanie v používateľskom priestore"
 
-#: src/sysprof-cli/sysprof-cli.c:347
+#: src/sysprof-cli/sysprof-cli.c:364
 msgid "Do not use debuginfod to resolve symbols"
 msgstr "Nepoužije debuginfod na riešenie symbolov"
 
-#: src/sysprof-cli/sysprof-cli.c:348
+#: src/sysprof-cli/sysprof-cli.c:365
 msgid "Do not use Sysprofd to acquire privileges"
 msgstr "Nepoužije Sysprofd na získanie oprávnení"
 
-#: src/sysprof-cli/sysprof-cli.c:382
+#: src/sysprof-cli/sysprof-cli.c:396
 msgid "[CAPTURE_FILE] [-- COMMAND ARGS] — Sysprof"
 msgstr "[SÚBOR_ZÁZNAMU] [-- PARAMETRE PRÍKAZU] — Merač systému"
 
-#: src/sysprof-cli/sysprof-cli.c:385
+#: src/sysprof-cli/sysprof-cli.c:399
 msgid ""
 "\n"
 "Examples:\n"
@@ -436,13 +619,13 @@ msgstr ""
 "  # kde je veľkosť zásobníka násobkom veľkosti stránky\n"
 "  sysprof-cli --stack-size=8192\n"
 
-#: src/sysprof-cli/sysprof-cli.c:425
+#: src/sysprof-cli/sysprof-cli.c:439
 #, c-format
 msgid "Too many arguments were passed to sysprof-cli:"
 msgstr "Programu sysprof-cli bolo odovzdaných príliš veľa parametrov:"
 
 #. Translators: %s is a file name.
-#: src/sysprof-cli/sysprof-cli.c:482
+#: src/sysprof-cli/sysprof-cli.c:497
 #, c-format
 msgid "%s exists. Use --force to overwrite\n"
 msgstr "%s existuje. Použite parameter --force na prepísanie\n"
@@ -473,12 +656,12 @@ msgstr "Uložiť ako"
 #: src/sysprof/gtk/shortcuts-dialog.ui:25
 msgctxt "shortcut window"
 msgid "Toggle Visibility of Main Sidebar"
-msgstr "Prepnúť viditeľnosť hlavného bočného panelu"
+msgstr "Zobraziť alebo skryť hlavný bočný panel\"\"Prepnúť viditeľnosť hlavného bočného panelu"
 
 #: src/sysprof/gtk/shortcuts-dialog.ui:31
 msgctxt "shortcut window"
 msgid "Toggle Visibility of Stack Trace Sidebar"
-msgstr "Prepnúť viditeľnosť postranného panelu zásobníka volaní"
+msgstr "Zobraziť alebo skryť bočný panel zásobníka volaní\"\"Prepnúť viditeľnosť postranného panelu zásobníka volaní"
 
 #: src/sysprof/gtk/shortcuts-dialog.ui:39
 msgctxt "shortcut window"
@@ -488,7 +671,7 @@ msgstr "Všeobecné"
 #: src/sysprof/gtk/shortcuts-dialog.ui:42
 msgctxt "shortcut window"
 msgid "Open Recording"
-msgstr "Otvoriť záznamu"
+msgstr "Otvoriť záznam\"\"Otvoriť záznamu"
 
 #: src/sysprof/gtk/shortcuts-dialog.ui:52
 msgctxt "shortcut window"
@@ -532,7 +715,7 @@ msgstr "Zahrnúť vlákna"
 
 #: src/sysprof/gtk/menus.ui:25 src/sysprof/sysprof-window.ui:503
 msgid "Bottom Up"
-msgstr "Hore nohami"
+msgstr "Zdola nahor\"\"Hore nohami"
 
 #: src/sysprof/gtk/menus.ui:29 src/sysprof/sysprof-window.ui:507
 msgid "Ignore Kernel Processes"
@@ -588,7 +771,7 @@ msgstr "Volajúci"
 
 #: src/sysprof/sysprof-callgraph-view.ui:146
 msgid "Descendants"
-msgstr "Podradené procesy"
+msgstr "Volané funkcie\"\"Podradené procesy"
 
 #: src/sysprof/sysprof-counters-section.ui:26
 #: src/sysprof/sysprof-cpu-section.ui:169
@@ -597,7 +780,7 @@ msgstr "Podradené procesy"
 #: src/sysprof/sysprof-network-section.ui:86
 #: src/sysprof/sysprof-storage-section.ui:86
 msgid "Counters Chart"
-msgstr "Graf početnosti"
+msgstr "Graf počítadiel\"\"Graf početnosti"
 
 #: src/sysprof/sysprof-counters-section.ui:40
 #: src/sysprof/sysprof-cpu-section.ui:323
@@ -606,7 +789,7 @@ msgstr "Graf početnosti"
 #: src/sysprof/sysprof-network-section.ui:291
 #: src/sysprof/sysprof-storage-section.ui:291
 msgid "Counters Table"
-msgstr "Tabuľka početnosti"
+msgstr "Tabuľka počítadiel\"\"Tabuľka početnosti"
 
 #: src/sysprof/sysprof-cpu-section.ui:378
 #: src/sysprof/sysprof-dbus-section.ui:171
@@ -617,7 +800,7 @@ msgstr "Tabuľka početnosti"
 #: src/sysprof/sysprof-metadata-section.ui:38
 #: src/sysprof/sysprof-network-section.ui:346
 #: src/sysprof/sysprof-process-dialog.ui:64
-#: src/sysprof/sysprof-processes-section.ui:215
+#: src/sysprof/sysprof-processes-section.ui:221
 #: src/sysprof/sysprof-storage-section.ui:346
 #: src/sysprof/sysprof-traceables-utility.ui:23
 msgid "Time"
@@ -627,7 +810,7 @@ msgstr "Čas"
 #: src/sysprof/sysprof-energy-section.ui:382
 #: src/sysprof/sysprof-flame-graph.c:458
 #: src/sysprof/sysprof-graphics-section.ui:293
-#: src/sysprof/sysprof-marks-section.ui:234
+#: src/sysprof/sysprof-marks-section.ui:254
 #: src/sysprof/sysprof-network-section.ui:380
 #: src/sysprof/sysprof-storage-section.ui:380
 msgid "Category"
@@ -636,7 +819,7 @@ msgstr "Kategória"
 #: src/sysprof/sysprof-cpu-section.ui:450
 #: src/sysprof/sysprof-energy-section.ui:420
 #: src/sysprof/sysprof-graphics-section.ui:331
-#: src/sysprof/sysprof-marks-section.ui:268
+#: src/sysprof/sysprof-marks-section.ui:288
 #: src/sysprof/sysprof-network-section.ui:418
 #: src/sysprof/sysprof-storage-section.ui:418
 msgid "Name"
@@ -692,7 +875,7 @@ msgstr "Veľkosť"
 
 #: src/sysprof/sysprof-dbus-section.ui:383
 #: src/sysprof/sysprof-frame-utility.ui:20
-#: src/sysprof/sysprof-mark-table.ui:221
+#: src/sysprof/sysprof-mark-table.ui:220
 msgid "Type"
 msgstr "Typ"
 
@@ -715,11 +898,11 @@ msgstr "Rozhranie"
 
 #: src/sysprof/sysprof-dbus-section.ui:548
 msgid "Member"
-msgstr "Súčasť"
+msgstr "Člen\"\"Súčasť"
 
 #: src/sysprof/sysprof-dbus-section.ui:582
 msgid "Signature"
-msgstr "Podpis"
+msgstr "Signatúra\"\"Podpis"
 
 #: src/sysprof/sysprof-dbus-section.ui:626
 msgid "Filter Messages"
@@ -750,7 +933,7 @@ msgstr "Súbor"
 
 #: src/sysprof/sysprof-frame-utility.ui:80
 #: src/sysprof/sysprof-logs-section.ui:143
-#: src/sysprof/sysprof-mark-table.ui:116
+#: src/sysprof/sysprof-mark-table.ui:115
 #: src/sysprof/sysprof-traceables-utility.ui:81
 #: src/sysprof/sysprof-window.ui:367
 msgid "CPU"
@@ -846,7 +1029,8 @@ msgstr "Rozmotať zásobníky v používateľskom priestore"
 #: src/sysprof/sysprof-greeter.ui:100
 msgid "Copy stack contents and registers for unwinding in user-space"
 msgstr ""
-"Skopíruje obsah zásobníka a registrov pre rozmotanie v používateľskom priestore"
+"Skopíruje obsah zásobníka a registrov pre rozmotanie v používateľskom "
+"priestore"
 
 #: src/sysprof/sysprof-greeter.ui:111
 msgid "Stack Size"
@@ -912,7 +1096,7 @@ msgid "Application"
 msgstr "Aplikácia"
 
 #: src/sysprof/sysprof-greeter.ui:205
-#: src/sysprof/sysprof-processes-section.ui:317
+#: src/sysprof/sysprof-processes-section.ui:323
 msgid "Command Line"
 msgstr "Príkazový riadok"
 
@@ -1042,8 +1226,7 @@ msgstr "Časovanie snímok kompozítora"
 
 #: src/sysprof/sysprof-greeter.ui:406
 msgid "Record frame-timing information from the GNOME Shell compositor"
-msgstr ""
-"Zaznamená informácie o časovaní snímok tvorcu kompozície grafického rozhrania"
+msgstr "Zaznamená údaje o časovaní snímok kompozítora GNOME Shell\"\"Zaznamená informácie o časovaní snímok tvorcu kompozície grafického rozhrania"
 
 #: src/sysprof/sysprof-greeter.ui:417
 msgid ""
@@ -1087,7 +1270,7 @@ msgstr "Podrobnosti"
 
 #: src/sysprof/sysprof-greeter.ui:503
 msgid "Record System Log"
-msgstr "Zaznamenať systémové ladiace správy"
+msgstr "Zaznamenať systémový denník\"\"Zaznamenať systémové ladiace správy"
 
 #: src/sysprof/sysprof-greeter.ui:504
 msgid "Watch the system log for new messages and record them"
@@ -1125,11 +1308,11 @@ msgstr "Povolí Debuginfod na automatické získanie ladiacich symbolov"
 
 #: src/sysprof/sysprof-greeter.ui:569
 msgid "Debug File Directories"
-msgstr "Priečinok ladiacich súborov"
+msgstr "Priečinky ladiacich súborov\"\"Priečinok ladiacich súborov"
 
 #: src/sysprof/sysprof-greeter.ui:570
 msgid "Directories to search for debug files"
-msgstr "Priečinok na hľadanie ladiacich súborov"
+msgstr "Priečinky na hľadanie ladiacich súborov\"\"Priečinok na hľadanie ladiacich súborov"
 
 #: src/sysprof/sysprof-greeter.ui:618
 msgid "_Open File…"
@@ -1191,35 +1374,39 @@ msgstr "Doména"
 msgid "Marks"
 msgstr "Značky"
 
-#: src/sysprof/sysprof-marks-section.ui:72
+#: src/sysprof/sysprof-marks-section.ui:84
+msgid "Retry"
+msgstr "Skúsiť znova"
+
+#: src/sysprof/sysprof-marks-section.ui:96
 msgid "Mark Chart"
 msgstr "Graf značiek"
 
-#: src/sysprof/sysprof-marks-section.ui:84
+#: src/sysprof/sysprof-marks-section.ui:108
 msgid "Mark Table"
 msgstr "Tabuľka značiek"
 
-#: src/sysprof/sysprof-marks-section.ui:97
+#: src/sysprof/sysprof-marks-section.ui:121
 msgid "Mark Waterfall"
 msgstr "Vodopád značiek"
 
-#: src/sysprof/sysprof-marks-section.ui:198
+#: src/sysprof/sysprof-marks-section.ui:222
 msgid "Summary"
 msgstr "Súhrn"
 
-#: src/sysprof/sysprof-marks-section.ui:303
+#: src/sysprof/sysprof-marks-section.ui:323
 msgid "Minimum"
 msgstr "Minimum"
 
-#: src/sysprof/sysprof-marks-section.ui:337
+#: src/sysprof/sysprof-marks-section.ui:357
 msgid "Maximum"
 msgstr "Maximum"
 
-#: src/sysprof/sysprof-marks-section.ui:371
+#: src/sysprof/sysprof-marks-section.ui:391
 msgid "Average"
 msgstr "Priemer"
 
-#: src/sysprof/sysprof-marks-section.ui:405
+#: src/sysprof/sysprof-marks-section.ui:425
 msgid "Median"
 msgstr "Medián"
 
@@ -1231,26 +1418,26 @@ msgstr "Prepnúť značky"
 msgid "Set as Filter"
 msgstr "Nastaviť ako filter"
 
-#: src/sysprof/sysprof-mark-table.ui:47
+#: src/sysprof/sysprof-mark-table.ui:46
 msgid "Start"
 msgstr "Štart"
 
-#: src/sysprof/sysprof-mark-table.ui:81
-#: src/sysprof/sysprof-processes-section.ui:249
+#: src/sysprof/sysprof-mark-table.ui:80
+#: src/sysprof/sysprof-processes-section.ui:255
 msgid "Duration"
 msgstr "Trvanie"
 
-#: src/sysprof/sysprof-mark-table.ui:151
+#: src/sysprof/sysprof-mark-table.ui:150
 msgid "Process"
 msgstr "Proces"
 
-#: src/sysprof/sysprof-mark-table.ui:186
+#: src/sysprof/sysprof-mark-table.ui:185
 msgid "Group"
 msgstr "Skupina"
 
-#: src/sysprof/sysprof-mark-table.ui:256
+#: src/sysprof/sysprof-mark-table.ui:255
 msgid "Description"
-msgstr "Popis"
+msgstr "Opis\"\"Popis"
 
 #: src/sysprof/sysprof-memory-callgraph-view.ui:8
 #: src/sysprof/sysprof-memory-callgraph-view.ui:105
@@ -1351,7 +1538,7 @@ msgstr "Vlákna"
 
 #: src/sysprof/sysprof-process-dialog.ui:591
 msgid "Thread ID"
-msgstr "Identifikátor"
+msgstr "Identifikátor vlákna\"\"Identifikátor"
 
 #: src/sysprof/sysprof-process-dialog.ui:625
 msgid "Main Thread"
@@ -1361,11 +1548,11 @@ msgstr "Hlavné vlákno"
 msgid "Processes"
 msgstr "Procesy"
 
-#: src/sysprof/sysprof-processes-section.ui:73
+#: src/sysprof/sysprof-processes-section.ui:75
 msgid "Process Chart"
 msgstr "Graf procesov"
 
-#: src/sysprof/sysprof-processes-section.ui:174
+#: src/sysprof/sysprof-processes-section.ui:178
 msgid "Process Table"
 msgstr "Tabuľka procesov"
 
@@ -1373,7 +1560,7 @@ msgstr "Tabuľka procesov"
 #: src/sysprof/sysprof-recording-pad.c:58
 #, c-format
 msgid "%<PRIi64> events"
-msgstr "%<PRIi64> udalostí"
+msgstr "Počet udalostí: %<PRIi64>"
 
 #: src/sysprof/sysprof-recording-pad.c:115
 msgid "Recording Failed"
@@ -1412,23 +1599,23 @@ msgstr "Zmazať všetky filtre"
 
 #: src/sysprof/sysprof-sidebar.ui:30 src/sysprof/sysprof-window.ui:160
 msgid "Seek Backward"
-msgstr "Posunie dozadu"
+msgstr "Posunúť dozadu\"\"Posunie dozadu"
 
 #: src/sysprof/sysprof-sidebar.ui:40 src/sysprof/sysprof-window.ui:170
 msgid "Zoom Out"
-msgstr "Oddiali"
+msgstr "Oddialiť\"\"Oddiali"
 
 #: src/sysprof/sysprof-sidebar.ui:50 src/sysprof/sysprof-window.ui:180
 msgid "Reset Zoom"
-msgstr "Obnoví priblíženie"
+msgstr "Obnoviť priblíženie\"\"Obnoví priblíženie"
 
 #: src/sysprof/sysprof-sidebar.ui:61 src/sysprof/sysprof-window.ui:190
 msgid "Zoom In"
-msgstr "Priblíži"
+msgstr "Priblížiť\"\"Priblíži"
 
 #: src/sysprof/sysprof-sidebar.ui:71 src/sysprof/sysprof-window.ui:200
 msgid "Seek Forward"
-msgstr "Posunie dopredu"
+msgstr "Posunúť dopredu\"\"Posunie dopredu"
 
 #: src/sysprof/sysprof-traceables-utility.ui:109
 msgid "Depth"
@@ -1440,7 +1627,7 @@ msgstr "Výskyt"
 
 #: src/sysprof/sysprof-window.c:191
 msgid "Open Recording"
-msgstr "Otvorenie záznamu"
+msgstr "Otvoriť záznam\"\"Otvorenie záznamu"
 
 #: src/sysprof/sysprof-window.c:192
 msgid "Open"
@@ -1532,6 +1719,14 @@ msgstr "_Ukončiť"
 msgid "Left Heavy"
 msgstr "Vľavo ťažšie"
 
+#: src/sysprof/sysprof-marks-section-model.c:461
+msgid "Updating marks…"
+msgstr "Aktualizujú sa značky…"
+
+#: src/sysprof/sysprof-marks-section-model.c:461
+msgid "Preparing marks…"
+msgstr "Pripravujú sa značky…"
+
 #~ msgid "_Preferences"
 #~ msgstr "_Predvoľby"
 
@@ -1608,9 +1803,6 @@ msgstr "Vľavo ťažšie"
 #~ msgid "Battery Charge (All)"
 #~ msgstr "Nabitie batérie (všetko)"
 
-#~ msgid "Battery"
-#~ msgstr "Batéria"
-
 #~ msgid "Generating Callgraph"
 #~ msgstr "Generuje sa graf volaní"
 
@@ -1628,9 +1820,6 @@ msgstr "Vľavo ťažšie"
 
 #~ msgid "CPU Usage (All)"
 #~ msgstr "Využitie procesora (všetko)"
-
-#~ msgid "Memory Capture"
-#~ msgstr "Záznam pamäte"
 
 #, c-format
 #~ msgid "%0.4lf seconds"

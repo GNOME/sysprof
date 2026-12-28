@@ -1,0 +1,1679 @@
+# Latvian translation for sysprof.
+# Copyright (C) 2026 sysprof's COPYRIGHT HOLDER
+# This file is distributed under the same license as the sysprof package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: sysprof sysprof-51\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/sysprof/issues/\n"
+"POT-Creation-Date: 2026-09-13 21:33+0000\n"
+"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
+"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: data/org.gnome.Sysprof.desktop.in.in:3
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:6
+#: src/sysprof/sysprof-application.c:268 src/sysprof/sysprof-application.c:316
+#: src/sysprof/sysprof-recording-pad.ui:20 src/sysprof/sysprof-window.c:253
+msgid "Sysprof"
+msgstr "Sysprof"
+
+#: data/org.gnome.Sysprof.desktop.in.in:4 src/sysprof/sysprof-greeter.ui:83
+msgid "Profiler"
+msgstr "Profilētājs"
+
+#: data/org.gnome.Sysprof.desktop.in.in:5
+msgid "Profile an application or entire system."
+msgstr "Profilēt lietotni vai visu sistēmu."
+
+#: data/org.gnome.Sysprof.desktop.in.in:20
+msgid "Start New Recording"
+msgstr "Sākt jaunu ierakstu"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:7
+msgid "Profile an application or entire system"
+msgstr "Profilēt lietotni vai visu sistēmu"
+
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:11
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:13
+msgid "Christian Hergert"
+msgstr "Christian Hergert"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:17
+msgid ""
+"Sysprof allows you to profile applications to aid in debugging and "
+"optimization."
+msgstr ""
+"Sysprof ļauj profilēt lietotnes, lai palīdzētu atkļūdošanā un optimizēšanā."
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:22
+msgid "profiler"
+msgstr "profilētājs"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:23
+msgid "profiling"
+msgstr "profilēšana"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:24
+msgid "performance"
+msgstr "veiktspēja"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:25
+msgid "latency"
+msgstr "latentums"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:26
+msgid "speed"
+msgstr "ātrums"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:27
+msgid "slowness"
+msgstr "lēnums"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:28
+msgid "power consumption"
+msgstr "enerģijas patēriņš"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:29
+msgid "energy efficiency"
+msgstr "energoefektivitāte"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:30
+msgid "battery life"
+msgstr "baterijas darbības laiks"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:31
+msgid "optimization"
+msgstr "optimizēšana"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:32
+msgid "optimizing"
+msgstr "optimizēšana"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:33
+msgid "auditing"
+msgstr "auditēšana"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:34
+msgid "sampling"
+msgstr "izlases ņemšana"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:35
+msgid "sampler"
+msgstr "izlases ņēmējs"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:36
+msgid "benchmarking"
+msgstr "veiktspējas testēšana"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:37
+msgid "measurements"
+msgstr "mērījumi"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:38
+msgid "counters"
+msgstr "skaitītāji"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:39
+msgid "CPU usage"
+msgstr "CPU noslodze"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:40
+msgid "stack traces"
+msgstr "steka izsekojumi"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:42
+msgid "call graphs"
+msgstr "izsaukumu grafi"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:43
+msgid "flame graphs"
+msgstr "liesmu grafi"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:45
+msgid "flame charts"
+msgstr "liesmu diagrammas"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:47
+msgid "programming"
+msgstr "programmēšana"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:48
+msgid "software developers"
+msgstr "programmatūras izstrādātāji"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:49
+msgid "software development"
+msgstr "programmatūras izstrāde"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:50
+msgid "testing"
+msgstr "testēšana"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:51
+msgid "QA"
+msgstr "QA"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:52
+msgid "quality assurance"
+msgstr "kvalitātes nodrošināšana"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:53
+msgid "troubleshooting"
+msgstr "problēmu novēršana"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:54
+msgid "inefficiencies"
+msgstr "neefektivitāte"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:55
+msgid "debugging"
+msgstr "atkļūdošana"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:56
+msgid "memory allocations tracer"
+msgstr "atmiņas piešķiršanas izsekotājs"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:57
+msgid "memory leaks detector"
+msgstr "atmiņas noplūžu detektors"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:58
+msgid "compositor"
+msgstr "kompozitors"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:59
+msgid "graphics"
+msgstr "grafika"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:60
+msgid "frames timing"
+msgstr "kadru laiki"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:61
+msgid "system logs"
+msgstr "sistēmas žurnāli"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:62
+msgid "logging"
+msgstr "žurnalēšana"
+
+#: data/org.gnome.Sysprof.metainfo.xml.in.in:63
+msgid "Linux kernel"
+msgstr "Linux kodols"
+
+#: src/libsysprof/sysprof-category-summary.c:136
+msgid "Uncategorized"
+msgstr "Bez kategorijas"
+
+#: src/libsysprof/sysprof-category-summary.c:139
+msgid "Accessibility"
+msgstr "Piekļūstamība"
+
+#: src/libsysprof/sysprof-category-summary.c:142
+msgid "Actions"
+msgstr "Darbības"
+
+#: src/libsysprof/sysprof-category-summary.c:145
+msgid "Crash Handler"
+msgstr "Avāriju apstrādātājs"
+
+#: src/libsysprof/sysprof-category-summary.c:148
+msgid "Context Switches"
+msgstr "Konteksta pārslēgumi"
+
+#: src/libsysprof/sysprof-category-summary.c:151
+msgid "CSS"
+msgstr "CSS"
+
+#: src/libsysprof/sysprof-category-summary.c:154
+#: src/sysprof/sysprof-greeter.ui:396 src/sysprof/sysprof-window.ui:387
+msgid "Graphics"
+msgstr "Grafika"
+
+#: src/libsysprof/sysprof-category-summary.c:157
+msgid "Icons"
+msgstr "Ikonas"
+
+#: src/libsysprof/sysprof-category-summary.c:160
+msgid "Input"
+msgstr "Ievade"
+
+#: src/libsysprof/sysprof-category-summary.c:163
+msgid "IO"
+msgstr "IO"
+
+#: src/libsysprof/sysprof-category-summary.c:166
+msgid "IPC"
+msgstr "IPC"
+
+#: src/libsysprof/sysprof-category-summary.c:169
+msgid "JavaScript"
+msgstr "JavaScript"
+
+#: src/libsysprof/sysprof-category-summary.c:172
+msgid "Kernel"
+msgstr "Kodols"
+
+#: src/libsysprof/sysprof-category-summary.c:175
+msgid "Layout"
+msgstr "Izkārtojums"
+
+#: src/libsysprof/sysprof-category-summary.c:178
+msgid "Locking"
+msgstr "Bloķēšana"
+
+#: src/libsysprof/sysprof-category-summary.c:181
+msgid "Main Loop"
+msgstr "Galvenais cikls"
+
+#: src/libsysprof/sysprof-category-summary.c:184
+msgid "Memory"
+msgstr "Atmiņa"
+
+#: src/libsysprof/sysprof-category-summary.c:187
+msgid "Paint"
+msgstr "Zīmēšana"
+
+#: src/libsysprof/sysprof-category-summary.c:190
+msgid "Type System"
+msgstr "Tipu sistēma"
+
+#: src/libsysprof/sysprof-category-summary.c:193
+msgid "Unwindable"
+msgstr "Atritināms"
+
+#: src/libsysprof/sysprof-category-summary.c:196
+msgid "Windowing"
+msgstr "Logu sistēma"
+
+#: src/libsysprof/sysprof-debuginfod-task.c:97
+msgid "Downloading Symbols…"
+msgstr "Lejupielādē simbolus…"
+
+#: src/libsysprof/sysprof-document-allocation.c:151
+msgid "Allocation"
+msgstr "Piešķīrums"
+
+#: src/libsysprof/sysprof-document.c:578
+msgid "Unknown Process"
+msgstr "Nezināms process"
+
+#: src/libsysprof/sysprof-document.c:1682
+#: src/libsysprof/sysprof-document.c:1690
+msgid "Indexing capture data frames"
+msgstr "Indeksē tveršanas datu kadrus"
+
+#: src/libsysprof/sysprof-document.c:1858
+msgid "Discovering file system mounts"
+msgstr "Atrod datņu sistēmu montējumus"
+
+#: src/libsysprof/sysprof-document.c:1861
+msgid "Discovering process mount namespaces"
+msgstr "Atrod procesu montējumu nosaukumvietas"
+
+#: src/libsysprof/sysprof-document.c:1866
+msgid "Analyzing process address layouts"
+msgstr "Analizē procesu adrešu izkārtojumus"
+
+#: src/libsysprof/sysprof-document.c:1869
+msgid "Analyzing process command line"
+msgstr "Analizē procesu komandrindas"
+
+#: src/libsysprof/sysprof-document.c:1872
+msgid "Analyzing file system overlays"
+msgstr "Analizē datņu sistēmu pārklājumus"
+
+#: src/libsysprof/sysprof-document.c:1875
+msgid "Processing counters"
+msgstr "Apstrādā skaitītājus"
+
+#: src/libsysprof/sysprof-document.c:2867
+#: src/libsysprof/sysprof-document.c:2886
+#, c-format
+msgid "Recording at %X %x"
+msgstr "Ieraksts %x %X"
+
+#: src/libsysprof/sysprof-document.c:2870
+#: src/libsysprof/sysprof-document.c:2889
+#, c-format
+msgid "Recording at %s"
+msgstr "Ieraksts %s"
+
+#: src/libsysprof/sysprof-document-dbus-message.c:152
+msgid "D-Bus Message"
+msgstr "D-Bus ziņojums"
+
+#: src/libsysprof/sysprof-document-frame.c:139
+msgid "Frame"
+msgstr "Kadrs"
+
+#: src/libsysprof/sysprof-document-loader.c:499
+msgid "Document loaded"
+msgstr "Dokuments ielādēts"
+
+#: src/libsysprof/sysprof-document-loader.c:530
+msgid "Loading failed"
+msgstr "Ielāde neizdevās"
+
+#: src/libsysprof/sysprof-document-loader.c:542
+#: src/libsysprof/sysprof-document-symbols.c:276
+msgid "Symbolizing stack traces"
+msgstr "Simbolizē steka izsekojumus"
+
+#: src/libsysprof/sysprof-document-loader.c:611
+msgid "Loading document"
+msgstr "Ielādē dokumentu"
+
+#: src/libsysprof/sysprof-document-log.c:85
+msgid "Log"
+msgstr "Žurnāls"
+
+#: src/libsysprof/sysprof-document-mark.c:134
+msgid "Mark"
+msgstr "Atzīme"
+
+#: src/libsysprof/sysprof-document-process.c:293
+#, c-format
+msgid "%s [Process %d]"
+msgstr "%s [process %d]"
+
+#: src/libsysprof/sysprof-document-process.c:295
+#, c-format
+msgid "Process %d"
+msgstr "Process %d"
+
+#: src/libsysprof/sysprof-document-sample.c:136
+msgid "Sample"
+msgstr "Izlase"
+
+#: src/libsysprof/sysprof-system-logs.c:171
+msgid "System Logs"
+msgstr "Sistēmas žurnāli"
+
+#: src/libsysprof/sysprof-system-logs.c:172
+msgid "Recording system logs is not supported on your platform."
+msgstr "Sistēmas žurnālu ierakstīšana jūsu platformā netiek atbalstīta."
+
+#: src/libsysprof/sysprof-tracer.c:65
+msgid "Tracer"
+msgstr "Izsekotājs"
+
+#: src/libsysprof/sysprof-tracer.c:66
+msgid ""
+"Tracing requires spawning a program compiled with ‘-finstrument-functions’. "
+"Tracing will not be available."
+msgstr ""
+"Izsekošanai jāpalaiž programma, kas kompilēta ar „-finstrument-functions”. "
+"Izsekošana nebūs pieejama."
+
+#: src/sysprof-cli/sysprof-cli.c:122
+#, c-format
+msgid "--merge requires at least 2 filename arguments"
+msgstr "Opcijai --merge nepieciešami vismaz 2 datņu nosaukumu argumenti"
+
+#: src/sysprof-cli/sysprof-cli.c:326
+msgid "Disable CPU throttling while profiling [Deprecated for --power-profile]"
+msgstr ""
+"Profilēšanas laikā atspējot CPU droselēšanu [novecojis, lietojiet --power-"
+"profile]"
+
+#: src/sysprof-cli/sysprof-cli.c:327
+msgid "Make sysprof specific to a task [Deprecated]"
+msgstr "Padarīt sysprof specifisku uzdevumam [novecojis]"
+
+#: src/sysprof-cli/sysprof-cli.c:327 src/sysprof/sysprof-frame-utility.ui:109
+#: src/sysprof/sysprof-logs-section.ui:181
+#: src/sysprof/sysprof-processes-section.ui:283
+#: src/sysprof/sysprof-traceables-utility.ui:52
+msgid "PID"
+msgstr "PID"
+
+#: src/sysprof-cli/sysprof-cli.c:328
+msgid "Run a command and profile the process"
+msgstr "Palaist komandu un profilēt procesu"
+
+#: src/sysprof-cli/sysprof-cli.c:328
+msgid "COMMAND"
+msgstr "KOMANDA"
+
+#: src/sysprof-cli/sysprof-cli.c:329
+msgid ""
+"Set environment variable for spawned process. Can be used multiple times."
+msgstr ""
+"Iestatīt palaistajam procesam vides mainīgo. Var lietot vairākas reizes."
+
+#: src/sysprof-cli/sysprof-cli.c:329
+msgid "VAR=VALUE"
+msgstr "MAINĪGAIS=VĒRTĪBA"
+
+#: src/sysprof-cli/sysprof-cli.c:330
+msgid "Force overwrite the capture file"
+msgstr "Piespiedu kārtā pārrakstīt tveršanas datni"
+
+#: src/sysprof-cli/sysprof-cli.c:331
+msgid "Disable recording of battery statistics"
+msgstr "Atspējot baterijas statistikas ierakstīšanu"
+
+#: src/sysprof-cli/sysprof-cli.c:332
+msgid "Disable recording of CPU statistics"
+msgstr "Atspējot CPU statistikas ierakstīšanu"
+
+#: src/sysprof-cli/sysprof-cli.c:333
+msgid "Disable recording of Disk statistics"
+msgstr "Atspējot disku statistikas ierakstīšanu"
+
+#: src/sysprof-cli/sysprof-cli.c:334
+msgid "Do not record stacktraces using Linux perf"
+msgstr "Neierakstīt steka izsekojumus ar Linux perf"
+
+#: src/sysprof-cli/sysprof-cli.c:335
+msgid "Do not append symbol name information from local machine"
+msgstr "Nepievienot simbolu nosaukumu informāciju no lokālā datora"
+
+#: src/sysprof-cli/sysprof-cli.c:336
+msgid "Disable recording of memory statistics"
+msgstr "Atspējot atmiņas statistikas ierakstīšanu"
+
+#: src/sysprof-cli/sysprof-cli.c:337
+msgid "Disable recording of network statistics"
+msgstr "Atspējot tīkla statistikas ierakstīšanu"
+
+#: src/sysprof-cli/sysprof-cli.c:338
+msgid "Set SYSPROF_TRACE_FD environment for subprocess"
+msgstr "Iestatīt apakšprocesam vides mainīgo SYSPROF_TRACE_FD"
+
+#: src/sysprof-cli/sysprof-cli.c:339
+msgid "Track when processes are scheduled"
+msgstr "Izsekot, kad procesi tiek plānoti"
+
+#: src/sysprof-cli/sysprof-cli.c:340
+msgid "Profile the D-Bus session bus"
+msgstr "Profilēt D-Bus sesijas kopni"
+
+#: src/sysprof-cli/sysprof-cli.c:341
+msgid "Profile the D-Bus system bus"
+msgstr "Profilēt D-Bus sistēmas kopni"
+
+#: src/sysprof-cli/sysprof-cli.c:342
+msgid "Set GJS_TRACE_FD environment to trace GJS processes"
+msgstr "Iestatīt vides mainīgo GJS_TRACE_FD GJS procesu izsekošanai"
+
+#: src/sysprof-cli/sysprof-cli.c:343
+msgid "Set GTK_TRACE_FD environment to trace a GTK application"
+msgstr "Iestatīt vides mainīgo GTK_TRACE_FD GTK lietotnes izsekošanai"
+
+#: src/sysprof-cli/sysprof-cli.c:344
+msgid "Include RAPL energy statistics"
+msgstr "Iekļaut RAPL enerģijas statistiku"
+
+#: src/sysprof-cli/sysprof-cli.c:345
+msgid "Profile memory allocations and frees"
+msgstr "Profilēt atmiņas piešķiršanu un atbrīvošanu"
+
+#: src/sysprof-cli/sysprof-cli.c:346
+msgid "Connect to org.gnome.Shell for profiler statistics"
+msgstr "Savienoties ar org.gnome.Shell profilētāja statistikai"
+
+#: src/sysprof-cli/sysprof-cli.c:347
+msgid "Track performance of the applications main loop"
+msgstr "Izsekot lietotņu galvenā cikla veiktspēju"
+
+#: src/sysprof-cli/sysprof-cli.c:349
+msgid "Merge all provided *.syscap files and write to stdout"
+msgstr "Apvienot visas norādītās *.syscap datnes un rakstīt uz stdout"
+
+#: src/sysprof-cli/sysprof-cli.c:350
+msgid "Print the sysprof-cli version and exit"
+msgstr "Izdrukāt sysprof-cli versiju un iziet"
+
+#: src/sysprof-cli/sysprof-cli.c:351
+msgid "The size of the buffer in pages (1 = 1 page)"
+msgstr "Bufera izmērs lappusēs (1 = 1 lappuse)"
+
+#: src/sysprof-cli/sysprof-cli.c:352
+msgid "Additional D-Bus address to monitor"
+msgstr "Papildu pārraugāmā D-Bus adrese"
+
+#: src/sysprof-cli/sysprof-cli.c:353
+msgid "Stack size to copy for unwinding in user-space"
+msgstr "Steka izmērs, ko kopēt atritināšanai lietotāja telpā"
+
+#: src/sysprof-cli/sysprof-cli.c:354
+msgid "Do not use debuginfod to resolve symbols"
+msgstr "Simbolu atrisināšanai nelietot debuginfod"
+
+#: src/sysprof-cli/sysprof-cli.c:355
+msgid "Do not use Sysprofd to acquire privileges"
+msgstr "Privilēģiju iegūšanai nelietot Sysprofd"
+
+#: src/sysprof-cli/sysprof-cli.c:386
+msgid "[CAPTURE_FILE] [-- COMMAND ARGS] — Sysprof"
+msgstr "[TVERŠANAS_DATNE] [-- KOMANDA ARGUMENTI] — Sysprof"
+
+#: src/sysprof-cli/sysprof-cli.c:389
+msgid ""
+"\n"
+"Examples:\n"
+"\n"
+"  # Record gtk4-widget-factory using trace-fd to get application provided\n"
+"  # data as well as GTK and GNOME Shell data providers\n"
+"  sysprof-cli --gtk --gnome-shell --use-trace-fd -- gtk4-widget-factory\n"
+"\n"
+"  # Merge multiple syscap files into one\n"
+"  sysprof-cli --merge a.syscap b.syscap > c.syscap\n"
+"\n"
+"  # Unwind by capturing stack/register contents instead of frame-pointers\n"
+"  # where the stack-size is a multiple of page-size\n"
+"  sysprof-cli --stack-size=8192\n"
+msgstr ""
+"\n"
+"Piemēri:\n"
+"\n"
+"  # Ierakstīt gtk4-widget-factory, izmantojot trace-fd, lai iegūtu "
+"lietotnes\n"
+"  # sniegtos datus, kā arī GTK un GNOME Shell datu nodrošinātāju datus\n"
+"  sysprof-cli --gtk --gnome-shell --use-trace-fd -- gtk4-widget-factory\n"
+"\n"
+"  # Apvienot vairākas syscap datnes vienā\n"
+"  sysprof-cli --merge a.syscap b.syscap > c.syscap\n"
+"\n"
+"  # Atritināt, tverot steka/reģistru saturu kadru rādītāju vietā,\n"
+"  # kur steka izmērs ir lappuses izmēra daudzkārtnis\n"
+"  sysprof-cli --stack-size=8192\n"
+
+#: src/sysprof-cli/sysprof-cli.c:429
+#, c-format
+msgid "Too many arguments were passed to sysprof-cli:"
+msgstr "Programmai sysprof-cli nodots pārāk daudz argumentu:"
+
+#. Translators: %s is a file name.
+#: src/sysprof-cli/sysprof-cli.c:487
+#, c-format
+msgid "%s exists. Use --force to overwrite\n"
+msgstr "%s eksistē. Lai pārrakstītu, lietojiet --force\n"
+
+#: src/sysprofd/org.gnome.sysprof3.policy.in:13
+msgid "Profile the system"
+msgstr "Profilēt sistēmu"
+
+#: src/sysprofd/org.gnome.sysprof3.policy.in:14
+msgid "Authentication is required to profile the system."
+msgstr "Lai profilētu sistēmu, nepieciešama autentifikācija."
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:6
+msgctxt "shortcut window"
+msgid "Recording View"
+msgstr "Ieraksta skats"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:9
+msgctxt "shortcut window"
+msgid "Start New Recording"
+msgstr "Sākt jaunu ierakstu"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:15
+msgctxt "shortcut window"
+msgid "Save As"
+msgstr "Saglabāt kā"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:25
+msgctxt "shortcut window"
+msgid "Toggle Visibility of Main Sidebar"
+msgstr "Pārslēgt galvenās sānu joslas redzamību"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:31
+msgctxt "shortcut window"
+msgid "Toggle Visibility of Stack Trace Sidebar"
+msgstr "Pārslēgt steka izsekojuma sānu joslas redzamību"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:39
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Vispārīgi"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:42
+msgctxt "shortcut window"
+msgid "Open Recording"
+msgstr "Atvērt ierakstu"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:52
+msgctxt "shortcut window"
+msgid "Close Window"
+msgstr "Aizvērt logu"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:59
+msgctxt "shortcut window"
+msgid "Show Help"
+msgstr "Rādīt palīdzību"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:65
+msgctxt "shortcut window"
+msgid "Show keyboard shortcuts"
+msgstr "Rādīt tastatūras saīsnes"
+
+#: src/sysprof/gtk/shortcuts-dialog.ui:71
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Iziet"
+
+#: src/sysprof/gtk/menus.ui:6
+msgid "Make Function Root"
+msgstr "Padarīt funkciju par sakni"
+
+#: src/sysprof/gtk/menus.ui:11 src/sysprof/sysprof-process-dialog.ui:520
+msgid "Options"
+msgstr "Opcijas"
+
+#: src/sysprof/gtk/menus.ui:13 src/sysprof/sysprof-window.ui:491
+msgid "Categorize Frames"
+msgstr "Kategorizēt kadrus"
+
+#: src/sysprof/gtk/menus.ui:17 src/sysprof/sysprof-window.ui:495
+msgid "Hide System Libraries"
+msgstr "Slēpt sistēmas bibliotēkas"
+
+#: src/sysprof/gtk/menus.ui:21 src/sysprof/sysprof-window.ui:499
+msgid "Include Threads"
+msgstr "Iekļaut pavedienus"
+
+#: src/sysprof/gtk/menus.ui:25 src/sysprof/sysprof-window.ui:503
+msgid "Bottom Up"
+msgstr "No apakšas uz augšu"
+
+#: src/sysprof/gtk/menus.ui:29 src/sysprof/sysprof-window.ui:507
+msgid "Ignore Kernel Processes"
+msgstr "Ignorēt kodola procesus"
+
+#: src/sysprof/gtk/menus.ui:33 src/sysprof/sysprof-window.ui:511
+msgid "Ignore Process 0"
+msgstr "Ignorēt procesu 0"
+
+#: src/sysprof/gtk/menus.ui:37 src/sysprof/sysprof-window.ui:515
+msgid "Merge Similar Processes"
+msgstr "Apvienot līdzīgus procesus"
+
+#: src/sysprof/sysprof-animation.c:1038
+#, c-format
+msgid "Failed to find property %s in %s"
+msgstr "Neizdevās atrast īpašību %s objektā %s"
+
+#: src/sysprof/sysprof-animation.c:1047
+#, c-format
+msgid "Failed to retrieve va_list value: %s"
+msgstr "Neizdevās iegūt va_list vērtību — %s"
+
+#: src/sysprof/sysprof-application.c:38
+msgid "Start a new recording"
+msgstr "Sākt jaunu ierakstu"
+
+#: src/sysprof/sysprof-application.c:39
+msgid "Show Sysprof version and exit"
+msgstr "Rādīt Sysprof versiju un iziet"
+
+#: src/sysprof/sysprof-application.c:277
+msgid "A system profiler"
+msgstr "Sistēmas profilētājs"
+
+#: src/sysprof/sysprof-application.c:278
+msgid "translator-credits"
+msgstr "Rihards Priedītis <rprieditis@gmail.com>"
+
+#: src/sysprof/sysprof-callgraph-view.ui:22
+msgid "Functions"
+msgstr "Funkcijas"
+
+#: src/sysprof/sysprof-callgraph-view.ui:71
+msgid "Filter Functions"
+msgstr "Filtrēt funkcijas"
+
+#: src/sysprof/sysprof-callgraph-view.ui:94
+msgid "Callers"
+msgstr "Izsaucēji"
+
+#: src/sysprof/sysprof-callgraph-view.ui:146
+msgid "Descendants"
+msgstr "Pēcteči"
+
+#: src/sysprof/sysprof-counters-section.ui:26
+#: src/sysprof/sysprof-cpu-section.ui:169
+#: src/sysprof/sysprof-energy-section.ui:177
+#: src/sysprof/sysprof-graphics-section.ui:88
+#: src/sysprof/sysprof-network-section.ui:86
+#: src/sysprof/sysprof-storage-section.ui:86
+msgid "Counters Chart"
+msgstr "Skaitītāju diagramma"
+
+#: src/sysprof/sysprof-counters-section.ui:40
+#: src/sysprof/sysprof-cpu-section.ui:323
+#: src/sysprof/sysprof-energy-section.ui:312
+#: src/sysprof/sysprof-graphics-section.ui:223
+#: src/sysprof/sysprof-network-section.ui:291
+#: src/sysprof/sysprof-storage-section.ui:291
+msgid "Counters Table"
+msgstr "Skaitītāju tabula"
+
+#: src/sysprof/sysprof-cpu-section.ui:378
+#: src/sysprof/sysprof-dbus-section.ui:171
+#: src/sysprof/sysprof-energy-section.ui:348
+#: src/sysprof/sysprof-frame-utility.ui:49
+#: src/sysprof/sysprof-graphics-section.ui:259
+#: src/sysprof/sysprof-logs-section.ui:110
+#: src/sysprof/sysprof-metadata-section.ui:38
+#: src/sysprof/sysprof-network-section.ui:346
+#: src/sysprof/sysprof-process-dialog.ui:64
+#: src/sysprof/sysprof-processes-section.ui:215
+#: src/sysprof/sysprof-storage-section.ui:346
+#: src/sysprof/sysprof-traceables-utility.ui:23
+msgid "Time"
+msgstr "Laiks"
+
+#: src/sysprof/sysprof-cpu-section.ui:412
+#: src/sysprof/sysprof-energy-section.ui:382
+#: src/sysprof/sysprof-flame-graph.c:458
+#: src/sysprof/sysprof-graphics-section.ui:293
+#: src/sysprof/sysprof-marks-section.ui:234
+#: src/sysprof/sysprof-network-section.ui:380
+#: src/sysprof/sysprof-storage-section.ui:380
+msgid "Category"
+msgstr "Kategorija"
+
+#: src/sysprof/sysprof-cpu-section.ui:450
+#: src/sysprof/sysprof-energy-section.ui:420
+#: src/sysprof/sysprof-graphics-section.ui:331
+#: src/sysprof/sysprof-marks-section.ui:268
+#: src/sysprof/sysprof-network-section.ui:418
+#: src/sysprof/sysprof-storage-section.ui:418
+msgid "Name"
+msgstr "Nosaukums"
+
+#: src/sysprof/sysprof-cpu-section.ui:488
+#: src/sysprof/sysprof-energy-section.ui:458
+#: src/sysprof/sysprof-graphics-section.ui:369
+#: src/sysprof/sysprof-metadata-section.ui:105
+#: src/sysprof/sysprof-network-section.ui:456
+#: src/sysprof/sysprof-storage-section.ui:456
+msgid "Value"
+msgstr "Vērtība"
+
+#: src/sysprof/sysprof-cpu-section.ui:529
+msgid "CPU Info"
+msgstr "CPU informācija"
+
+#: src/sysprof/sysprof-cpu-section.ui:560
+#: src/sysprof/sysprof-process-dialog.ui:248
+msgid "ID"
+msgstr "ID"
+
+#: src/sysprof/sysprof-cpu-section.ui:595
+msgid "Core"
+msgstr "Kodols"
+
+#: src/sysprof/sysprof-cpu-section.ui:630
+msgid "Model Name"
+msgstr "Modeļa nosaukums"
+
+#: src/sysprof/sysprof-dbus-section.ui:205
+msgid "Bus"
+msgstr "Kopne"
+
+#: src/sysprof/sysprof-dbus-section.ui:244
+msgid "Serial"
+msgstr "Sērijas nr."
+
+#: src/sysprof/sysprof-dbus-section.ui:281
+msgid "Reply"
+msgstr "Atbilde"
+
+#: src/sysprof/sysprof-dbus-section.ui:318
+msgid "Flags"
+msgstr "Karogi"
+
+#: src/sysprof/sysprof-dbus-section.ui:347
+#: src/sysprof/sysprof-files-section.ui:122
+#: src/sysprof/sysprof-memory-callgraph-view.ui:68
+msgid "Size"
+msgstr "Izmērs"
+
+#: src/sysprof/sysprof-dbus-section.ui:383
+#: src/sysprof/sysprof-frame-utility.ui:20
+#: src/sysprof/sysprof-mark-table.ui:221
+msgid "Type"
+msgstr "Tips"
+
+#: src/sysprof/sysprof-dbus-section.ui:412
+msgid "Sender"
+msgstr "Sūtītājs"
+
+#: src/sysprof/sysprof-dbus-section.ui:446
+msgid "Destination"
+msgstr "Galamērķis"
+
+#: src/sysprof/sysprof-dbus-section.ui:480
+#: src/sysprof/sysprof-files-section.ui:53
+msgid "Path"
+msgstr "Ceļš"
+
+#: src/sysprof/sysprof-dbus-section.ui:514
+msgid "Interface"
+msgstr "Saskarne"
+
+#: src/sysprof/sysprof-dbus-section.ui:548
+msgid "Member"
+msgstr "Loceklis"
+
+#: src/sysprof/sysprof-dbus-section.ui:582
+msgid "Signature"
+msgstr "Paraksts"
+
+#: src/sysprof/sysprof-dbus-section.ui:626
+msgid "Filter Messages"
+msgstr "Filtrēt ziņojumus"
+
+#: src/sysprof/sysprof-dbus-utility.ui:13
+#: src/sysprof/sysprof-logs-section.c:114
+#: src/sysprof/sysprof-logs-section.ui:290
+msgid "Message"
+msgstr "Ziņojums"
+
+#: src/sysprof/sysprof-files-section.ui:4
+msgid "Files"
+msgstr "Datnes"
+
+#: src/sysprof/sysprof-files-section.ui:88
+msgid "Compressed"
+msgstr "Saspiests"
+
+#: src/sysprof/sysprof-files-section.ui:165
+msgid "Filter Files"
+msgstr "Filtrēt datnes"
+
+#: src/sysprof/sysprof-flame-graph.c:462
+#: src/sysprof/sysprof-process-dialog.ui:177
+msgid "File"
+msgstr "Datne"
+
+#: src/sysprof/sysprof-frame-utility.ui:80
+#: src/sysprof/sysprof-logs-section.ui:143
+#: src/sysprof/sysprof-mark-table.ui:116
+#: src/sysprof/sysprof-traceables-utility.ui:81
+#: src/sysprof/sysprof-window.ui:367
+msgid "CPU"
+msgstr "CPU"
+
+#: src/sysprof/sysprof-greeter.c:144
+msgid "Use KEY=VALUE to set an environment variable"
+msgstr "Lietojiet ATSLĒGA=VĒRTĪBA, lai iestatītu vides mainīgo"
+
+#: src/sysprof/sysprof-greeter.c:150
+msgid "Keys may not start with a number"
+msgstr "Atslēgas nedrīkst sākties ar ciparu"
+
+#: src/sysprof/sysprof-greeter.c:160
+msgid "Keys may only contain alpha-numerics or underline."
+msgstr "Atslēgās drīkst būt tikai burti, cipari vai apakšsvītra."
+
+#: src/sysprof/sysprof-greeter.c:357 src/sysprof/sysprof-window.c:172
+msgid "Must Capture to Local File"
+msgstr "Jātver lokālā datnē"
+
+#: src/sysprof/sysprof-greeter.c:359 src/sysprof/sysprof-window.c:173
+msgid "You must choose a local file to capture using Sysprof"
+msgstr "Lai tvertu ar Sysprof, jāizvēlas lokāla datne"
+
+#: src/sysprof/sysprof-greeter.c:361 src/sysprof/sysprof-greeter.c:401
+#: src/sysprof/sysprof-recording-pad.c:119 src/sysprof/sysprof-window.c:174
+#: src/sysprof/sysprof-window.c:751
+msgid "Close"
+msgstr "Aizvērt"
+
+#: src/sysprof/sysprof-greeter.c:399
+msgid "Must Select Local Folder"
+msgstr "Jāatlasa lokāla mape"
+
+#: src/sysprof/sysprof-greeter.c:400
+msgid "You must choose a local folder to add as a debug directory"
+msgstr "Jāizvēlas lokāla mape, ko pievienot kā atkļūdošanas mapi"
+
+#: src/sysprof/sysprof-greeter.c:420
+msgid "Add debug directory"
+msgstr "Pievienot atkļūdošanas mapi"
+
+#: src/sysprof/sysprof-greeter.c:421 src/sysprof/sysprof-greeter.ui:589
+msgid "Add _Directory"
+msgstr "Pievienot _mapi"
+
+#: src/sysprof/sysprof-greeter.c:445
+#, c-format
+msgid "System Capture from %s.syscap"
+msgstr "Sistēmas tveršana no %s.syscap"
+
+#: src/sysprof/sysprof-greeter.c:449
+msgid "Record to File"
+msgstr "Ierakstīt datnē"
+
+#: src/sysprof/sysprof-greeter.c:450
+msgid "Record"
+msgstr "Ierakstīt"
+
+#: src/sysprof/sysprof-greeter.c:664
+msgid "No Change"
+msgstr "Bez izmaiņām"
+
+#: src/sysprof/sysprof-greeter.c:667
+msgid "Balanced"
+msgstr "Līdzsvarota"
+
+#: src/sysprof/sysprof-greeter.c:670
+msgid "Power Saver"
+msgstr "Taupīga"
+
+#: src/sysprof/sysprof-greeter.c:673
+msgid "Performance"
+msgstr "Veiktspēja"
+
+#: src/sysprof/sysprof-greeter.ui:89
+msgid "Sampling"
+msgstr "Izlases ņemšana"
+
+#: src/sysprof/sysprof-greeter.ui:92
+msgid "Sample Native Stacks"
+msgstr "Ņemt vietējo steku izlases"
+
+#: src/sysprof/sysprof-greeter.ui:93
+msgid "Record native stack traces using a sampling profiler"
+msgstr "Ierakstīt vietējos steka izsekojumus ar izlases profilētāju"
+
+#: src/sysprof/sysprof-greeter.ui:99
+msgid "Unwind Stacks in User Space"
+msgstr "Atritināt stekus lietotāja telpā"
+
+#: src/sysprof/sysprof-greeter.ui:100
+msgid "Copy stack contents and registers for unwinding in user-space"
+msgstr "Kopēt steka saturu un reģistrus atritināšanai lietotāja telpā"
+
+#: src/sysprof/sysprof-greeter.ui:111
+msgid "Stack Size"
+msgstr "Steka izmērs"
+
+#: src/sysprof/sysprof-greeter.ui:112
+msgid "The number of bytes to copy from the stack"
+msgstr "No steka kopējamo baitu skaits"
+
+#: src/sysprof/sysprof-greeter.ui:123
+msgid ""
+"Unwinding in user-space has considerable overhead but may help in situations "
+"where frame-pointers are unavailable."
+msgstr ""
+"Atritināšana lietotāja telpā rada ievērojamu papildslodzi, bet var palīdzēt, "
+"ja kadru rādītāji nav pieejami."
+
+#: src/sysprof/sysprof-greeter.ui:138
+msgid "Sample JavaScript Stacks"
+msgstr "Ņemt JavaScript steku izlases"
+
+#: src/sysprof/sysprof-greeter.ui:139
+msgid "Record JavaScript stack traces using a sampling profiler"
+msgstr "Ierakstīt JavaScript steka izsekojumus ar izlases profilētāju"
+
+#: src/sysprof/sysprof-greeter.ui:145
+msgid ""
+"Sysprof must launch your application to record JavaScript stacks using GJS."
+msgstr ""
+"Lai ierakstītu JavaScript stekus ar GJS, Sysprof jāpalaiž jūsu lietotne."
+
+#: src/sysprof/sysprof-greeter.ui:160
+msgid "Record Scheduler Details"
+msgstr "Ierakstīt plānotāja informāciju"
+
+#: src/sysprof/sysprof-greeter.ui:161
+msgid "Track when processes are scheduled per CPU"
+msgstr "Izsekot, kad procesi tiek plānoti katram CPU"
+
+#: src/sysprof/sysprof-greeter.ui:169
+msgid "Tracing"
+msgstr "Izsekošana"
+
+#: src/sysprof/sysprof-greeter.ui:172
+msgid "Trace Memory Allocations"
+msgstr "Izsekot atmiņas piešķiršanu"
+
+#: src/sysprof/sysprof-greeter.ui:173
+msgid "Record a stack trace when malloc or similar functions are used"
+msgstr ""
+"Ierakstīt steka izsekojumu, kad tiek izmantota funkcija malloc vai līdzīgas "
+"funkcijas"
+
+#: src/sysprof/sysprof-greeter.ui:179
+msgid "Sysprof must launch your application to record memory allocations."
+msgstr "Lai ierakstītu atmiņas piešķiršanu, Sysprof jāpalaiž jūsu lietotne."
+
+#: src/sysprof/sysprof-greeter.ui:197 src/sysprof/sysprof-greeter.ui:202
+msgid "Application"
+msgstr "Lietotne"
+
+#: src/sysprof/sysprof-greeter.ui:205
+#: src/sysprof/sysprof-processes-section.ui:317
+msgid "Command Line"
+msgstr "Komandrinda"
+
+#: src/sysprof/sysprof-greeter.ui:211
+msgid "Working directory"
+msgstr "Darba mape"
+
+#: src/sysprof/sysprof-greeter.ui:217
+msgid "The application will be run as a subprocess of Sysprof."
+msgstr "Lietotne tiks palaista kā Sysprof apakšprocess."
+
+#: src/sysprof/sysprof-greeter.ui:230
+msgid "Environment"
+msgstr "Vide"
+
+#: src/sysprof/sysprof-greeter.ui:233
+msgid "Clear Environment"
+msgstr "Notīrīt vidi"
+
+#: src/sysprof/sysprof-greeter.ui:234
+msgid "Clear the environment before launching application"
+msgstr "Pirms lietotnes palaišanas notīrīt vidi"
+
+#: src/sysprof/sysprof-greeter.ui:255
+msgid "Add _Variable"
+msgstr "Pievienot _mainīgo"
+
+#: src/sysprof/sysprof-greeter.ui:261
+msgid "Add Variable"
+msgstr "Pievienot mainīgo"
+
+#: src/sysprof/sysprof-greeter.ui:262
+msgid "_Add"
+msgstr "_Pievienot"
+
+#: src/sysprof/sysprof-greeter.ui:279 src/sysprof/sysprof-greeter.ui:284
+msgid "Counters"
+msgstr "Skaitītāji"
+
+#: src/sysprof/sysprof-greeter.ui:287
+msgid "CPU Usage"
+msgstr "CPU noslodze"
+
+#: src/sysprof/sysprof-greeter.ui:288
+msgid "Record coarse-grained counters about CPU usage and frequency"
+msgstr "Ierakstīt aptuvenus skaitītājus par CPU noslodzi un frekvenci"
+
+#: src/sysprof/sysprof-greeter.ui:294
+msgid "Memory Usage"
+msgstr "Atmiņas lietojums"
+
+#: src/sysprof/sysprof-greeter.ui:295
+msgid "Record coarse-grained counters about system memory usage"
+msgstr "Ierakstīt aptuvenus skaitītājus par sistēmas atmiņas lietojumu"
+
+#: src/sysprof/sysprof-greeter.ui:301
+msgid "Disk Usage"
+msgstr "Disku lietojums"
+
+#: src/sysprof/sysprof-greeter.ui:302
+msgid "Record coarse-grained counters about storage throughput"
+msgstr "Ierakstīt aptuvenus skaitītājus par krātuves caurlaidību"
+
+#: src/sysprof/sysprof-greeter.ui:308
+msgid "Network Usage"
+msgstr "Tīkla lietojums"
+
+#: src/sysprof/sysprof-greeter.ui:309
+msgid "Record coarse-grained counters about network traffic"
+msgstr "Ierakstīt aptuvenus skaitītājus par tīkla datplūsmu"
+
+#: src/sysprof/sysprof-greeter.ui:319
+msgid "Energy Usage"
+msgstr "Enerģijas patēriņš"
+
+#: src/sysprof/sysprof-greeter.ui:320
+msgid "Record coarse-grained counters about energy usage in Watts"
+msgstr "Ierakstīt aptuvenus skaitītājus par enerģijas patēriņu vatos"
+
+#: src/sysprof/sysprof-greeter.ui:326
+msgid "Battery Charge"
+msgstr "Baterijas uzlāde"
+
+#: src/sysprof/sysprof-greeter.ui:327
+msgid "Record coarse-grained counters about battery charge or discharge rates"
+msgstr ""
+"Ierakstīt aptuvenus skaitītājus par baterijas uzlādes vai izlādes ātrumu"
+
+#: src/sysprof/sysprof-greeter.ui:340 src/sysprof/sysprof-greeter.ui:345
+#: src/sysprof/sysprof-window.ui:357
+msgid "D-Bus"
+msgstr "D-Bus"
+
+#: src/sysprof/sysprof-greeter.ui:349
+msgid "Record System Bus"
+msgstr "Ierakstīt sistēmas kopni"
+
+#: src/sysprof/sysprof-greeter.ui:350
+msgid "Record messages on the D-Bus system bus"
+msgstr "Ierakstīt ziņojumus D-Bus sistēmas kopnē"
+
+#: src/sysprof/sysprof-greeter.ui:366
+msgid "Record Session Bus"
+msgstr "Ierakstīt sesijas kopni"
+
+#: src/sysprof/sysprof-greeter.ui:367
+msgid "Record messages on the D-Bus user session bus"
+msgstr "Ierakstīt ziņojumus D-Bus lietotāja sesijas kopnē"
+
+#: src/sysprof/sysprof-greeter.ui:378
+msgid ""
+"The session bus may contain sensitive information such as keyboard usage and "
+"passwords."
+msgstr ""
+"Sesijas kopnē var būt sensitīva informācija, piemēram, tastatūras lietojums "
+"un paroles."
+
+#: src/sysprof/sysprof-greeter.ui:401
+msgid "Timings"
+msgstr "Laiki"
+
+#: src/sysprof/sysprof-greeter.ui:405
+msgid "Compositor Frame Timings"
+msgstr "Kompozitora kadru laiki"
+
+#: src/sysprof/sysprof-greeter.ui:406
+msgid "Record frame-timing information from the GNOME Shell compositor"
+msgstr "Ierakstīt kadru laika informāciju no GNOME Shell kompozitora"
+
+#: src/sysprof/sysprof-greeter.ui:417
+msgid ""
+"Applications launched by Sysprof will automatically collect GTK frame timing "
+"information."
+msgstr ""
+"Sysprof palaistās lietotnes automātiski vāks GTK kadru laika informāciju."
+
+#: src/sysprof/sysprof-greeter.ui:457
+msgid "Devices"
+msgstr "Ierīces"
+
+#: src/sysprof/sysprof-greeter.ui:461
+msgid "Include GPU Information"
+msgstr "Iekļaut GPU informāciju"
+
+#: src/sysprof/sysprof-greeter.ui:462
+msgid "Records information about graphics hardware and drivers"
+msgstr "Ieraksta informāciju par grafikas aparatūru un draiveriem"
+
+#: src/sysprof/sysprof-greeter.ui:480
+msgid "System"
+msgstr "Sistēma"
+
+#: src/sysprof/sysprof-greeter.ui:485
+msgid "Power Profile"
+msgstr "Jaudas profils"
+
+#: src/sysprof/sysprof-greeter.ui:488
+msgid "Record with Power Profile"
+msgstr "Ierakstīt ar jaudas profilu"
+
+#: src/sysprof/sysprof-greeter.ui:489
+msgid "Switch to power profile while recording"
+msgstr "Ierakstīšanas laikā pārslēgties uz jaudas profilu"
+
+#: src/sysprof/sysprof-greeter.ui:499
+msgid "Details"
+msgstr "Sīkāka informācija"
+
+#: src/sysprof/sysprof-greeter.ui:503
+msgid "Record System Log"
+msgstr "Ierakstīt sistēmas žurnālu"
+
+#: src/sysprof/sysprof-greeter.ui:504
+msgid "Watch the system log for new messages and record them"
+msgstr "Sekot jauniem ziņojumiem sistēmas žurnālā un ierakstīt tos"
+
+#: src/sysprof/sysprof-greeter.ui:520
+msgid "Include Hardware Information"
+msgstr "Iekļaut aparatūras informāciju"
+
+#: src/sysprof/sysprof-greeter.ui:521
+msgid "Records information about PCI and USB devices"
+msgstr "Ieraksta informāciju par PCI un USB ierīcēm"
+
+#: src/sysprof/sysprof-greeter.ui:534
+msgid "Symbols"
+msgstr "Simboli"
+
+#: src/sysprof/sysprof-greeter.ui:538
+msgid "Bundle Symbols"
+msgstr "Pievienot simbolus"
+
+#: src/sysprof/sysprof-greeter.ui:539
+msgid "Make recording shareable by symbolizing stack traces after recording"
+msgstr ""
+"Padarīt ierakstu kopīgojamu, pēc ierakstīšanas simbolizējot steka izsekojumus"
+
+#: src/sysprof/sysprof-greeter.ui:555
+msgid "Debuginfod"
+msgstr "Debuginfod"
+
+#: src/sysprof/sysprof-greeter.ui:556
+msgid "Enable Debuginfod to automatically fetch debug symbols"
+msgstr "Iespējot Debuginfod, lai automātiski iegūtu atkļūdošanas simbolus"
+
+#: src/sysprof/sysprof-greeter.ui:569
+msgid "Debug File Directories"
+msgstr "Atkļūdošanas datņu mapes"
+
+#: src/sysprof/sysprof-greeter.ui:570
+msgid "Directories to search for debug files"
+msgstr "Mapes, kurās meklēt atkļūdošanas datnes"
+
+#: src/sysprof/sysprof-greeter.ui:618
+msgid "_Open File…"
+msgstr "_Atvērt datni…"
+
+#: src/sysprof/sysprof-greeter.ui:625
+msgid "Record to _File…"
+msgstr "Ierakstīt _datnē…"
+
+#: src/sysprof/sysprof-greeter.ui:632
+msgid "Record to _Memory"
+msgstr "Ierakstīt _atmiņā"
+
+#: src/sysprof/sysprof-greeter.ui:651 src/sysprof/sysprof-window.ui:468
+msgid "_Keyboard Shortcuts"
+msgstr "_Tastatūras saīsnes"
+
+#: src/sysprof/sysprof-greeter.ui:655 src/sysprof/sysprof-window.ui:472
+msgid "Help"
+msgstr "Palīdzība"
+
+#: src/sysprof/sysprof-greeter.ui:659 src/sysprof/sysprof-window.ui:476
+msgid "About Sysprof"
+msgstr "Par Sysprof"
+
+#: src/sysprof/sysprof-logs-section.c:105
+msgid "Critical"
+msgstr "Kritisks"
+
+#: src/sysprof/sysprof-logs-section.c:108
+msgid "Warning"
+msgstr "Brīdinājums"
+
+#: src/sysprof/sysprof-logs-section.c:111
+msgid "Debug"
+msgstr "Atkļūdošana"
+
+#: src/sysprof/sysprof-logs-section.c:117
+msgid "Info"
+msgstr "Informācija"
+
+#: src/sysprof/sysprof-logs-section.c:120
+msgid "Error"
+msgstr "Kļūda"
+
+#: src/sysprof/sysprof-logs-section.ui:4 src/sysprof/sysprof-logs-section.ui:30
+msgid "Logs"
+msgstr "Žurnāli"
+
+#: src/sysprof/sysprof-logs-section.ui:219
+msgid "Severity"
+msgstr "Svarīgums"
+
+#: src/sysprof/sysprof-logs-section.ui:255
+msgid "Domain"
+msgstr "Domēns"
+
+#: src/sysprof/sysprof-marks-section.ui:4
+msgid "Marks"
+msgstr "Atzīmes"
+
+#: src/sysprof/sysprof-marks-section.ui:72
+msgid "Mark Chart"
+msgstr "Atzīmju diagramma"
+
+#: src/sysprof/sysprof-marks-section.ui:84
+msgid "Mark Table"
+msgstr "Atzīmju tabula"
+
+#: src/sysprof/sysprof-marks-section.ui:97
+msgid "Mark Waterfall"
+msgstr "Atzīmju ūdenskritums"
+
+#: src/sysprof/sysprof-marks-section.ui:198
+msgid "Summary"
+msgstr "Kopsavilkums"
+
+#: src/sysprof/sysprof-marks-section.ui:303
+msgid "Minimum"
+msgstr "Minimums"
+
+#: src/sysprof/sysprof-marks-section.ui:337
+msgid "Maximum"
+msgstr "Maksimums"
+
+#: src/sysprof/sysprof-marks-section.ui:371
+msgid "Average"
+msgstr "Vidējais"
+
+#: src/sysprof/sysprof-marks-section.ui:405
+msgid "Median"
+msgstr "Mediāna"
+
+#: src/sysprof/sysprof-mark-chart-row.ui:8
+msgid "Toggle marks"
+msgstr "Pārslēgt atzīmes"
+
+#: src/sysprof/sysprof-mark-chart-row.ui:12
+msgid "Set as Filter"
+msgstr "Iestatīt kā filtru"
+
+#: src/sysprof/sysprof-mark-table.ui:47
+msgid "Start"
+msgstr "Sākums"
+
+#: src/sysprof/sysprof-mark-table.ui:81
+#: src/sysprof/sysprof-processes-section.ui:249
+msgid "Duration"
+msgstr "Ilgums"
+
+#: src/sysprof/sysprof-mark-table.ui:151
+msgid "Process"
+msgstr "Process"
+
+#: src/sysprof/sysprof-mark-table.ui:186
+msgid "Group"
+msgstr "Grupa"
+
+#: src/sysprof/sysprof-mark-table.ui:256
+msgid "Description"
+msgstr "Apraksts"
+
+#: src/sysprof/sysprof-memory-callgraph-view.ui:8
+#: src/sysprof/sysprof-memory-callgraph-view.ui:105
+#: src/sysprof/sysprof-memory-callgraph-view.ui:172
+#: src/sysprof/sysprof-weighted-callgraph-view.ui:8
+#: src/sysprof/sysprof-weighted-callgraph-view.ui:105
+#: src/sysprof/sysprof-weighted-callgraph-view.ui:172
+msgid "Self"
+msgstr "Pašam"
+
+#: src/sysprof/sysprof-memory-callgraph-view.ui:38
+#: src/sysprof/sysprof-memory-callgraph-view.ui:135
+#: src/sysprof/sysprof-memory-callgraph-view.ui:202
+#: src/sysprof/sysprof-weighted-callgraph-view.ui:38
+#: src/sysprof/sysprof-weighted-callgraph-view.ui:135
+#: src/sysprof/sysprof-weighted-callgraph-view.ui:202
+msgid "Total"
+msgstr "Kopā"
+
+#: src/sysprof/sysprof-memory-section.ui:4
+msgid "Memory Allocations"
+msgstr "Atmiņas piešķīrumi"
+
+#: src/sysprof/sysprof-memory-section.ui:29
+#: src/sysprof/sysprof-samples-section.ui:29
+msgid "Stack Traces"
+msgstr "Steka izsekojumi"
+
+#: src/sysprof/sysprof-memory-section.ui:88
+msgid "Allocations"
+msgstr "Piešķīrumi"
+
+#: src/sysprof/sysprof-memory-section.ui:144
+msgid "Leaks"
+msgstr "Noplūdes"
+
+#: src/sysprof/sysprof-memory-section.ui:212
+#: src/sysprof/sysprof-samples-section.ui:216
+#: src/sysprof/sysprof-traceables-utility.ui:162
+msgid "Stack Trace"
+msgstr "Steka izsekojums"
+
+#: src/sysprof/sysprof-metadata-section.ui:4
+msgid "Metadata"
+msgstr "Metadati"
+
+#: src/sysprof/sysprof-metadata-section.ui:71
+msgid "Key"
+msgstr "Atslēga"
+
+#: src/sysprof/sysprof-process-dialog.ui:35
+msgid "Address Layout"
+msgstr "Adrešu izkārtojums"
+
+#: src/sysprof/sysprof-process-dialog.ui:97
+msgid "Start Address"
+msgstr "Sākuma adrese"
+
+#: src/sysprof/sysprof-process-dialog.ui:137
+msgid "End Address"
+msgstr "Beigu adrese"
+
+#: src/sysprof/sysprof-process-dialog.ui:219
+msgid "Mounts"
+msgstr "Montējumi"
+
+#: src/sysprof/sysprof-process-dialog.ui:282
+msgid "Parent"
+msgstr "Vecāks"
+
+#: src/sysprof/sysprof-process-dialog.ui:316
+msgid "Major"
+msgstr "Galvenais numurs"
+
+#: src/sysprof/sysprof-process-dialog.ui:350
+msgid "Minor"
+msgstr "Palīgnumurs"
+
+#: src/sysprof/sysprof-process-dialog.ui:384
+msgid "Mount Point"
+msgstr "Montēšanas punkts"
+
+#: src/sysprof/sysprof-process-dialog.ui:418
+msgid "Mount Source"
+msgstr "Montējuma avots"
+
+#: src/sysprof/sysprof-process-dialog.ui:452
+msgid "Root"
+msgstr "Sakne"
+
+#: src/sysprof/sysprof-process-dialog.ui:486
+msgid "Filesystem"
+msgstr "Datņu sistēma"
+
+#: src/sysprof/sysprof-process-dialog.ui:562
+msgid "Threads"
+msgstr "Pavedieni"
+
+#: src/sysprof/sysprof-process-dialog.ui:591
+msgid "Thread ID"
+msgstr "Pavediena ID"
+
+#: src/sysprof/sysprof-process-dialog.ui:625
+msgid "Main Thread"
+msgstr "Galvenais pavediens"
+
+#: src/sysprof/sysprof-processes-section.ui:4
+msgid "Processes"
+msgstr "Procesi"
+
+#: src/sysprof/sysprof-processes-section.ui:73
+msgid "Process Chart"
+msgstr "Procesu diagramma"
+
+#: src/sysprof/sysprof-processes-section.ui:174
+msgid "Process Table"
+msgstr "Procesu tabula"
+
+#. translators: this expands to the number of events recorded by the profiler
+#. as an indicator of progress
+#: src/sysprof/sysprof-recording-pad.c:58
+#, c-format
+msgid "%<PRIi64> events"
+msgstr "Notikumi: %<PRIi64>"
+
+#: src/sysprof/sysprof-recording-pad.c:115
+msgid "Recording Failed"
+msgstr "Ierakstīšana neizdevās"
+
+#: src/sysprof/sysprof-recording-pad.c:117
+#, c-format
+msgid ""
+"Sysprof failed to record.\n"
+"\n"
+"%s"
+msgstr ""
+"Sysprof neizdevās ierakstīt.\n"
+"\n"
+"%s"
+
+#: src/sysprof/sysprof-recording-pad.ui:71
+msgid "Stop Recording"
+msgstr "Apturēt ierakstīšanu"
+
+#: src/sysprof/sysprof-samples-section.ui:4
+msgid "Time Profiler"
+msgstr "Laika profilētājs"
+
+#: src/sysprof/sysprof-samples-section.ui:98 src/sysprof/sysprof-window.ui:489
+msgid "Callgraph"
+msgstr "Izsaukumu grafs"
+
+#: src/sysprof/sysprof-samples-section.ui:181 src/sysprof/sysprof-window.ui:520
+msgid "Flamegraph"
+msgstr "Liesmu grafs"
+
+#: src/sysprof/sysprof-session-filters-widget.ui:103
+msgid "Clear All Filters"
+msgstr "Notīrīt visus filtrus"
+
+#: src/sysprof/sysprof-sidebar.ui:30 src/sysprof/sysprof-window.ui:160
+msgid "Seek Backward"
+msgstr "Pārtīt atpakaļ"
+
+#: src/sysprof/sysprof-sidebar.ui:40 src/sysprof/sysprof-window.ui:170
+msgid "Zoom Out"
+msgstr "Tālināt"
+
+#: src/sysprof/sysprof-sidebar.ui:50 src/sysprof/sysprof-window.ui:180
+msgid "Reset Zoom"
+msgstr "Atiestatīt tālummaiņu"
+
+#: src/sysprof/sysprof-sidebar.ui:61 src/sysprof/sysprof-window.ui:190
+msgid "Zoom In"
+msgstr "Tuvināt"
+
+#: src/sysprof/sysprof-sidebar.ui:71 src/sysprof/sysprof-window.ui:200
+msgid "Seek Forward"
+msgstr "Pārtīt uz priekšu"
+
+#: src/sysprof/sysprof-traceables-utility.ui:109
+msgid "Depth"
+msgstr "Dziļums"
+
+#: src/sysprof/sysprof-weighted-callgraph-view.ui:68
+msgid "Hits"
+msgstr "Trāpījumi"
+
+#: src/sysprof/sysprof-window.c:191
+msgid "Open Recording"
+msgstr "Atvērt ierakstu"
+
+#: src/sysprof/sysprof-window.c:192
+msgid "Open"
+msgstr "Atvērt"
+
+#: src/sysprof/sysprof-window.c:196
+msgid "Sysprof Capture (*.syscap)"
+msgstr "Sysprof tveršana (*.syscap)"
+
+#: src/sysprof/sysprof-window.c:485
+msgid "Save to File"
+msgstr "Saglabāt datnē"
+
+#: src/sysprof/sysprof-window.c:486
+msgid "Save"
+msgstr "Saglabāt"
+
+#: src/sysprof/sysprof-window.c:666
+msgid "Loading…"
+msgstr "Ielādē…"
+
+#: src/sysprof/sysprof-window.c:747
+msgid "Invalid Document"
+msgstr "Nederīgs dokuments"
+
+#: src/sysprof/sysprof-window.c:749
+#, c-format
+msgid ""
+"The document could not be loaded. Please check that you have the correct "
+"capture file.\n"
+"\n"
+"%s"
+msgstr ""
+"Dokumentu neizdevās ielādēt. Lūdzu, pārbaudiet, vai tā ir pareizā tveršanas "
+"datne.\n"
+"\n"
+"%s"
+
+#: src/sysprof/sysprof-window.ui:120
+msgid "Toggle Left Panel"
+msgstr "Pārslēgt kreiso paneli"
+
+#: src/sysprof/sysprof-window.ui:127
+msgid "View Filters"
+msgstr "Skatīt filtrus"
+
+#: src/sysprof/sysprof-window.ui:215
+msgid "Main Menu"
+msgstr "Galvenā izvēlne"
+
+#: src/sysprof/sysprof-window.ui:222
+msgid "View Options"
+msgstr "Skata opcijas"
+
+#: src/sysprof/sysprof-window.ui:228
+msgid "Toggle Right Panel"
+msgstr "Pārslēgt labo paneli"
+
+#: src/sysprof/sysprof-window.ui:377
+msgid "Energy"
+msgstr "Enerģija"
+
+#: src/sysprof/sysprof-window.ui:397
+msgid "Network"
+msgstr "Tīkls"
+
+#: src/sysprof/sysprof-window.ui:407
+msgid "Storage"
+msgstr "Krātuve"
+
+#: src/sysprof/sysprof-window.ui:454
+msgid "_Record Again…"
+msgstr "_Ierakstīt vēlreiz…"
+
+#: src/sysprof/sysprof-window.ui:458
+msgid "Open Recording…"
+msgstr "Atvērt ierakstu…"
+
+#: src/sysprof/sysprof-window.ui:462
+msgid "Save As…"
+msgstr "Saglabāt kā…"
+
+#: src/sysprof/sysprof-window.ui:482
+msgid "_Quit"
+msgstr "_Iziet"
+
+#. translators: Left Heavy means to sort larger (heavier) stack frames before
+#. others, starting from the left
+#: src/sysprof/sysprof-window.ui:523
+msgid "Left Heavy"
+msgstr "Smagākie pa kreisi"
